@@ -1,0 +1,7 @@
+Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+Info (10281): Verilog HDL Declaration information at regfile.sv(17): object "i" differs only in case from object "I" in the same scope File: U:/ee469/Lab1_files/regfile.sv Line: 17
+Info (10281): Verilog HDL Declaration information at regfile.sv(26): object "j" differs only in case from object "J" in the same scope File: U:/ee469/Lab1_files/regfile.sv Line: 26
+Info (10281): Verilog HDL Declaration information at regfile.sv(32): object "k" differs only in case from object "K" in the same scope File: U:/ee469/Lab1_files/regfile.sv Line: 32
+Info (10281): Verilog HDL Declaration information at readreg.sv(10): object "i" differs only in case from object "I" in the same scope File: U:/ee469/Lab1_files/readreg.sv Line: 10
+Warning (10034): Output port "out" at readreg.sv(6) has no driver File: U:/ee469/Lab1_files/readreg.sv Line: 6
+Warning (10034): Output port "out" at mux32_1.sv(3) has no driver File: U:/ee469/Lab1_files/mux32_1.sv Line: 3
