@@ -1,4 +1,4 @@
-//top level big picture runner
+// TOP LEVEL REG FILE
 module regfile(ReadData1, ReadData2, WriteData, ReadRegister1, 
 					ReadRegister2, WriteRegister, RegWrite, clk);
 	input logic	[4:0] 	ReadRegister1, ReadRegister2, WriteRegister;
@@ -9,11 +9,11 @@ module regfile(ReadData1, ReadData2, WriteData, ReadRegister1,
 	logic reset;
 	assign reset = 1'b0;
 	
-	//5:32 decoder
+	// 5:32 decoder
 	logic [31:0] decout;
 	dec5_32 decode(.out(decout), .in(WriteRegister), .en(RegWrite));
 	
-	//32 32x64 registers
+	// 32 32x64 registers
 	logic [31:0][63:0] regout;
 	generate 
 	genvar i;
@@ -21,11 +21,11 @@ module regfile(ReadData1, ReadData2, WriteData, ReadRegister1,
 		readreg read(.enable(decout[i]), .reset(reset), .clock(clk), .WriteData(WriteData), .out(regout[i]));
 	end
 	endgenerate
-	//hardcode reg 31 to zero
+	// hardcode reg 31 to zero
 
 	readreg zero(.enable(decout[31]), .reset(reset), .clock(clk), .WriteData(64'b0), .out(regout[31]));
 	
-	//shifted regout
+	// shifted regout
 	logic [63:0][31:0]shifted;
 	generate
 	genvar n;
@@ -37,7 +37,7 @@ module regfile(ReadData1, ReadData2, WriteData, ReadRegister1,
 	end 
 	endgenerate
 	
-	//2 big multiplexer blocks (64x32:1)
+	// 2 big multiplexer blocks (64x32:1)
 	generate 
 	genvar j;
 	for(j=0; j<64; j++) begin: J

@@ -1,4 +1,4 @@
-//each 32x64 register
+// Generate 64bit register
 module readreg(enable, reset, clock, WriteData, out);
 	input logic enable, reset, clock;
 	input logic[63:0] WriteData;

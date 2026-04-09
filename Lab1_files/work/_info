@@ -11,28 +11,28 @@ cModel Technology
 Z0 dC:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab1_files
 vD_FF
 Z1 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
-Z2 !s110 1775694896
+Z2 !s110 1775763512
 !i10b 1
-!s100 fZ?_Ef]XYDcNjc0YmVOMa0
+!s100 0VVJlV6;bYhgBITF88BFG3
 Z3 !s11b Dg1SIo80bB@j0V0VzS_@n1
-IGD_kMMXDoOSn?O`3D_a9T3
+I`Dz]kB>W=WfIH`]eU3;BK3
 Z4 VDg1SIo80bB@j0V0VzS_@n1
 S1
 R0
-w1775683813
+Z5 w1775763258
 8./D_FF.sv
 F./D_FF.sv
-!i122 33
-L0 1 10
-Z5 OV;L;2020.1;71
+!i122 34
+L0 2 10
+Z6 OV;L;2020.1;71
 r1
 !s85 0
 31
-Z6 !s108 1775694896.000000
+Z7 !s108 1775763512.000000
 !s107 ./regstim.sv|./regfile.sv|./readreg.sv|./en_D_FF.sv|./D_FF.sv|./dec5_32.sv|./dec3_8.sv|./dec2_4.sv|./mux32_1.sv|./mux16_1.sv|./mux8_1.sv|./mux4_1.sv|./mux2_1.sv|
-Z7 !s90 -reportprogress|300|./mux2_1.sv|./mux4_1.sv|./mux8_1.sv|./mux16_1.sv|./mux32_1.sv|./dec2_4.sv|./dec3_8.sv|./dec5_32.sv|./D_FF.sv|./en_D_FF.sv|./readreg.sv|./regfile.sv|./regstim.sv|
+Z8 !s90 -reportprogress|300|./mux2_1.sv|./mux4_1.sv|./mux8_1.sv|./mux16_1.sv|./mux32_1.sv|./dec2_4.sv|./dec3_8.sv|./dec5_32.sv|./D_FF.sv|./en_D_FF.sv|./readreg.sv|./regfile.sv|./regstim.sv|
 !i113 1
-Z8 tCvgOpt 0
+Z9 tCvgOpt 0
 n@d_@f@f
 vdec2_4
 R1
@@ -44,20 +44,20 @@ IK`3[AnS[iS^MLjh2f_NY30
 R4
 S1
 R0
-Z9 w1775683814
+Z10 w1775683814
 8./dec2_4.sv
 F./dec2_4.sv
-!i122 33
+!i122 34
 L0 4 22
-R5
+R6
 r1
 !s85 0
 31
-R6
-Z10 !s107 ./regstim.sv|./regfile.sv|./readreg.sv|./en_D_FF.sv|./D_FF.sv|./dec5_32.sv|./dec3_8.sv|./dec2_4.sv|./mux32_1.sv|./mux16_1.sv|./mux8_1.sv|./mux4_1.sv|./mux2_1.sv|
 R7
-!i113 1
+Z11 !s107 ./regstim.sv|./regfile.sv|./readreg.sv|./en_D_FF.sv|./D_FF.sv|./dec5_32.sv|./dec3_8.sv|./dec2_4.sv|./mux32_1.sv|./mux16_1.sv|./mux8_1.sv|./mux4_1.sv|./mux2_1.sv|
 R8
+!i113 1
+R9
 vdec3_8
 R1
 R2
@@ -68,20 +68,20 @@ IgdK:FYNgj6I4C_9R_a63X0
 R4
 S1
 R0
-Z11 w1775627637
+Z12 w1775627637
 8./dec3_8.sv
 F./dec3_8.sv
-!i122 33
+!i122 34
 L0 2 11
-R5
+R6
 r1
 !s85 0
 31
-R6
-R10
 R7
-!i113 1
+R11
 R8
+!i113 1
+R9
 vdec5_32
 R1
 R2
@@ -92,20 +92,20 @@ I_Ieazeh@^Jjle5m;_kG4h3
 R4
 S1
 R0
-R11
+R12
 8./dec5_32.sv
 F./dec5_32.sv
-!i122 33
+!i122 34
 L0 2 20
-R5
+R6
 r1
 !s85 0
 31
-R6
-R10
 R7
-!i113 1
+R11
 R8
+!i113 1
+R9
 ven_D_FF
 R1
 R2
@@ -116,20 +116,20 @@ Ij7j:MiZ_C>XRW]KNDiFe80
 R4
 S1
 R0
-R9
+R10
 8./en_D_FF.sv
 F./en_D_FF.sv
-!i122 33
-Z12 L0 3 12
-R5
+!i122 34
+Z13 L0 3 12
+R6
 r1
 !s85 0
 31
-R6
-R10
 R7
-!i113 1
+R11
 R8
+!i113 1
+R9
 nen_@d_@f@f
 vmux16_1
 R1
@@ -141,68 +141,68 @@ IB5TjaDQ5bP]TD=cQJ>POh0
 R4
 S1
 R0
-Z13 w1775684409
+Z14 w1775684409
 8./mux16_1.sv
 F./mux16_1.sv
-!i122 33
-Z14 L0 2 12
-R5
+!i122 34
+Z15 L0 2 12
+R6
 r1
 !s85 0
 31
-R6
-R10
 R7
-!i113 1
+R11
 R8
+!i113 1
+R9
 vmux2_1
 R1
 R2
 !i10b 1
-!s100 1UR56e4URk^P2jVCXYjZ>1
+!s100 Zg;YbL5dJ^b:gEeKFUKRK0
 R3
-IYd8l:on=ZJlCdIU09iL6f2
+I[iaodXKQcWh>@;B1E7l3o1
 R4
 S1
 R0
-Z15 w1775691563
+R5
 Z16 8./mux2_1.sv
 Z17 F./mux2_1.sv
-!i122 33
-L0 2 14
-R5
+!i122 34
+L0 4 14
+R6
 r1
 !s85 0
 31
-R6
-R10
 R7
-!i113 1
+R11
 R8
+!i113 1
+R9
 vmux2_1_testbench
 R1
 R2
 !i10b 1
-!s100 R9ZHCS26Y^46dVBELY_H22
+!s100 jgKgKYO]jMMlS[QUbNCZL0
 R3
-I5_iIga;_nF>5B@g4hoA_W3
+Im^DhDG`U7`R;U5_8cOfll0
 R4
 S1
 R0
-R15
+R5
 R16
 R17
-!i122 33
-L0 19 15
-R5
+!i122 34
+L0 21 15
+R6
 r1
 !s85 0
 31
-R6
-R10
 R7
-!i113 1
+R11
 R8
+!i113 1
+R9
 vmux32_1
 R1
 R2
@@ -216,17 +216,17 @@ R0
 Z18 w1775691764
 Z19 8./mux32_1.sv
 Z20 F./mux32_1.sv
-!i122 33
-R12
-R5
+!i122 34
+R13
+R6
 r1
 !s85 0
 31
-R6
-R10
 R7
-!i113 1
+R11
 R8
+!i113 1
+R9
 vmux32_1_testbench
 R1
 R2
@@ -240,41 +240,41 @@ R0
 R18
 R19
 R20
-!i122 33
+!i122 34
 L0 16 12
-R5
+R6
 r1
 !s85 0
 31
-R6
-R10
 R7
-!i113 1
+R11
 R8
+!i113 1
+R9
 vmux4_1
 R1
 R2
 !i10b 1
-!s100 bFH5KHIz>^z7J9mNTSklC3
+!s100 6UL2IHz1_73DNajiC;Qfh1
 R3
-I05Am[Q0Wf[M9C96T`UD_Z0
+I8@6Ab:>Pk=YJTg6^26:002
 R4
 S1
 R0
-R9
+R5
 8./mux4_1.sv
 F./mux4_1.sv
-!i122 33
-L0 1 8
-R5
+!i122 34
+L0 2 8
+R6
 r1
 !s85 0
 31
-R6
-R10
 R7
-!i113 1
+R11
 R8
+!i113 1
+R9
 vmux8_1
 R1
 R2
@@ -285,20 +285,20 @@ I?<b=Zj]lIkPRe[QTcVX7[2
 R4
 S1
 R0
-R13
+R14
 8./mux8_1.sv
 F./mux8_1.sv
-!i122 33
-R14
-R5
+!i122 34
+R15
+R6
 r1
 !s85 0
 31
-R6
-R10
 R7
-!i113 1
+R11
 R8
+!i113 1
+R9
 vreadreg
 R1
 R2
@@ -309,20 +309,20 @@ IeOTCN^ad1db1ME7[4Gl4h1
 R4
 S1
 R0
-w1775684239
+w1775763255
 8./readreg.sv
 F./readreg.sv
-!i122 33
+!i122 34
 L0 2 13
-R5
+R6
 r1
 !s85 0
 31
-R6
-R10
 R7
-!i113 1
+R11
 R8
+!i113 1
+R9
 vregfile
 R1
 R2
@@ -333,20 +333,20 @@ I>7OB4RN<nc`ZOL1`_m8kT1
 R4
 S1
 R0
-w1775688241
+R5
 8./regfile.sv
 F./regfile.sv
-!i122 33
+!i122 34
 L0 2 53
-R5
+R6
 r1
 !s85 0
 31
-R6
-R10
 R7
-!i113 1
+R11
 R8
+!i113 1
+R9
 vregstim
 R1
 R2
@@ -357,17 +357,17 @@ IWVdj1F^I>d3bh:jT5@8WW0
 R4
 S1
 R0
-R9
+R10
 8./regstim.sv
 F./regstim.sv
-!i122 33
+!i122 34
 L0 4 68
-R5
+R6
 r1
 !s85 0
 31
-R6
-R10
 R7
-!i113 1
+R11
 R8
+!i113 1
+R9

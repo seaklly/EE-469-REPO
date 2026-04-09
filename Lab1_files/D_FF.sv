@@ -1,3 +1,4 @@
+// DFF
 module D_FF (q, d, reset, clk);
 	output reg q;
 	input d, reset, clk;
