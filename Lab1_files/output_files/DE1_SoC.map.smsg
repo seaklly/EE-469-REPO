@@ -1,7 +1,7 @@
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
-Info (10281): Verilog HDL Declaration information at regfile.sv(33): object "p" differs only in case from object "P" in the same scope File: U:/ee469/EE-469-REPO/Lab1_files/regfile.sv Line: 33
-Info (10281): Verilog HDL Declaration information at regfile.sv(18): object "i" differs only in case from object "I" in the same scope File: U:/ee469/EE-469-REPO/Lab1_files/regfile.sv Line: 18
-Info (10281): Verilog HDL Declaration information at regfile.sv(31): object "n" differs only in case from object "N" in the same scope File: U:/ee469/EE-469-REPO/Lab1_files/regfile.sv Line: 31
-Info (10281): Verilog HDL Declaration information at regfile.sv(42): object "j" differs only in case from object "J" in the same scope File: U:/ee469/EE-469-REPO/Lab1_files/regfile.sv Line: 42
-Info (10281): Verilog HDL Declaration information at regfile.sv(49): object "l" differs only in case from object "L" in the same scope File: U:/ee469/EE-469-REPO/Lab1_files/regfile.sv Line: 49
-Info (10281): Verilog HDL Declaration information at readreg.sv(9): object "i" differs only in case from object "I" in the same scope File: U:/ee469/EE-469-REPO/Lab1_files/readreg.sv Line: 9
+Info (10281): Verilog HDL Declaration information at regfile.sv(33): object "p" differs only in case from object "P" in the same scope File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab1_files/regfile.sv Line: 33
+Info (10281): Verilog HDL Declaration information at regfile.sv(19): object "i" differs only in case from object "I" in the same scope File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab1_files/regfile.sv Line: 19
+Info (10281): Verilog HDL Declaration information at regfile.sv(31): object "n" differs only in case from object "N" in the same scope File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab1_files/regfile.sv Line: 31
+Info (10281): Verilog HDL Declaration information at regfile.sv(42): object "j" differs only in case from object "J" in the same scope File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab1_files/regfile.sv Line: 42
+Info (10281): Verilog HDL Declaration information at regfile.sv(49): object "l" differs only in case from object "L" in the same scope File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab1_files/regfile.sv Line: 49
+Info (10281): Verilog HDL Declaration information at readreg.sv(9): object "i" differs only in case from object "I" in the same scope File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab1_files/readreg.sv Line: 9

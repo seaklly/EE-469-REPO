@@ -7,13 +7,14 @@ module regfile(ReadData1, ReadData2, WriteData, ReadRegister1,
 	output logic [63:0]	ReadData1, ReadData2;
 	
 	logic reset;
+	assign reset = 1'b0;
 	
 	//5:32 decoder
-	logic[31:0] decout;
-	dec5_32 decode(.out(decout), .in(WriteRegister), .enable(RegWrite));
+	logic [31:0] decout;
+	dec5_32 decode(.out(decout), .in(WriteRegister), .en(RegWrite));
 	
 	//32 32x64 registers
-	logic[31:0][63:0] regout;
+	logic [31:0][63:0] regout;
 	generate 
 	genvar i;
 	for(i=0; i<31; i++) begin: I
@@ -21,9 +22,8 @@ module regfile(ReadData1, ReadData2, WriteData, ReadRegister1,
 	end
 	endgenerate
 	//hardcode reg 31 to zero
-	integer zero_index;
-	zero_index = 31;
-	readreg zero(.enable(decout[zero_index]), .reset(reset), .clock(clk), .WriteData('0), .out('0));
+
+	readreg zero(.enable(decout[31]), .reset(reset), .clock(clk), .WriteData(64'b0), .out(regout[31]));
 	
 	//shifted regout
 	logic [63:0][31:0]shifted;
@@ -41,14 +41,14 @@ module regfile(ReadData1, ReadData2, WriteData, ReadRegister1,
 	generate 
 	genvar j;
 	for(j=0; j<64; j++) begin: J
-		mux32_1 one(.out(ReadData1[j]), .in(shifted[j]), .select(ReadRegister1));
+		mux32_1 one(.out(ReadData1[j]), .in(shifted[j]), .sel(ReadRegister1));
 	end
 	endgenerate
 	
 	generate 
 	genvar l;
 	for(l=0; l<64; l++) begin: L
-		mux32_1 two(.out(ReadData2[l]), .in(regout[l]), .select(ReadRegister2));
+		mux32_1 two(.out(ReadData2[l]), .in(shifted[l]), .sel(ReadRegister2));
 	end
 	endgenerate
 endmodule
