@@ -11,7 +11,7 @@ cModel Technology
 Z0 dC:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab1_files
 vD_FF
 Z1 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
-Z2 !s110 1775763512
+Z2 !s110 1776106970
 !i10b 1
 !s100 0VVJlV6;bYhgBITF88BFG3
 Z3 !s11b Dg1SIo80bB@j0V0VzS_@n1
@@ -22,13 +22,13 @@ R0
 Z5 w1775763258
 8./D_FF.sv
 F./D_FF.sv
-!i122 34
+!i122 36
 L0 2 10
 Z6 OV;L;2020.1;71
 r1
 !s85 0
 31
-Z7 !s108 1775763512.000000
+Z7 !s108 1776106969.000000
 !s107 ./regstim.sv|./regfile.sv|./readreg.sv|./en_D_FF.sv|./D_FF.sv|./dec5_32.sv|./dec3_8.sv|./dec2_4.sv|./mux32_1.sv|./mux16_1.sv|./mux8_1.sv|./mux4_1.sv|./mux2_1.sv|
 Z8 !s90 -reportprogress|300|./mux2_1.sv|./mux4_1.sv|./mux8_1.sv|./mux16_1.sv|./mux32_1.sv|./dec2_4.sv|./dec3_8.sv|./dec5_32.sv|./D_FF.sv|./en_D_FF.sv|./readreg.sv|./regfile.sv|./regstim.sv|
 !i113 1
@@ -47,7 +47,7 @@ R0
 Z10 w1775683814
 8./dec2_4.sv
 F./dec2_4.sv
-!i122 34
+!i122 36
 L0 4 22
 R6
 r1
@@ -62,17 +62,17 @@ vdec3_8
 R1
 R2
 !i10b 1
-!s100 WO:<2PMl_[P86B?f6QIGF3
+!s100 2nJZZ1?TS_hzCJP`?MGmh3
 R3
-IgdK:FYNgj6I4C_9R_a63X0
+ICEeM215M0OIYh:?QF_;AZ2
 R4
 S1
 R0
-Z12 w1775627637
+w1776106937
 8./dec3_8.sv
 F./dec3_8.sv
-!i122 34
-L0 2 11
+!i122 36
+L0 3 16
 R6
 r1
 !s85 0
@@ -92,10 +92,10 @@ I_Ieazeh@^Jjle5m;_kG4h3
 R4
 S1
 R0
-R12
+w1775627637
 8./dec5_32.sv
 F./dec5_32.sv
-!i122 34
+!i122 36
 L0 2 20
 R6
 r1
@@ -119,8 +119,8 @@ R0
 R10
 8./en_D_FF.sv
 F./en_D_FF.sv
-!i122 34
-Z13 L0 3 12
+!i122 36
+Z12 L0 3 12
 R6
 r1
 !s85 0
@@ -141,11 +141,11 @@ IB5TjaDQ5bP]TD=cQJ>POh0
 R4
 S1
 R0
-Z14 w1775684409
+Z13 w1775684409
 8./mux16_1.sv
 F./mux16_1.sv
-!i122 34
-Z15 L0 2 12
+!i122 36
+Z14 L0 2 12
 R6
 r1
 !s85 0
@@ -166,9 +166,9 @@ R4
 S1
 R0
 R5
-Z16 8./mux2_1.sv
-Z17 F./mux2_1.sv
-!i122 34
+Z15 8./mux2_1.sv
+Z16 F./mux2_1.sv
+!i122 36
 L0 4 14
 R6
 r1
@@ -190,9 +190,9 @@ R4
 S1
 R0
 R5
+R15
 R16
-R17
-!i122 34
+!i122 36
 L0 21 15
 R6
 r1
@@ -213,11 +213,11 @@ IRn2kR33`728YUk4EgSV:;1
 R4
 S1
 R0
-Z18 w1775691764
-Z19 8./mux32_1.sv
-Z20 F./mux32_1.sv
-!i122 34
-R13
+Z17 w1775691764
+Z18 8./mux32_1.sv
+Z19 F./mux32_1.sv
+!i122 36
+R12
 R6
 r1
 !s85 0
@@ -237,10 +237,10 @@ I3L;n;CSnO203Y5hGUMTI_0
 R4
 S1
 R0
+R17
 R18
 R19
-R20
-!i122 34
+!i122 36
 L0 16 12
 R6
 r1
@@ -264,7 +264,7 @@ R0
 R5
 8./mux4_1.sv
 F./mux4_1.sv
-!i122 34
+!i122 36
 L0 2 8
 R6
 r1
@@ -285,11 +285,11 @@ I?<b=Zj]lIkPRe[QTcVX7[2
 R4
 S1
 R0
-R14
+R13
 8./mux8_1.sv
 F./mux8_1.sv
-!i122 34
-R15
+!i122 36
+R14
 R6
 r1
 !s85 0
@@ -312,7 +312,7 @@ R0
 w1775763255
 8./readreg.sv
 F./readreg.sv
-!i122 34
+!i122 36
 L0 2 13
 R6
 r1
@@ -336,7 +336,7 @@ R0
 R5
 8./regfile.sv
 F./regfile.sv
-!i122 34
+!i122 36
 L0 2 53
 R6
 r1
@@ -360,7 +360,7 @@ R0
 R10
 8./regstim.sv
 F./regstim.sv
-!i122 34
+!i122 36
 L0 4 68
 R6
 r1
