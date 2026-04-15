@@ -1,5 +1,5 @@
 // 8:1 MUX
-module mux8_1_64b(out, in, sel);
+module mux8_1_64b(out, in0, in1, in2, in3, in4, in5, in6, in7, sel);
 	output logic [63:0] out;
 	input logic [63:0] in0, in1, in2, in3, in4, in5, in6, in7;
 	input logic [2:0] sel;

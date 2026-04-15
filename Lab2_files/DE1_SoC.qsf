@@ -49,3 +49,7 @@ set_global_assignment -name SYSTEMVERILOG_FILE fullAdder.sv
 set_global_assignment -name SYSTEMVERILOG_FILE mux2_1_64b.sv
 set_global_assignment -name SYSTEMVERILOG_FILE mux4_1_64b.sv
 set_global_assignment -name SYSTEMVERILOG_FILE mux8_1_64b.sv
+set_global_assignment -name SYSTEMVERILOG_FILE flipBits.sv
+set_global_assignment -name SYSTEMVERILOG_FILE andBitwise.sv
+set_global_assignment -name SYSTEMVERILOG_FILE orBitwise.sv
+set_global_assignment -name SYSTEMVERILOG_FILE xorBitwise.sv
