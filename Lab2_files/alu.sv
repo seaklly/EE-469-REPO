@@ -4,5 +4,5 @@ module alu(A, B, cntrl, result, negative, zero, overflow, carry_out);
 	output logic[63:0] result;
 	output logic negative, zero, overflow, carry_out;
 	
-	mux8_1 head(cntrl);
+	mux8_1_64b head(cntrl);
 endmodule
