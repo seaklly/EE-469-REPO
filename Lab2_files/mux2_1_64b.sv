@@ -3,37 +3,28 @@
 // 2:1 MUX
 module mux2_1_64b(out, i0, i1, sel);
 	output logic [63:0] out;
-	input logic [63:0] i0, i1, 
+	input logic [63:0] i0, i1; 
 	input logic sel;
 	
-	logic and1, and2, not1;
-	
-	// assign out = (i1 & sel) | (i0 & ~sel);
-	
-	and #(50) g0 (and1 , i1 , sel);
+	logic [63:0] and1, and2;
+	logic not1;
 	not #(50) g1 (not1 , sel);
-	and #(50) g2 (and2 , i0, not1);
-	or #(50) g3 (out , and1 , and2);
+	
+	genvar i;
+	generate 
+
+	for(i=0; i<64; i++) begin: I
+		and #(50) g0 (and1[i] , i1[i] , sel);
+		and #(50) g2 (and2[i] , i0[i], not1);
+		or #(50) g3 (out[i] , and1[i] , and2[i]);
+	end
+	endgenerate
+
 	
 endmodule
 
 
 
-module mux2_1_testbench();
-	logic i0, i1, sel;
-	logic out;
-	mux2_1 dut (.out, .i0, .i1, .sel);
-	initial begin
-		sel=0; i0=0; i1=0; #60;
-		sel=0; i0=0; i1=1; #60;
-		sel=0; i0=1; i1=0; #60;
-		sel=0; i0=1; i1=1; #60;
-		sel=1; i0=0; i1=0; #60;
-		sel=1; i0=0; i1=1; #60;
-		sel=1; i0=1; i1=0; #60;
-		sel=1; i0=1; i1=1; #60;
-	end
-endmodule
 
 //888888888888888888888888888888888
 //88888888888888888____88888____888
