@@ -53,8 +53,6 @@ module alu(A, B, cntrl, result, negative, zero, overflow, carry_out);
 	xor #(50) overflowflag (overflow , resultCarry[63] , resultCarry[62]); // seeing if last two carry outs differ
 	and #(50) negativeflag (negative , result[63] , 1'b1 ); // checking most significant bit
 	and #(50) carryflag (carry_out , resultCarry[63] , 1'b1 ); // passing through result carry out
-	// missing zero flag:
-	
-	
+	zeroflag zerof(.num(result), .out(zero))
 	
 endmodule

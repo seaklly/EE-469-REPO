@@ -1,0 +1,6 @@
+module zeroflag(num, out);
+	input logic[63:0] num;
+	output logic out;
+	
+	
+endmodule
