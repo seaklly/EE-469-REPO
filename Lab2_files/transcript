@@ -1,10 +1,12 @@
 # Reading pref.tcl
 # Loading project lab2
+runlab.do
+# couldn't execute ".\runlab.do": no such file or directory
 do runlab.do
 # ** Warning: (vlib-34) Library already exists at "work".
 # Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 18:14:05 on Apr 15,2026
-# vlog -reportprogress 300 alu.sv alustim.sv andBitwise.sv flipBits.sv fullAdder.sv mux2_1_64b.sv mux4_1_64b.sv mux8_1_64b.sv orBitwise.sv xorBitwise.sv 
+# Start time: 17:44:53 on Apr 16,2026
+# vlog -reportprogress 300 alu.sv alustim.sv andBitwise.sv flipBits.sv fullAdder.sv mux2_1_64b.sv mux4_1_64b.sv mux8_1_64b.sv orBitwise.sv xorBitwise.sv zeroflag.sv 
 # -- Compiling module alu
 # -- Compiling module alustim
 # -- Compiling module andBitwise
@@ -15,13 +17,14 @@ do runlab.do
 # -- Compiling module mux8_1_64b
 # -- Compiling module orBitwise
 # -- Compiling module xorBitwise
+# -- Compiling module zeroflag
 # 
 # Top level modules:
 # 	alustim
-# End time: 18:14:05 on Apr 15,2026, Elapsed time: 0:00:00
+# End time: 17:44:53 on Apr 16,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # vsim -voptargs=""+acc"" -t 1ps -lib work alustim 
-# Start time: 18:14:05 on Apr 15,2026
+# Start time: 17:44:53 on Apr 16,2026
 # Loading sv_std.std
 # Loading work.alustim
 # Loading work.alu
@@ -33,465 +36,71 @@ do runlab.do
 # Loading work.mux8_1_64b
 # Loading work.mux4_1_64b
 # Loading work.mux2_1_64b
-# ** Error (suppressible): (vsim-3839) Variable '/alustim/dut/addOut[0]', driven via a port connection, is multiply driven. See alu.sv(9).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/I[0]/add File: alu.sv Line: 14
-# ** Error (suppressible): (vsim-3839) Variable '/alustim/dut/addCout[0]', driven via a port connection, is multiply driven. See alu.sv(9).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/I[0]/add File: alu.sv Line: 14
-# ** Warning: (vsim-3015) [PCDPC] - Port size (64) does not match connection size (1) for port 'out'. The port definition is at: flipBits.sv(2).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/negB File: alu.sv Line: 18
-# Error loading design
-# Error: Error loading design
-#        Pausing macro execution
-# MACRO ./runlab.do PAUSED at line 12
-do runlab.do
-# ** Warning: (vlib-34) Library already exists at "work".
-# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 18:17:44 on Apr 15,2026
-# vlog -reportprogress 300 alu.sv alustim.sv andBitwise.sv flipBits.sv fullAdder.sv mux2_1_64b.sv mux4_1_64b.sv mux8_1_64b.sv orBitwise.sv xorBitwise.sv 
-# -- Compiling module alu
-# -- Compiling module alustim
-# -- Compiling module andBitwise
-# -- Compiling module flipBits
-# -- Compiling module fullAdder
-# -- Compiling module mux2_1_64b
-# -- Compiling module mux4_1_64b
-# -- Compiling module mux8_1_64b
-# -- Compiling module orBitwise
-# -- Compiling module xorBitwise
-# 
-# Top level modules:
-# 	alustim
-# End time: 18:17:44 on Apr 15,2026, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# vsim -voptargs=""+acc"" -t 1ps -lib work alustim 
-# Start time: 18:14:05 on Apr 15,2026
-# Loading sv_std.std
-# Loading work.alustim
-# Loading work.alu
-# Loading work.fullAdder
-# Loading work.flipBits
-# Loading work.andBitwise
-# Loading work.orBitwise
-# Loading work.xorBitwise
-# Loading work.mux8_1_64b
-# Loading work.mux4_1_64b
-# Loading work.mux2_1_64b
-# ** Error (suppressible): (vsim-3839) Variable '/alustim/dut/addOut[0]', driven via a port connection, is multiply driven. See alu.sv(9).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/I[0]/add File: alu.sv Line: 14
-# ** Error (suppressible): (vsim-3839) Variable '/alustim/dut/addCout[0]', driven via a port connection, is multiply driven. See alu.sv(9).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/I[0]/add File: alu.sv Line: 14
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[0]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[1]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[2]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[3]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[4]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[5]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[6]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[7]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[8]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[9]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[10]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[11]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[12]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[13]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[14]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[15]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[16]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[17]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[18]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[19]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[20]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[21]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[22]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[23]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[24]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[25]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[26]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[27]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[28]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[29]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[30]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[31]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[32]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[33]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[34]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[35]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[36]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[37]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[38]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[39]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[40]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[41]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[42]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[43]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[44]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[45]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[46]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[47]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[48]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[49]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[50]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[51]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[52]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[53]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[54]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[55]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[56]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[57]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[58]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[59]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[60]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[61]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[62]/sub File: alu.sv Line: 23
-# ** Error: (vsim-3063) Port 'flipB' not found in the connected module (2nd connection).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/J[63]/sub File: alu.sv Line: 23
-# Error loading design
-# Error: Error loading design
-#        Pausing macro execution
-# MACRO ./runlab.do PAUSED at line 12
-do runlab.do
-# ** Warning: (vlib-34) Library already exists at "work".
-# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 18:18:27 on Apr 15,2026
-# vlog -reportprogress 300 alu.sv alustim.sv andBitwise.sv flipBits.sv fullAdder.sv mux2_1_64b.sv mux4_1_64b.sv mux8_1_64b.sv orBitwise.sv xorBitwise.sv 
-# -- Compiling module alu
-# -- Compiling module alustim
-# -- Compiling module andBitwise
-# -- Compiling module flipBits
-# -- Compiling module fullAdder
-# -- Compiling module mux2_1_64b
-# -- Compiling module mux4_1_64b
-# -- Compiling module mux8_1_64b
-# -- Compiling module orBitwise
-# -- Compiling module xorBitwise
-# 
-# Top level modules:
-# 	alustim
-# End time: 18:18:27 on Apr 15,2026, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# vsim -voptargs=""+acc"" -t 1ps -lib work alustim 
-# Start time: 18:14:05 on Apr 15,2026
-# Loading sv_std.std
-# Loading work.alustim
-# Loading work.alu
-# Loading work.fullAdder
-# Loading work.flipBits
-# Loading work.andBitwise
-# Loading work.orBitwise
-# Loading work.xorBitwise
-# Loading work.mux8_1_64b
-# Loading work.mux4_1_64b
-# Loading work.mux2_1_64b
-# ** Error (suppressible): (vsim-3839) Variable '/alustim/dut/addOut[0]', driven via a port connection, is multiply driven. See alu.sv(9).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/I[0]/add File: alu.sv Line: 14
-# ** Error (suppressible): (vsim-3839) Variable '/alustim/dut/addCout[0]', driven via a port connection, is multiply driven. See alu.sv(9).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/I[0]/add File: alu.sv Line: 14
-# Error loading design
-# Error: Error loading design
-#        Pausing macro execution
-# MACRO ./runlab.do PAUSED at line 12
-do runlab.do
-# ** Warning: (vlib-34) Library already exists at "work".
-# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 18:20:05 on Apr 15,2026
-# vlog -reportprogress 300 alu.sv alustim.sv andBitwise.sv flipBits.sv fullAdder.sv mux2_1_64b.sv mux4_1_64b.sv mux8_1_64b.sv orBitwise.sv xorBitwise.sv 
-# -- Compiling module alu
-# -- Compiling module alustim
-# -- Compiling module andBitwise
-# -- Compiling module flipBits
-# -- Compiling module fullAdder
-# -- Compiling module mux2_1_64b
-# -- Compiling module mux4_1_64b
-# -- Compiling module mux8_1_64b
-# -- Compiling module orBitwise
-# -- Compiling module xorBitwise
-# 
-# Top level modules:
-# 	alustim
-# End time: 18:20:05 on Apr 15,2026, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# vsim -voptargs=""+acc"" -t 1ps -lib work alustim 
-# Start time: 18:14:05 on Apr 15,2026
-# Loading sv_std.std
-# Loading work.alustim
-# Loading work.alu
-# Loading work.fullAdder
-# Loading work.flipBits
-# Loading work.andBitwise
-# Loading work.orBitwise
-# Loading work.xorBitwise
-# Loading work.mux8_1_64b
-# Loading work.mux4_1_64b
-# Loading work.mux2_1_64b
+# Loading work.zeroflag
+# ** Warning: (vsim-3015) [PCDPC] - Port size (64) does not match connection size (1) for port 'in2'. The port definition is at: mux8_1_64b.sv(2).
+#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/flags File: alu.sv Line: 50
+# ** Warning: (vsim-3015) [PCDPC] - Port size (64) does not match connection size (1) for port 'in3'. The port definition is at: mux8_1_64b.sv(2).
+#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/flags File: alu.sv Line: 50
 # .main_pane.wave.interior.cs.body.pw.wf
 # .main_pane.structure.interior.cs.body.struct
 # .main_pane.objects.interior.cs.body.tree
 #    0.00 ns testing PASS_A operations
-# ** Error: Assertion error.
-#    Time: 100 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 200 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 300 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 400 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 500 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 600 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 700 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 800 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 900 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 1 ms  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 1100 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 1200 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 1300 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 1400 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 1500 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 1600 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 1700 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 1800 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 1900 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 2 ms  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 2100 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 2200 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 2300 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 2400 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 2500 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 2600 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 2700 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 2800 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 2900 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 3 ms  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 3100 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 3200 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 3300 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 3400 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 3500 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 3600 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 3700 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 3800 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 3900 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 4 ms  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 4100 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 4200 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 4300 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 4400 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 4500 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 4600 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 4700 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 4800 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 4900 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 5 ms  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 5100 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 5200 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 5300 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 5400 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 5500 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 5600 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 5700 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 5800 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 5900 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 6 ms  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 6100 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 6200 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 6300 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 6400 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 6500 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 6600 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 6700 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 6800 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 6900 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 7 ms  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 7100 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 7200 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 7300 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 7400 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 7500 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 7600 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 7700 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 7800 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 7900 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 8 ms  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 8100 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 8200 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 8300 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 8400 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 8500 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 8600 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 8700 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 8800 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 8900 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 9 ms  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 9100 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 9200 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 9300 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 9400 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 9500 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 9600 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 9700 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 9800 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 9900 us  Scope: alustim File: alustim.sv Line: 46
-# ** Error: Assertion error.
-#    Time: 10 ms  Scope: alustim File: alustim.sv Line: 46
-# 10000000.00 ns testing addition
-# ** Error: Assertion error.
-#    Time: 10100 us  Scope: alustim File: alustim.sv Line: 53
-# End time: 18:24:21 on Apr 15,2026, Elapsed time: 0:10:16
-# Errors: 171, Warnings: 2
+# 1000.00 ns testing addition
+# 2000.00 ns testing subtraction
+# 3000.00 ns testing anding
+# 4000.00 ns testing oring
+# 5000.00 ns testing xoring
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf {C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/alu_wave.do}
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf {C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/alu_wave.do}
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 17:57:15 on Apr 16,2026
+# vlog -reportprogress 300 alu.sv alustim.sv andBitwise.sv flipBits.sv fullAdder.sv mux2_1_64b.sv mux4_1_64b.sv mux8_1_64b.sv orBitwise.sv xorBitwise.sv zeroflag.sv 
+# -- Compiling module alu
+# -- Compiling module alustim
+# -- Compiling module andBitwise
+# -- Compiling module flipBits
+# -- Compiling module fullAdder
+# -- Compiling module mux2_1_64b
+# -- Compiling module mux4_1_64b
+# -- Compiling module mux8_1_64b
+# -- Compiling module orBitwise
+# -- Compiling module xorBitwise
+# -- Compiling module zeroflag
+# 
+# Top level modules:
+# 	alustim
+# End time: 17:57:15 on Apr 16,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 17:57:17 on Apr 16,2026, Elapsed time: 0:12:24
+# Errors: 0, Warnings: 3
+# vsim -voptargs=""+acc"" -t 1ps -lib work alustim 
+# Start time: 17:57:17 on Apr 16,2026
+# Loading sv_std.std
+# Loading work.alustim
+# Loading work.alu
+# Loading work.fullAdder
+# Loading work.flipBits
+# Loading work.andBitwise
+# Loading work.orBitwise
+# Loading work.xorBitwise
+# Loading work.mux8_1_64b
+# Loading work.mux4_1_64b
+# Loading work.mux2_1_64b
+# Loading work.zeroflag
+# ** Warning: (vsim-3015) [PCDPC] - Port size (64) does not match connection size (1) for port 'in2'. The port definition is at: mux8_1_64b.sv(2).
+#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/flags File: alu.sv Line: 50
+# ** Warning: (vsim-3015) [PCDPC] - Port size (64) does not match connection size (1) for port 'in3'. The port definition is at: mux8_1_64b.sv(2).
+#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/flags File: alu.sv Line: 50
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+#    0.00 ns testing PASS_A operations
+# 1000.00 ns testing addition
+# 2000.00 ns testing subtraction
+# 3000.00 ns testing anding
+# 4000.00 ns testing oring
+# 5000.00 ns testing xoring
+# End time: 17:57:57 on Apr 16,2026, Elapsed time: 0:00:40
+# Errors: 0, Warnings: 3

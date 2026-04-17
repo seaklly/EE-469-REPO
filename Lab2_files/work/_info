@@ -11,49 +11,49 @@ cModel Technology
 Z0 dC:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files
 valu
 Z1 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
-Z2 !s110 1776302405
+Z2 !s110 1776387435
 !i10b 1
-!s100 dG8Z7S0?zS`e3d2Od;d<23
+!s100 5lW9Zj5KVn6OJAf1EfMT93
 Z3 !s11b Dg1SIo80bB@j0V0VzS_@n1
-IQY7LP`UhfEjlFWcZ`hmAi2
+I90I]cl=4OgDKeebo5M?G=2
 Z4 VDg1SIo80bB@j0V0VzS_@n1
 S1
 R0
-w1776302400
+w1776386648
 8alu.sv
 Falu.sv
-!i122 22
-L0 1 35
+!i122 32
+L0 2 57
 Z5 OV;L;2020.1;71
 r1
 !s85 0
 31
-Z6 !s108 1776302405.000000
-!s107 xorBitwise.sv|orBitwise.sv|mux8_1_64b.sv|mux4_1_64b.sv|mux2_1_64b.sv|fullAdder.sv|flipBits.sv|andBitwise.sv|alustim.sv|alu.sv|
-Z7 !s90 -reportprogress|300|alu.sv|alustim.sv|andBitwise.sv|flipBits.sv|fullAdder.sv|mux2_1_64b.sv|mux4_1_64b.sv|mux8_1_64b.sv|orBitwise.sv|xorBitwise.sv|
+Z6 !s108 1776387435.000000
+!s107 zeroflag.sv|xorBitwise.sv|orBitwise.sv|mux8_1_64b.sv|mux4_1_64b.sv|mux2_1_64b.sv|fullAdder.sv|flipBits.sv|andBitwise.sv|alustim.sv|alu.sv|
+Z7 !s90 -reportprogress|300|alu.sv|alustim.sv|andBitwise.sv|flipBits.sv|fullAdder.sv|mux2_1_64b.sv|mux4_1_64b.sv|mux8_1_64b.sv|orBitwise.sv|xorBitwise.sv|zeroflag.sv|
 !i113 1
 Z8 tCvgOpt 0
 valustim
 R1
 R2
 !i10b 1
-!s100 2TIB?1cWN=T6iSRoJZ`IX3
+!s100 cHzG4fNRlR1iokH;JhdY51
 R3
-I3k[Fd?nWnChMjLnnB<nbn3
+I:0i7@zUgOboOAz5<EG[;E0
 R4
 S1
 R0
-w1776106173
+w1776387423
 8alustim.sv
 Falustim.sv
-!i122 22
-L0 20 37
+!i122 32
+L0 20 66
 R5
 r1
 !s85 0
 31
 R6
-Z9 !s107 xorBitwise.sv|orBitwise.sv|mux8_1_64b.sv|mux4_1_64b.sv|mux2_1_64b.sv|fullAdder.sv|flipBits.sv|andBitwise.sv|alustim.sv|alu.sv|
+Z9 !s107 zeroflag.sv|xorBitwise.sv|orBitwise.sv|mux8_1_64b.sv|mux4_1_64b.sv|mux2_1_64b.sv|fullAdder.sv|flipBits.sv|andBitwise.sv|alustim.sv|alu.sv|
 R7
 !i113 1
 R8
@@ -70,8 +70,8 @@ R0
 Z10 w1776298200
 8andBitwise.sv
 FandBitwise.sv
-!i122 22
-Z11 L0 2 11
+!i122 32
+L0 2 11
 R5
 r1
 !s85 0
@@ -86,17 +86,17 @@ vflipBits
 R1
 R2
 !i10b 1
-!s100 O=>hCjO1jKPcADCNLFj6l1
+!s100 LC]1BImCf`RINDEcD92VF3
 R3
-Ic<4L<XNZBKIzRz^7CZIU`0
+I=Bg4JM[5X0nFI2cFUkEdj3
 R4
 S1
 R0
-R10
+w1776387177
 8flipBits.sv
 FflipBits.sv
-!i122 22
-R11
+!i122 32
+L0 3 22
 R5
 r1
 !s85 0
@@ -120,8 +120,8 @@ R0
 w1776232109
 8fullAdder.sv
 FfullAdder.sv
-!i122 22
-Z12 L0 2 12
+!i122 32
+Z11 L0 2 12
 R5
 r1
 !s85 0
@@ -142,10 +142,10 @@ I=KWQV3XUgXXCXEH9`02Ag1
 R4
 S1
 R0
-w1776299281
+w1776312941
 8mux2_1_64b.sv
 Fmux2_1_64b.sv
-!i122 22
+!i122 32
 L0 4 21
 R5
 r1
@@ -190,10 +190,10 @@ IeXP`mlYZ>16KQ0D]RFHM02
 R4
 S1
 R0
-Z13 w1776300883
+Z12 w1776300883
 8mux4_1_64b.sv
 Fmux4_1_64b.sv
-!i122 22
+!i122 32
 L0 2 9
 R5
 r1
@@ -214,11 +214,11 @@ IlEme:J^a[]jV7mJ2R7>[W3
 R4
 S1
 R0
-R13
+R12
 8mux8_1_64b.sv
 Fmux8_1_64b.sv
-!i122 22
-R12
+!i122 32
+R11
 R5
 r1
 !s85 0
@@ -241,8 +241,8 @@ R0
 R10
 8orBitwise.sv
 ForBitwise.sv
-!i122 22
-R12
+!i122 32
+R11
 R5
 r1
 !s85 0
@@ -266,8 +266,8 @@ R0
 R10
 8xorBitwise.sv
 FxorBitwise.sv
-!i122 22
-R12
+!i122 32
+R11
 R5
 r1
 !s85 0
@@ -278,3 +278,27 @@ R7
 !i113 1
 R8
 nxor@bitwise
+vzeroflag
+R1
+R2
+!i10b 1
+!s100 J=<WOmX[dKdjmVMID<6ma1
+R3
+I3TMCPVO6M?E4V4c0AXj=z3
+R4
+S1
+R0
+w1776375614
+8zeroflag.sv
+Fzeroflag.sv
+!i122 32
+L0 2 14
+R5
+r1
+!s85 0
+31
+R6
+R9
+R7
+!i113 1
+R8

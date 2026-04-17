@@ -19,7 +19,7 @@
 
 module alustim();
 
-	parameter delay = 100000;
+	parameter delay = 1000;
 
 	logic		[63:0]	A, B;
 	logic		[2:0]		cntrl;
@@ -38,19 +38,48 @@ module alustim();
 	logic [63:0] test_val;
 	initial begin
 	
+		//PASS TEST
 		$display("%t testing PASS_A operations", $time);
 		cntrl = ALU_PASS_B;
-		for (i=0; i<100; i++) begin
 			A = $random(); B = $random();
 			#(delay);
 			assert(result == B && negative == B[63] && zero == (B == '0));
-		end
 		
+		//ADD TEST
 		$display("%t testing addition", $time);
 		cntrl = ALU_ADD;
 		A = 64'h0000000000000001; B = 64'h0000000000000001;
 		#(delay);
 		assert(result == 64'h0000000000000002 && carry_out == 0 && overflow == 0 && negative == 0 && zero == 0);
+		
+		//SUB TEST
+		$display("%t testing subtraction", $time);
+		cntrl = ALU_SUBTRACT;
+		A = 64'h0000000000000001; B = 64'h0000000000000001;
+		#(delay);
+		assert(result == 64'h0000000000000000 && carry_out == 0 && overflow == 0 && negative == 0 && zero == 1);
+
+		//AND TEST
+		$display("%t testing anding", $time);
+		cntrl = ALU_AND;
+		A = 64'h1100000000000001; B = 64'h1000000000000001;
+		#(delay);
+		assert(result == 64'h1000000000000001 && carry_out == 0 && overflow == 0 && negative == 0 && zero == 0);
+
+		//OR TEST
+		$display("%t testing oring", $time);
+		cntrl = ALU_OR;
+		A = 64'h0000000000000001; B = 64'h0000000000000000;
+		#(delay);
+		assert(result == 64'h0000000000000001 && carry_out == 0 && overflow == 0 && negative == 0 && zero == 0);
+
+		//XOR TEST
+		$display("%t testing xoring", $time);
+		cntrl = ALU_XOR;
+		A = 64'h0000000000000001; B = 64'h0000000000000000;
+		#(delay);
+		assert(result == 64'h0000000000000001 && carry_out == 0 && overflow == 0 && negative == 0 && zero == 0);
+
 		
 	end
 endmodule

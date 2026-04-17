@@ -264,6 +264,10 @@
 					"strict" : false
 				},
 				{
+					"name" : "zero",
+					"strict" : false
+				},
+				{
 					"name" : "cntrl[1]",
 					"strict" : false
 				},

@@ -24,14 +24,14 @@ module alu(A, B, cntrl, result, negative, zero, overflow, carry_out);
 	flipBits negB(.in(B), .out(flipB));
 	
 	// SUBTRACT FIRST
-	fullAdder subFirst(.A(A[0]), .B(B[0]), .cin(1'b0), .sum(subOut[0]), .cout(subCout[0]));
+	fullAdder subFirst(.A(A[0]), .B(flipB[0]), .cin(1'b0), .sum(subOut[0]), .cout(subCout[0]));
 	
 	// SUBTRACT THE REST
 	genvar j;
 	generate
 
 	for(j=1; j<64; j++) begin: J
-		fullAdder sub(.A(A[j]), .B(flipB[j]), .cin(subCout[j]), .sum(subOut[j]), .cout(subCout[j]));
+		fullAdder sub(.A(A[j]), .B(flipB[j]), .cin(subCout[j - 1]), .sum(subOut[j]), .cout(subCout[j]));
 	end
 	endgenerate
 	
@@ -53,6 +53,6 @@ module alu(A, B, cntrl, result, negative, zero, overflow, carry_out);
 	xor #(50) overflowflag (overflow , resultCarry[63] , resultCarry[62]); // seeing if last two carry outs differ
 	and #(50) negativeflag (negative , result[63] , 1'b1 ); // checking most significant bit
 	and #(50) carryflag (carry_out , resultCarry[63] , 1'b1 ); // passing through result carry out
-	zeroflag zerof(.num(result), .out(zero))
+	zeroflag zerof(.num(result), .out(zero));
 	
 endmodule

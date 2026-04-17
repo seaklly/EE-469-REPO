@@ -1,5 +1,5 @@
 Analysis & Synthesis report for DE1_SoC
-Wed Apr 15 21:29:45 2026
+Thu Apr 16 17:58:12 2026
 Quartus Prime Version 17.0.0 Build 595 04/25/2017 SJ Lite Edition
 
 
@@ -13,19 +13,82 @@ Quartus Prime Version 17.0.0 Build 595 04/25/2017 SJ Lite Edition
   5. Analysis & Synthesis Source Files Read
   6. Analysis & Synthesis Resource Usage Summary
   7. Analysis & Synthesis Resource Utilization by Entity
-  8. Logic Cells Representing Combinational Loops
-  9. General Register Statistics
- 10. Multiplexer Restructuring Statistics (Restructuring Performed)
- 11. Port Connectivity Checks: "mux8_1_64b:flags"
- 12. Port Connectivity Checks: "mux8_1_64b:head"
+  8. General Register Statistics
+  9. Multiplexer Restructuring Statistics (Restructuring Performed)
+ 10. Port Connectivity Checks: "mux8_1_64b:flags"
+ 11. Port Connectivity Checks: "mux8_1_64b:head"
+ 12. Port Connectivity Checks: "fullAdder:J[63].sub"
  13. Port Connectivity Checks: "fullAdder:subFirst"
- 14. Port Connectivity Checks: "flipBits:negB"
- 15. Port Connectivity Checks: "fullAdder:I[63].add"
- 16. Port Connectivity Checks: "fullAdder:addFirst"
- 17. Post-Synthesis Netlist Statistics for Top Partition
- 18. Elapsed Time Per Partition
- 19. Analysis & Synthesis Messages
- 20. Analysis & Synthesis Suppressed Messages
+ 14. Port Connectivity Checks: "flipBits:negB|fullAdder:J[63].add"
+ 15. Port Connectivity Checks: "flipBits:negB|fullAdder:J[62].add"
+ 16. Port Connectivity Checks: "flipBits:negB|fullAdder:J[61].add"
+ 17. Port Connectivity Checks: "flipBits:negB|fullAdder:J[60].add"
+ 18. Port Connectivity Checks: "flipBits:negB|fullAdder:J[59].add"
+ 19. Port Connectivity Checks: "flipBits:negB|fullAdder:J[58].add"
+ 20. Port Connectivity Checks: "flipBits:negB|fullAdder:J[57].add"
+ 21. Port Connectivity Checks: "flipBits:negB|fullAdder:J[56].add"
+ 22. Port Connectivity Checks: "flipBits:negB|fullAdder:J[55].add"
+ 23. Port Connectivity Checks: "flipBits:negB|fullAdder:J[54].add"
+ 24. Port Connectivity Checks: "flipBits:negB|fullAdder:J[53].add"
+ 25. Port Connectivity Checks: "flipBits:negB|fullAdder:J[52].add"
+ 26. Port Connectivity Checks: "flipBits:negB|fullAdder:J[51].add"
+ 27. Port Connectivity Checks: "flipBits:negB|fullAdder:J[50].add"
+ 28. Port Connectivity Checks: "flipBits:negB|fullAdder:J[49].add"
+ 29. Port Connectivity Checks: "flipBits:negB|fullAdder:J[48].add"
+ 30. Port Connectivity Checks: "flipBits:negB|fullAdder:J[47].add"
+ 31. Port Connectivity Checks: "flipBits:negB|fullAdder:J[46].add"
+ 32. Port Connectivity Checks: "flipBits:negB|fullAdder:J[45].add"
+ 33. Port Connectivity Checks: "flipBits:negB|fullAdder:J[44].add"
+ 34. Port Connectivity Checks: "flipBits:negB|fullAdder:J[43].add"
+ 35. Port Connectivity Checks: "flipBits:negB|fullAdder:J[42].add"
+ 36. Port Connectivity Checks: "flipBits:negB|fullAdder:J[41].add"
+ 37. Port Connectivity Checks: "flipBits:negB|fullAdder:J[40].add"
+ 38. Port Connectivity Checks: "flipBits:negB|fullAdder:J[39].add"
+ 39. Port Connectivity Checks: "flipBits:negB|fullAdder:J[38].add"
+ 40. Port Connectivity Checks: "flipBits:negB|fullAdder:J[37].add"
+ 41. Port Connectivity Checks: "flipBits:negB|fullAdder:J[36].add"
+ 42. Port Connectivity Checks: "flipBits:negB|fullAdder:J[35].add"
+ 43. Port Connectivity Checks: "flipBits:negB|fullAdder:J[34].add"
+ 44. Port Connectivity Checks: "flipBits:negB|fullAdder:J[33].add"
+ 45. Port Connectivity Checks: "flipBits:negB|fullAdder:J[32].add"
+ 46. Port Connectivity Checks: "flipBits:negB|fullAdder:J[31].add"
+ 47. Port Connectivity Checks: "flipBits:negB|fullAdder:J[30].add"
+ 48. Port Connectivity Checks: "flipBits:negB|fullAdder:J[29].add"
+ 49. Port Connectivity Checks: "flipBits:negB|fullAdder:J[28].add"
+ 50. Port Connectivity Checks: "flipBits:negB|fullAdder:J[27].add"
+ 51. Port Connectivity Checks: "flipBits:negB|fullAdder:J[26].add"
+ 52. Port Connectivity Checks: "flipBits:negB|fullAdder:J[25].add"
+ 53. Port Connectivity Checks: "flipBits:negB|fullAdder:J[24].add"
+ 54. Port Connectivity Checks: "flipBits:negB|fullAdder:J[23].add"
+ 55. Port Connectivity Checks: "flipBits:negB|fullAdder:J[22].add"
+ 56. Port Connectivity Checks: "flipBits:negB|fullAdder:J[21].add"
+ 57. Port Connectivity Checks: "flipBits:negB|fullAdder:J[20].add"
+ 58. Port Connectivity Checks: "flipBits:negB|fullAdder:J[19].add"
+ 59. Port Connectivity Checks: "flipBits:negB|fullAdder:J[18].add"
+ 60. Port Connectivity Checks: "flipBits:negB|fullAdder:J[17].add"
+ 61. Port Connectivity Checks: "flipBits:negB|fullAdder:J[16].add"
+ 62. Port Connectivity Checks: "flipBits:negB|fullAdder:J[15].add"
+ 63. Port Connectivity Checks: "flipBits:negB|fullAdder:J[14].add"
+ 64. Port Connectivity Checks: "flipBits:negB|fullAdder:J[13].add"
+ 65. Port Connectivity Checks: "flipBits:negB|fullAdder:J[12].add"
+ 66. Port Connectivity Checks: "flipBits:negB|fullAdder:J[11].add"
+ 67. Port Connectivity Checks: "flipBits:negB|fullAdder:J[10].add"
+ 68. Port Connectivity Checks: "flipBits:negB|fullAdder:J[9].add"
+ 69. Port Connectivity Checks: "flipBits:negB|fullAdder:J[8].add"
+ 70. Port Connectivity Checks: "flipBits:negB|fullAdder:J[7].add"
+ 71. Port Connectivity Checks: "flipBits:negB|fullAdder:J[6].add"
+ 72. Port Connectivity Checks: "flipBits:negB|fullAdder:J[5].add"
+ 73. Port Connectivity Checks: "flipBits:negB|fullAdder:J[4].add"
+ 74. Port Connectivity Checks: "flipBits:negB|fullAdder:J[3].add"
+ 75. Port Connectivity Checks: "flipBits:negB|fullAdder:J[2].add"
+ 76. Port Connectivity Checks: "flipBits:negB|fullAdder:J[1].add"
+ 77. Port Connectivity Checks: "flipBits:negB|fullAdder:first"
+ 78. Port Connectivity Checks: "fullAdder:I[63].add"
+ 79. Port Connectivity Checks: "fullAdder:addFirst"
+ 80. Post-Synthesis Netlist Statistics for Top Partition
+ 81. Elapsed Time Per Partition
+ 82. Analysis & Synthesis Messages
+ 83. Analysis & Synthesis Suppressed Messages
 
 
 
@@ -52,7 +115,7 @@ agreement for further details.
 +-------------------------------------------------------------------------------+
 ; Analysis & Synthesis Summary                                                  ;
 +---------------------------------+---------------------------------------------+
-; Analysis & Synthesis Status     ; Successful - Wed Apr 15 21:29:45 2026       ;
+; Analysis & Synthesis Status     ; Successful - Thu Apr 16 17:58:12 2026       ;
 ; Quartus Prime Version           ; 17.0.0 Build 595 04/25/2017 SJ Lite Edition ;
 ; Revision Name                   ; DE1_SoC                                     ;
 ; Top-level Entity Name           ; alu                                         ;
@@ -189,6 +252,7 @@ agreement for further details.
 ; andBitwise.sv                    ; yes             ; User SystemVerilog HDL File  ; C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/andBitwise.sv ;         ;
 ; orBitwise.sv                     ; yes             ; User SystemVerilog HDL File  ; C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/orBitwise.sv  ;         ;
 ; xorBitwise.sv                    ; yes             ; User SystemVerilog HDL File  ; C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/xorBitwise.sv ;         ;
+; zeroflag.sv                      ; yes             ; User SystemVerilog HDL File  ; C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/zeroflag.sv   ;         ;
 +----------------------------------+-----------------+------------------------------+----------------------------------------------------------------------+---------+
 
 
@@ -197,14 +261,14 @@ agreement for further details.
 +---------------------------------------------+----------------+
 ; Resource                                    ; Usage          ;
 +---------------------------------------------+----------------+
-; Estimate of Logic utilization (ALMs needed) ; 201            ;
+; Estimate of Logic utilization (ALMs needed) ; 258            ;
 ;                                             ;                ;
-; Combinational ALUT usage for logic          ; 308            ;
-;     -- 7 input functions                    ; 25             ;
-;     -- 6 input functions                    ; 68             ;
-;     -- 5 input functions                    ; 30             ;
-;     -- 4 input functions                    ; 42             ;
-;     -- <=3 input functions                  ; 143            ;
+; Combinational ALUT usage for logic          ; 378            ;
+;     -- 7 input functions                    ; 62             ;
+;     -- 6 input functions                    ; 75             ;
+;     -- 5 input functions                    ; 55             ;
+;     -- 4 input functions                    ; 63             ;
+;     -- <=3 input functions                  ; 123            ;
 ;                                             ;                ;
 ; Dedicated logic registers                   ; 0              ;
 ;                                             ;                ;
@@ -213,221 +277,187 @@ agreement for further details.
 ; Total DSP Blocks                            ; 0              ;
 ;                                             ;                ;
 ; Maximum fan-out node                        ; cntrl[0]~input ;
-; Maximum fan-out                             ; 109            ;
-; Total fan-out                               ; 1527           ;
-; Average fan-out                             ; 2.16           ;
+; Maximum fan-out                             ; 65             ;
+; Total fan-out                               ; 1980           ;
+; Average fan-out                             ; 2.55           ;
 +---------------------------------------------+----------------+
 
 
-+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-; Analysis & Synthesis Resource Utilization by Entity                                                                                                                                                                 ;
-+----------------------------+---------------------+---------------------------+-------------------+------------+------+--------------+--------------------------------------------------+-------------+--------------+
-; Compilation Hierarchy Node ; Combinational ALUTs ; Dedicated Logic Registers ; Block Memory Bits ; DSP Blocks ; Pins ; Virtual Pins ; Full Hierarchy Name                              ; Entity Name ; Library Name ;
-+----------------------------+---------------------+---------------------------+-------------------+------------+------+--------------+--------------------------------------------------+-------------+--------------+
-; |alu                       ; 308 (0)             ; 0 (0)                     ; 0                 ; 0          ; 199  ; 0            ; |alu                                             ; alu         ; work         ;
-;    |andBitwise:anded|      ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|andBitwise:anded                            ; andBitwise  ; work         ;
-;    |fullAdder:I[10].add|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[10].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[11].add|   ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[11].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[12].add|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[12].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[13].add|   ; 4 (4)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[13].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[14].add|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[14].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[15].add|   ; 3 (3)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[15].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[16].add|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[16].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[17].add|   ; 3 (3)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[17].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[18].add|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[18].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[19].add|   ; 4 (4)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[19].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[1].add|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[1].add                          ; fullAdder   ; work         ;
-;    |fullAdder:I[20].add|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[20].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[21].add|   ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[21].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[22].add|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[22].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[23].add|   ; 4 (4)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[23].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[24].add|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[24].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[25].add|   ; 3 (3)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[25].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[26].add|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[26].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[27].add|   ; 3 (3)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[27].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[28].add|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[28].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[29].add|   ; 4 (4)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[29].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[30].add|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[30].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[31].add|   ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[31].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[32].add|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[32].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[33].add|   ; 4 (4)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[33].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[34].add|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[34].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[35].add|   ; 3 (3)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[35].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[36].add|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[36].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[37].add|   ; 3 (3)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[37].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[38].add|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[38].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[39].add|   ; 3 (3)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[39].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[3].add|    ; 4 (4)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[3].add                          ; fullAdder   ; work         ;
-;    |fullAdder:I[40].add|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[40].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[41].add|   ; 3 (3)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[41].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[42].add|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[42].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[43].add|   ; 4 (4)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[43].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[44].add|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[44].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[45].add|   ; 3 (3)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[45].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[46].add|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[46].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[47].add|   ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[47].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[48].add|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[48].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[49].add|   ; 4 (4)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[49].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[4].add|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[4].add                          ; fullAdder   ; work         ;
-;    |fullAdder:I[50].add|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[50].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[51].add|   ; 3 (3)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[51].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[52].add|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[52].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[53].add|   ; 4 (4)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[53].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[54].add|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[54].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[55].add|   ; 3 (3)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[55].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[56].add|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[56].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[57].add|   ; 3 (3)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[57].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[58].add|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[58].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[59].add|   ; 4 (4)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[59].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[5].add|    ; 3 (3)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[5].add                          ; fullAdder   ; work         ;
-;    |fullAdder:I[60].add|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[60].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[61].add|   ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[61].add                         ; fullAdder   ; work         ;
-;    |fullAdder:I[6].add|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[6].add                          ; fullAdder   ; work         ;
-;    |fullAdder:I[7].add|    ; 3 (3)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[7].add                          ; fullAdder   ; work         ;
-;    |fullAdder:I[8].add|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[8].add                          ; fullAdder   ; work         ;
-;    |fullAdder:I[9].add|    ; 4 (4)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[9].add                          ; fullAdder   ; work         ;
-;    |fullAdder:J[10].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[10].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[11].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[11].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[12].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[12].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[13].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[13].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[14].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[14].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[15].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[15].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[16].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[16].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[17].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[17].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[18].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[18].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[19].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[19].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[1].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[1].sub                          ; fullAdder   ; work         ;
-;    |fullAdder:J[20].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[20].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[21].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[21].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[22].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[22].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[23].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[23].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[24].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[24].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[25].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[25].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[26].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[26].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[27].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[27].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[28].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[28].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[29].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[29].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[2].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[2].sub                          ; fullAdder   ; work         ;
-;    |fullAdder:J[30].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[30].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[31].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[31].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[32].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[32].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[33].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[33].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[34].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[34].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[35].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[35].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[36].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[36].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[37].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[37].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[38].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[38].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[39].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[39].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[3].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[3].sub                          ; fullAdder   ; work         ;
-;    |fullAdder:J[40].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[40].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[41].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[41].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[42].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[42].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[43].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[43].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[44].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[44].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[45].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[45].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[46].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[46].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[47].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[47].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[48].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[48].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[49].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[49].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[4].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[4].sub                          ; fullAdder   ; work         ;
-;    |fullAdder:J[50].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[50].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[51].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[51].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[52].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[52].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[53].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[53].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[54].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[54].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[55].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[55].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[56].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[56].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[57].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[57].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[58].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[58].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[59].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[59].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[5].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[5].sub                          ; fullAdder   ; work         ;
-;    |fullAdder:J[60].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[60].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[61].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[61].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[62].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[62].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[63].sub|   ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[63].sub                         ; fullAdder   ; work         ;
-;    |fullAdder:J[6].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[6].sub                          ; fullAdder   ; work         ;
-;    |fullAdder:J[7].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[7].sub                          ; fullAdder   ; work         ;
-;    |fullAdder:J[8].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[8].sub                          ; fullAdder   ; work         ;
-;    |fullAdder:J[9].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[9].sub                          ; fullAdder   ; work         ;
-;    |mux8_1_64b:head|       ; 117 (0)             ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|mux8_1_64b:head                             ; mux8_1_64b  ; work         ;
-;       |mux2_1_64b:m2|      ; 76 (76)             ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|mux8_1_64b:head|mux2_1_64b:m2               ; mux2_1_64b  ; work         ;
-;       |mux4_1_64b:m0|      ; 41 (0)              ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|mux8_1_64b:head|mux4_1_64b:m0               ; mux4_1_64b  ; work         ;
-;          |mux2_1_64b:m1|   ; 41 (41)             ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|mux8_1_64b:head|mux4_1_64b:m0|mux2_1_64b:m1 ; mux2_1_64b  ; work         ;
-+----------------------------+---------------------+---------------------------+-------------------+------------+------+--------------+--------------------------------------------------+-------------+--------------+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Resource Utilization by Entity                                                                                                                                                                  ;
++-----------------------------+---------------------+---------------------------+-------------------+------------+------+--------------+--------------------------------------------------+-------------+--------------+
+; Compilation Hierarchy Node  ; Combinational ALUTs ; Dedicated Logic Registers ; Block Memory Bits ; DSP Blocks ; Pins ; Virtual Pins ; Full Hierarchy Name                              ; Entity Name ; Library Name ;
++-----------------------------+---------------------+---------------------------+-------------------+------------+------+--------------+--------------------------------------------------+-------------+--------------+
+; |alu                        ; 378 (0)             ; 0 (0)                     ; 0                 ; 0          ; 199  ; 0            ; |alu                                             ; alu         ; work         ;
+;    |andBitwise:anded|       ; 11 (11)             ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|andBitwise:anded                            ; andBitwise  ; work         ;
+;    |flipBits:negB|          ; 72 (0)              ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB                               ; flipBits    ; work         ;
+;       |fullAdder:J[10].add| ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[10].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[11].add| ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[11].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[13].add| ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[13].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[14].add| ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[14].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[16].add| ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[16].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[18].add| ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[18].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[19].add| ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[19].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[20].add| ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[20].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[21].add| ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[21].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[23].add| ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[23].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[24].add| ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[24].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[25].add| ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[25].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[26].add| ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[26].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[28].add| ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[28].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[29].add| ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[29].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[30].add| ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[30].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[31].add| ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[31].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[32].add| ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[32].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[33].add| ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[33].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[34].add| ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[34].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[35].add| ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[35].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[36].add| ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[36].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[37].add| ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[37].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[38].add| ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[38].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[39].add| ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[39].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[3].add|  ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[3].add            ; fullAdder   ; work         ;
+;       |fullAdder:J[40].add| ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[40].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[41].add| ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[41].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[42].add| ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[42].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[43].add| ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[43].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[44].add| ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[44].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[45].add| ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[45].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[46].add| ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[46].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[47].add| ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[47].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[48].add| ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[48].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[49].add| ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[49].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[4].add|  ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[4].add            ; fullAdder   ; work         ;
+;       |fullAdder:J[50].add| ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[50].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[51].add| ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[51].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[52].add| ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[52].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[53].add| ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[53].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[54].add| ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[54].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[55].add| ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[55].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[56].add| ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[56].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[57].add| ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[57].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[58].add| ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[58].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[59].add| ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[59].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[5].add|  ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[5].add            ; fullAdder   ; work         ;
+;       |fullAdder:J[60].add| ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[60].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[61].add| ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[61].add           ; fullAdder   ; work         ;
+;       |fullAdder:J[6].add|  ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[6].add            ; fullAdder   ; work         ;
+;       |fullAdder:J[7].add|  ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[7].add            ; fullAdder   ; work         ;
+;       |fullAdder:J[8].add|  ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[8].add            ; fullAdder   ; work         ;
+;       |fullAdder:J[9].add|  ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|flipBits:negB|fullAdder:J[9].add            ; fullAdder   ; work         ;
+;    |fullAdder:I[10].add|    ; 3 (3)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[10].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[11].add|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[11].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[12].add|    ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[12].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[13].add|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[13].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[15].add|    ; 4 (4)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[15].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[17].add|    ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[17].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[18].add|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[18].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[20].add|    ; 4 (4)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[20].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[22].add|    ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[22].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[23].add|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[23].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[25].add|    ; 3 (3)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[25].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[26].add|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[26].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[27].add|    ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[27].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[28].add|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[28].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[2].add|     ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[2].add                          ; fullAdder   ; work         ;
+;    |fullAdder:I[30].add|    ; 4 (4)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[30].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[32].add|    ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[32].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[34].add|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[34].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[35].add|    ; 4 (4)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[35].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[37].add|    ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[37].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[38].add|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[38].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[3].add|     ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[3].add                          ; fullAdder   ; work         ;
+;    |fullAdder:I[40].add|    ; 4 (4)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[40].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[42].add|    ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[42].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[43].add|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[43].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[45].add|    ; 3 (3)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[45].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[46].add|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[46].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[47].add|    ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[47].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[49].add|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[49].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[50].add|    ; 3 (3)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[50].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[51].add|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[51].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[52].add|    ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[52].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[54].add|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[54].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[55].add|    ; 3 (3)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[55].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[56].add|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[56].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[57].add|    ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[57].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[59].add|    ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[59].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[5].add|     ; 4 (4)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[5].add                          ; fullAdder   ; work         ;
+;    |fullAdder:I[60].add|    ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[60].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[61].add|    ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[61].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[62].add|    ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[62].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[63].add|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[63].add                         ; fullAdder   ; work         ;
+;    |fullAdder:I[7].add|     ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[7].add                          ; fullAdder   ; work         ;
+;    |fullAdder:I[8].add|     ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:I[8].add                          ; fullAdder   ; work         ;
+;    |fullAdder:J[10].sub|    ; 4 (4)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[10].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[11].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[11].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[12].sub|    ; 5 (5)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[12].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[13].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[13].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[14].sub|    ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[14].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[15].sub|    ; 4 (4)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[15].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[16].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[16].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[17].sub|    ; 5 (5)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[17].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[18].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[18].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[19].sub|    ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[19].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[20].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[20].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[21].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[21].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[22].sub|    ; 4 (4)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[22].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[23].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[23].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[24].sub|    ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[24].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[25].sub|    ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[25].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[26].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[26].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[27].sub|    ; 4 (4)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[27].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[28].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[28].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[29].sub|    ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[29].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[2].sub|     ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[2].sub                          ; fullAdder   ; work         ;
+;    |fullAdder:J[30].sub|    ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[30].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[31].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[31].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[32].sub|    ; 5 (5)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[32].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[33].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[33].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[34].sub|    ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[34].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[35].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[35].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[36].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[36].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[37].sub|    ; 5 (5)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[37].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[38].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[38].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[39].sub|    ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[39].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[3].sub|     ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[3].sub                          ; fullAdder   ; work         ;
+;    |fullAdder:J[40].sub|    ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[40].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[41].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[41].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[42].sub|    ; 5 (5)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[42].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[43].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[43].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[44].sub|    ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[44].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[45].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[45].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[46].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[46].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[47].sub|    ; 4 (4)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[47].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[48].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[48].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[49].sub|    ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[49].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[4].sub|     ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[4].sub                          ; fullAdder   ; work         ;
+;    |fullAdder:J[50].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[50].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[51].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[51].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[52].sub|    ; 4 (4)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[52].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[53].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[53].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[54].sub|    ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[54].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[55].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[55].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[56].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[56].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[57].sub|    ; 4 (4)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[57].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[58].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[58].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[59].sub|    ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[59].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[5].sub|     ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[5].sub                          ; fullAdder   ; work         ;
+;    |fullAdder:J[60].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[60].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[61].sub|    ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[61].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[62].sub|    ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[62].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[63].sub|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[63].sub                         ; fullAdder   ; work         ;
+;    |fullAdder:J[6].sub|     ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[6].sub                          ; fullAdder   ; work         ;
+;    |fullAdder:J[7].sub|     ; 5 (5)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[7].sub                          ; fullAdder   ; work         ;
+;    |fullAdder:J[8].sub|     ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[8].sub                          ; fullAdder   ; work         ;
+;    |fullAdder:J[9].sub|     ; 2 (2)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|fullAdder:J[9].sub                          ; fullAdder   ; work         ;
+;    |mux8_1_64b:head|        ; 65 (0)              ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|mux8_1_64b:head                             ; mux8_1_64b  ; work         ;
+;       |mux2_1_64b:m2|       ; 64 (64)             ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|mux8_1_64b:head|mux2_1_64b:m2               ; mux2_1_64b  ; work         ;
+;       |mux4_1_64b:m0|       ; 1 (0)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|mux8_1_64b:head|mux4_1_64b:m0               ; mux4_1_64b  ; work         ;
+;          |mux2_1_64b:m1|    ; 1 (1)               ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|mux8_1_64b:head|mux4_1_64b:m0|mux2_1_64b:m1 ; mux2_1_64b  ; work         ;
+;    |zeroflag:zerof|         ; 16 (16)             ; 0 (0)                     ; 0                 ; 0          ; 0    ; 0            ; |alu|zeroflag:zerof                              ; zeroflag    ; work         ;
++-----------------------------+---------------------+---------------------------+-------------------+------------+------+--------------+--------------------------------------------------+-------------+--------------+
 Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.
-
-
-+-------------------------------------------------------------+
-; Logic Cells Representing Combinational Loops                ;
-+--------------------------------------------------------+----+
-; Logic Cell Name                                        ;    ;
-+--------------------------------------------------------+----+
-; fullAdder:J[1].sub|g4~0                                ;    ;
-; fullAdder:J[2].sub|g4~0                                ;    ;
-; fullAdder:J[3].sub|g4~0                                ;    ;
-; fullAdder:J[4].sub|g4~0                                ;    ;
-; fullAdder:J[5].sub|g4~0                                ;    ;
-; fullAdder:J[6].sub|g4~0                                ;    ;
-; fullAdder:J[7].sub|g4~0                                ;    ;
-; fullAdder:J[8].sub|g4~0                                ;    ;
-; fullAdder:J[9].sub|g4~0                                ;    ;
-; fullAdder:J[10].sub|g4~0                               ;    ;
-; fullAdder:J[11].sub|g4~0                               ;    ;
-; fullAdder:J[12].sub|g4~0                               ;    ;
-; fullAdder:J[13].sub|g4~0                               ;    ;
-; fullAdder:J[14].sub|g4~0                               ;    ;
-; fullAdder:J[15].sub|g4~0                               ;    ;
-; fullAdder:J[16].sub|g4~0                               ;    ;
-; fullAdder:J[17].sub|g4~0                               ;    ;
-; fullAdder:J[18].sub|g4~0                               ;    ;
-; fullAdder:J[19].sub|g4~0                               ;    ;
-; fullAdder:J[20].sub|g4~0                               ;    ;
-; fullAdder:J[21].sub|g4~0                               ;    ;
-; fullAdder:J[22].sub|g4~0                               ;    ;
-; fullAdder:J[23].sub|g4~0                               ;    ;
-; fullAdder:J[24].sub|g4~0                               ;    ;
-; fullAdder:J[25].sub|g4~0                               ;    ;
-; fullAdder:J[26].sub|g4~0                               ;    ;
-; fullAdder:J[27].sub|g4~0                               ;    ;
-; fullAdder:J[28].sub|g4~0                               ;    ;
-; fullAdder:J[29].sub|g4~0                               ;    ;
-; fullAdder:J[30].sub|g4~0                               ;    ;
-; fullAdder:J[31].sub|g4~0                               ;    ;
-; fullAdder:J[32].sub|g4~0                               ;    ;
-; fullAdder:J[33].sub|g4~0                               ;    ;
-; fullAdder:J[34].sub|g4~0                               ;    ;
-; fullAdder:J[35].sub|g4~0                               ;    ;
-; fullAdder:J[36].sub|g4~0                               ;    ;
-; fullAdder:J[37].sub|g4~0                               ;    ;
-; fullAdder:J[38].sub|g4~0                               ;    ;
-; fullAdder:J[39].sub|g4~0                               ;    ;
-; fullAdder:J[40].sub|g4~0                               ;    ;
-; fullAdder:J[41].sub|g4~0                               ;    ;
-; fullAdder:J[42].sub|g4~0                               ;    ;
-; fullAdder:J[43].sub|g4~0                               ;    ;
-; fullAdder:J[44].sub|g4~0                               ;    ;
-; fullAdder:J[45].sub|g4~0                               ;    ;
-; fullAdder:J[46].sub|g4~0                               ;    ;
-; fullAdder:J[47].sub|g4~0                               ;    ;
-; fullAdder:J[48].sub|g4~0                               ;    ;
-; fullAdder:J[49].sub|g4~0                               ;    ;
-; fullAdder:J[50].sub|g4~0                               ;    ;
-; fullAdder:J[51].sub|g4~0                               ;    ;
-; fullAdder:J[52].sub|g4~0                               ;    ;
-; fullAdder:J[53].sub|g4~0                               ;    ;
-; fullAdder:J[54].sub|g4~0                               ;    ;
-; fullAdder:J[55].sub|g4~0                               ;    ;
-; fullAdder:J[56].sub|g4~0                               ;    ;
-; fullAdder:J[57].sub|g4~0                               ;    ;
-; fullAdder:J[58].sub|g4~0                               ;    ;
-; fullAdder:J[59].sub|g4~0                               ;    ;
-; fullAdder:J[60].sub|g4~0                               ;    ;
-; fullAdder:J[61].sub|g4~0                               ;    ;
-; fullAdder:J[62].sub|g4~0                               ;    ;
-; fullAdder:J[63].sub|g4~0                               ;    ;
-; Number of logic cells representing combinational loops ; 63 ;
-+--------------------------------------------------------+----+
-Note: All cells listed above may not be present at the end of synthesis due to various synthesis optimizations.
 
 
 +------------------------------------------------------+
@@ -445,13 +475,14 @@ Note: All cells listed above may not be present at the end of synthesis due to v
 +----------------------------------------------+-------+
 
 
-+-----------------------------------------------------------------------------------------------------------------------------------------------------------+
-; Multiplexer Restructuring Statistics (Restructuring Performed)                                                                                            ;
-+--------------------+-----------+---------------+----------------------+------------------------+------------+---------------------------------------------+
-; Multiplexer Inputs ; Bus Width ; Baseline Area ; Area if Restructured ; Saving if Restructured ; Registered ; Example Multiplexer Output                  ;
-+--------------------+-----------+---------------+----------------------+------------------------+------------+---------------------------------------------+
-; 5:1                ; 63 bits   ; 189 LEs       ; 189 LEs              ; 0 LEs                  ; No         ; |alu|mux8_1_64b:head|mux2_1_64b:m2|I[31].g3 ;
-+--------------------+-----------+---------------+----------------------+------------------------+------------+---------------------------------------------+
++----------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Multiplexer Restructuring Statistics (Restructuring Performed)                                                                                           ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+--------------------------------------------+
+; Multiplexer Inputs ; Bus Width ; Baseline Area ; Area if Restructured ; Saving if Restructured ; Registered ; Example Multiplexer Output                 ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+--------------------------------------------+
+; 5:1                ; 2 bits    ; 6 LEs         ; 6 LEs                ; 0 LEs                  ; No         ; |alu|mux8_1_64b:head|mux2_1_64b:m2|I[0].g3 ;
+; 6:1                ; 62 bits   ; 248 LEs       ; 248 LEs              ; 0 LEs                  ; No         ; |alu|mux8_1_64b:head|mux2_1_64b:m2|I[2].g3 ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+--------------------------------------------+
 
 
 +--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -482,22 +513,599 @@ Note: All cells listed above may not be present at the end of synthesis due to v
 
 
 +----------------------------------------------------------------------------------------------------------------+
-; Port Connectivity Checks: "fullAdder:subFirst"                                                                 ;
+; Port Connectivity Checks: "fullAdder:J[63].sub"                                                                ;
 +------+--------+----------+-------------------------------------------------------------------------------------+
 ; Port ; Type   ; Severity ; Details                                                                             ;
 +------+--------+----------+-------------------------------------------------------------------------------------+
-; cin  ; Input  ; Info     ; Stuck at GND                                                                        ;
 ; cout ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
 +------+--------+----------+-------------------------------------------------------------------------------------+
 
 
-+------------------------------------------------------------------------------------------------------------------+
-; Port Connectivity Checks: "flipBits:negB"                                                                        ;
-+--------+--------+----------+-------------------------------------------------------------------------------------+
-; Port   ; Type   ; Severity ; Details                                                                             ;
-+--------+--------+----------+-------------------------------------------------------------------------------------+
-; out[0] ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
-+--------+--------+----------+-------------------------------------------------------------------------------------+
++------------------------------------------------+
+; Port Connectivity Checks: "fullAdder:subFirst" ;
++------+-------+----------+----------------------+
+; Port ; Type  ; Severity ; Details              ;
++------+-------+----------+----------------------+
+; cin  ; Input ; Info     ; Stuck at GND         ;
++------+-------+----------+----------------------+
+
+
++----------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[63].add"                                                  ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+; Port ; Type   ; Severity ; Details                                                                             ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+; B    ; Input  ; Info     ; Stuck at GND                                                                        ;
+; cout ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[62].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[61].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[60].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[59].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[58].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[57].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[56].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[55].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[54].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[53].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[52].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[51].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[50].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[49].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[48].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[47].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[46].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[45].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[44].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[43].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[42].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[41].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[40].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[39].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[38].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[37].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[36].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[35].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[34].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[33].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[32].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[31].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[30].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[29].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[28].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[27].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[26].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[25].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[24].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[23].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[22].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[21].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[20].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[19].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[18].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[17].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[16].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[15].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[14].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[13].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[12].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[11].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++---------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[10].add" ;
++------+-------+----------+-------------------------------------+
+; Port ; Type  ; Severity ; Details                             ;
++------+-------+----------+-------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                        ;
++------+-------+----------+-------------------------------------+
+
+
++--------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[9].add" ;
++------+-------+----------+------------------------------------+
+; Port ; Type  ; Severity ; Details                            ;
++------+-------+----------+------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                       ;
++------+-------+----------+------------------------------------+
+
+
++--------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[8].add" ;
++------+-------+----------+------------------------------------+
+; Port ; Type  ; Severity ; Details                            ;
++------+-------+----------+------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                       ;
++------+-------+----------+------------------------------------+
+
+
++--------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[7].add" ;
++------+-------+----------+------------------------------------+
+; Port ; Type  ; Severity ; Details                            ;
++------+-------+----------+------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                       ;
++------+-------+----------+------------------------------------+
+
+
++--------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[6].add" ;
++------+-------+----------+------------------------------------+
+; Port ; Type  ; Severity ; Details                            ;
++------+-------+----------+------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                       ;
++------+-------+----------+------------------------------------+
+
+
++--------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[5].add" ;
++------+-------+----------+------------------------------------+
+; Port ; Type  ; Severity ; Details                            ;
++------+-------+----------+------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                       ;
++------+-------+----------+------------------------------------+
+
+
++--------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[4].add" ;
++------+-------+----------+------------------------------------+
+; Port ; Type  ; Severity ; Details                            ;
++------+-------+----------+------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                       ;
++------+-------+----------+------------------------------------+
+
+
++--------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[3].add" ;
++------+-------+----------+------------------------------------+
+; Port ; Type  ; Severity ; Details                            ;
++------+-------+----------+------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                       ;
++------+-------+----------+------------------------------------+
+
+
++--------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[2].add" ;
++------+-------+----------+------------------------------------+
+; Port ; Type  ; Severity ; Details                            ;
++------+-------+----------+------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                       ;
++------+-------+----------+------------------------------------+
+
+
++--------------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:J[1].add" ;
++------+-------+----------+------------------------------------+
+; Port ; Type  ; Severity ; Details                            ;
++------+-------+----------+------------------------------------+
+; B    ; Input ; Info     ; Stuck at GND                       ;
++------+-------+----------+------------------------------------+
+
+
++-----------------------------------------------------------+
+; Port Connectivity Checks: "flipBits:negB|fullAdder:first" ;
++------+-------+----------+---------------------------------+
+; Port ; Type  ; Severity ; Details                         ;
++------+-------+----------+---------------------------------+
+; B    ; Input ; Info     ; Stuck at VCC                    ;
+; cin  ; Input ; Info     ; Stuck at GND                    ;
++------+-------+----------+---------------------------------+
 
 
 +----------------------------------------------------------------------------------------------------------------+
@@ -523,20 +1131,21 @@ Note: All cells listed above may not be present at the end of synthesis due to v
 +-----------------------+-----------------------------+
 ; Type                  ; Count                       ;
 +-----------------------+-----------------------------+
-; arriav_lcell_comb     ; 309                         ;
-;     extend            ; 25                          ;
-;         7 data inputs ; 25                          ;
-;     normal            ; 284                         ;
+; arriav_lcell_comb     ; 380                         ;
+;     extend            ; 62                          ;
+;         7 data inputs ; 62                          ;
+;     normal            ; 318                         ;
 ;         0 data inputs ; 1                           ;
-;         2 data inputs ; 67                          ;
-;         3 data inputs ; 76                          ;
-;         4 data inputs ; 42                          ;
-;         5 data inputs ; 30                          ;
-;         6 data inputs ; 68                          ;
+;         1 data inputs ; 1                           ;
+;         2 data inputs ; 65                          ;
+;         3 data inputs ; 58                          ;
+;         4 data inputs ; 63                          ;
+;         5 data inputs ; 55                          ;
+;         6 data inputs ; 75                          ;
 ; boundary_port         ; 199                         ;
 ;                       ;                             ;
-; Max LUT depth         ; 20.00                       ;
-; Average LUT depth     ; 9.01                        ;
+; Max LUT depth         ; 29.00                       ;
+; Average LUT depth     ; 23.08                       ;
 +-----------------------+-----------------------------+
 
 
@@ -555,12 +1164,12 @@ Note: All cells listed above may not be present at the end of synthesis due to v
 Info: *******************************************************************
 Info: Running Quartus Prime Analysis & Synthesis
     Info: Version 17.0.0 Build 595 04/25/2017 SJ Lite Edition
-    Info: Processing started: Wed Apr 15 21:29:36 2026
+    Info: Processing started: Thu Apr 16 17:58:03 2026
 Info: Command: quartus_map --read_settings_files=on --write_settings_files=off DE1_SoC -c DE1_SoC
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
 Info (20030): Parallel compilation is enabled and will use 10 of the 10 processors detected
 Info (12021): Found 1 design units, including 1 entities, in source file alu.sv
-    Info (12023): Found entity 1: alu File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/alu.sv Line: 1
+    Info (12023): Found entity 1: alu File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/alu.sv Line: 2
 Info (12021): Found 1 design units, including 1 entities, in source file alustim.sv
     Info (12023): Found entity 1: alustim File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/alustim.sv Line: 20
 Info (12021): Found 1 design units, including 1 entities, in source file fulladder.sv
@@ -572,41 +1181,43 @@ Info (12021): Found 1 design units, including 1 entities, in source file mux4_1_
 Info (12021): Found 1 design units, including 1 entities, in source file mux8_1_64b.sv
     Info (12023): Found entity 1: mux8_1_64b File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/mux8_1_64b.sv Line: 2
 Info (12021): Found 1 design units, including 1 entities, in source file flipbits.sv
-    Info (12023): Found entity 1: flipBits File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/flipBits.sv Line: 2
+    Info (12023): Found entity 1: flipBits File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/flipBits.sv Line: 3
 Info (12021): Found 1 design units, including 1 entities, in source file andbitwise.sv
     Info (12023): Found entity 1: andBitwise File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/andBitwise.sv Line: 2
 Info (12021): Found 1 design units, including 1 entities, in source file orbitwise.sv
     Info (12023): Found entity 1: orBitwise File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/orBitwise.sv Line: 2
 Info (12021): Found 1 design units, including 1 entities, in source file xorbitwise.sv
     Info (12023): Found entity 1: xorBitwise File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/xorBitwise.sv Line: 2
-Warning (10236): Verilog HDL Implicit Net warning at alu.sv(49): created implicit net for "addCOut" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/alu.sv Line: 49
-Warning (10236): Verilog HDL Implicit Net warning at alu.sv(49): created implicit net for "subCOut" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/alu.sv Line: 49
+Info (12021): Found 1 design units, including 1 entities, in source file zeroflag.sv
+    Info (12023): Found entity 1: zeroflag File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/zeroflag.sv Line: 2
+Warning (10236): Verilog HDL Implicit Net warning at alu.sv(50): created implicit net for "addCOut" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/alu.sv Line: 50
+Warning (10236): Verilog HDL Implicit Net warning at alu.sv(50): created implicit net for "subCOut" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/alu.sv Line: 50
 Info (12127): Elaborating entity "alu" for the top level hierarchy
-Warning (10034): Output port "zero" at alu.sv(5) has no driver File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/alu.sv Line: 5
-Info (12128): Elaborating entity "fullAdder" for hierarchy "fullAdder:addFirst" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/alu.sv Line: 11
-Info (12128): Elaborating entity "flipBits" for hierarchy "flipBits:negB" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/alu.sv Line: 23
-Info (12128): Elaborating entity "andBitwise" for hierarchy "andBitwise:anded" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/alu.sv Line: 39
-Info (12128): Elaborating entity "orBitwise" for hierarchy "orBitwise:ored" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/alu.sv Line: 41
-Info (12128): Elaborating entity "xorBitwise" for hierarchy "xorBitwise:xored" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/alu.sv Line: 43
-Info (12128): Elaborating entity "mux8_1_64b" for hierarchy "mux8_1_64b:head" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/alu.sv Line: 46
+Info (12128): Elaborating entity "fullAdder" for hierarchy "fullAdder:addFirst" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/alu.sv Line: 12
+Info (12128): Elaborating entity "flipBits" for hierarchy "flipBits:negB" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/alu.sv Line: 24
+Info (12128): Elaborating entity "andBitwise" for hierarchy "andBitwise:anded" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/alu.sv Line: 40
+Info (12128): Elaborating entity "orBitwise" for hierarchy "orBitwise:ored" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/alu.sv Line: 42
+Info (12128): Elaborating entity "xorBitwise" for hierarchy "xorBitwise:xored" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/alu.sv Line: 44
+Info (12128): Elaborating entity "mux8_1_64b" for hierarchy "mux8_1_64b:head" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/alu.sv Line: 47
 Info (12128): Elaborating entity "mux4_1_64b" for hierarchy "mux8_1_64b:head|mux4_1_64b:m0" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/mux8_1_64b.sv Line: 9
 Info (12128): Elaborating entity "mux2_1_64b" for hierarchy "mux8_1_64b:head|mux4_1_64b:m0|mux2_1_64b:m0" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/mux4_1_64b.sv Line: 7
+Info (12128): Elaborating entity "zeroflag" for hierarchy "zeroflag:zerof" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/alu.sv Line: 56
+Warning (10739): Verilog HDL warning at zeroflag.sv(7): actual bit length 32 differs from formal bit length 1 File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/zeroflag.sv Line: 7
 Warning (12241): 1 hierarchies have connectivity warnings - see the Connectivity Checks report folder
 Warning (13024): Output pins are stuck at VCC or GND
-    Warning (13410): Pin "zero" is stuck at GND File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/alu.sv Line: 5
-    Warning (13410): Pin "overflow" is stuck at GND File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/alu.sv Line: 5
-    Warning (13410): Pin "carry_out" is stuck at GND File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/alu.sv Line: 5
+    Warning (13410): Pin "overflow" is stuck at GND File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/alu.sv Line: 6
+    Warning (13410): Pin "carry_out" is stuck at GND File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/alu.sv Line: 6
 Info (286030): Timing-Driven Synthesis is running
 Info (144001): Generated suppressed messages file C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/DE1_SoC.map.smsg
 Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
     Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
-Info (21057): Implemented 507 device resources after synthesis - the final resource count might be different
+Info (21057): Implemented 577 device resources after synthesis - the final resource count might be different
     Info (21058): Implemented 131 input pins
     Info (21059): Implemented 68 output pins
-    Info (21061): Implemented 308 logic cells
-Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 9 warnings
+    Info (21061): Implemented 378 logic cells
+Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 8 warnings
     Info: Peak virtual memory: 4854 megabytes
-    Info: Processing ended: Wed Apr 15 21:29:45 2026
+    Info: Processing ended: Thu Apr 16 17:58:12 2026
     Info: Elapsed time: 00:00:09
     Info: Total CPU time (on all processors): 00:00:17
 
