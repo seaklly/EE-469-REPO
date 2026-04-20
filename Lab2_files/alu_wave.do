@@ -17,8 +17,9 @@ add wave -noupdate /alustim/ALU_ADD
 add wave -noupdate /alustim/delay
 add wave -noupdate /alustim/i
 add wave -noupdate /alustim/test_val
+add wave -noupdate /alustim/dut/resultCarry
 TreeUpdate [SetDefaultTree]
-WaveRestoreCursors {{Cursor 1} {784108 ps} 0}
+WaveRestoreCursors {{Cursor 1} {1532677 ps} 0}
 quietly wave cursor active 1
 configure wave -namecolwidth 150
 configure wave -valuecolwidth 100
@@ -34,4 +35,4 @@ configure wave -griddelta 40
 configure wave -timeline 0
 configure wave -timelineunits ps
 update
-WaveRestoreZoom {0 ps} {7892079 ps}
+WaveRestoreZoom {0 ps} {5468169 ps}

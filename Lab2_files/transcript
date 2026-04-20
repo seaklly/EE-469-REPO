@@ -5,7 +5,7 @@ runlab.do
 do runlab.do
 # ** Warning: (vlib-34) Library already exists at "work".
 # Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 17:44:53 on Apr 16,2026
+# Start time: 11:54:43 on Apr 20,2026
 # vlog -reportprogress 300 alu.sv alustim.sv andBitwise.sv flipBits.sv fullAdder.sv mux2_1_64b.sv mux4_1_64b.sv mux8_1_64b.sv orBitwise.sv xorBitwise.sv zeroflag.sv 
 # -- Compiling module alu
 # -- Compiling module alustim
@@ -21,10 +21,10 @@ do runlab.do
 # 
 # Top level modules:
 # 	alustim
-# End time: 17:44:53 on Apr 16,2026, Elapsed time: 0:00:00
+# End time: 11:54:44 on Apr 20,2026, Elapsed time: 0:00:01
 # Errors: 0, Warnings: 0
 # vsim -voptargs=""+acc"" -t 1ps -lib work alustim 
-# Start time: 17:44:53 on Apr 16,2026
+# Start time: 11:54:44 on Apr 20,2026
 # Loading sv_std.std
 # Loading work.alustim
 # Loading work.alu
@@ -46,16 +46,119 @@ do runlab.do
 # .main_pane.objects.interior.cs.body.tree
 #    0.00 ns testing PASS_A operations
 # 1000.00 ns testing addition
+# ** Error: Assertion error.
+#    Time: 2 us  Scope: alustim File: alustim.sv Line: 53
 # 2000.00 ns testing subtraction
 # 3000.00 ns testing anding
 # 4000.00 ns testing oring
 # 5000.00 ns testing xoring
-write format wave -window .main_pane.wave.interior.cs.body.pw.wf {C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/alu_wave.do}
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:55:48 on Apr 20,2026
+# vlog -reportprogress 300 alu.sv alustim.sv andBitwise.sv flipBits.sv fullAdder.sv mux2_1_64b.sv mux4_1_64b.sv mux8_1_64b.sv orBitwise.sv xorBitwise.sv zeroflag.sv 
+# -- Compiling module alu
+# -- Compiling module alustim
+# -- Compiling module andBitwise
+# -- Compiling module flipBits
+# -- Compiling module fullAdder
+# -- Compiling module mux2_1_64b
+# -- Compiling module mux4_1_64b
+# -- Compiling module mux8_1_64b
+# -- Compiling module orBitwise
+# -- Compiling module xorBitwise
+# -- Compiling module zeroflag
+# 
+# Top level modules:
+# 	alustim
+# End time: 11:55:48 on Apr 20,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 11:55:50 on Apr 20,2026, Elapsed time: 0:01:06
+# Errors: 1, Warnings: 3
+# vsim -voptargs=""+acc"" -t 1ps -lib work alustim 
+# Start time: 11:55:50 on Apr 20,2026
+# Loading sv_std.std
+# Loading work.alustim
+# Loading work.alu
+# Loading work.fullAdder
+# Loading work.flipBits
+# Loading work.andBitwise
+# Loading work.orBitwise
+# Loading work.xorBitwise
+# Loading work.mux8_1_64b
+# Loading work.mux4_1_64b
+# Loading work.mux2_1_64b
+# Loading work.zeroflag
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+#    0.00 ns testing PASS_A operations
+# 1000.00 ns testing addition
+# ** Error: Assertion error.
+#    Time: 2 us  Scope: alustim File: alustim.sv Line: 53
+# 2000.00 ns testing subtraction
+# ** Error: Assertion error.
+#    Time: 3 us  Scope: alustim File: alustim.sv Line: 60
+# 3000.00 ns testing anding
+# 4000.00 ns testing oring
+# 5000.00 ns testing xoring
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 11:59:53 on Apr 20,2026
+# vlog -reportprogress 300 alu.sv alustim.sv andBitwise.sv flipBits.sv fullAdder.sv mux2_1_64b.sv mux4_1_64b.sv mux8_1_64b.sv orBitwise.sv xorBitwise.sv zeroflag.sv 
+# -- Compiling module alu
+# -- Compiling module alustim
+# -- Compiling module andBitwise
+# -- Compiling module flipBits
+# -- Compiling module fullAdder
+# -- Compiling module mux2_1_64b
+# -- Compiling module mux4_1_64b
+# -- Compiling module mux8_1_64b
+# -- Compiling module orBitwise
+# -- Compiling module xorBitwise
+# -- Compiling module zeroflag
+# 
+# Top level modules:
+# 	alustim
+# End time: 11:59:53 on Apr 20,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 11:59:55 on Apr 20,2026, Elapsed time: 0:04:05
+# Errors: 2, Warnings: 1
+# vsim -voptargs=""+acc"" -t 1ps -lib work alustim 
+# Start time: 11:59:55 on Apr 20,2026
+# Loading sv_std.std
+# Loading work.alustim
+# Loading work.alu
+# Loading work.fullAdder
+# Loading work.flipBits
+# Loading work.andBitwise
+# Loading work.orBitwise
+# Loading work.xorBitwise
+# Loading work.mux8_1_64b
+# Loading work.mux4_1_64b
+# Loading work.mux2_1_64b
+# Loading work.zeroflag
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+#    0.00 ns testing PASS_A operations
+# 1000.00 ns testing addition
+# ** Error: Assertion error.
+#    Time: 2 us  Scope: alustim File: alustim.sv Line: 53
+# 2000.00 ns testing subtraction
+# ** Error: Assertion error.
+#    Time: 3 us  Scope: alustim File: alustim.sv Line: 60
+# 3000.00 ns testing anding
+# 4000.00 ns testing oring
+# 5000.00 ns testing xoring
+add wave -position end  sim:/alustim/dut/resultCarry
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf {C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/aluwave.do}
 write format wave -window .main_pane.wave.interior.cs.body.pw.wf {C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files/alu_wave.do}
 do runlab.do
 # ** Warning: (vlib-34) Library already exists at "work".
 # Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 17:57:15 on Apr 16,2026
+# Start time: 12:02:34 on Apr 20,2026
 # vlog -reportprogress 300 alu.sv alustim.sv andBitwise.sv flipBits.sv fullAdder.sv mux2_1_64b.sv mux4_1_64b.sv mux8_1_64b.sv orBitwise.sv xorBitwise.sv zeroflag.sv 
 # -- Compiling module alu
 # -- Compiling module alustim
@@ -71,12 +174,12 @@ do runlab.do
 # 
 # Top level modules:
 # 	alustim
-# End time: 17:57:15 on Apr 16,2026, Elapsed time: 0:00:00
+# End time: 12:02:34 on Apr 20,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
-# End time: 17:57:17 on Apr 16,2026, Elapsed time: 0:12:24
-# Errors: 0, Warnings: 3
+# End time: 12:02:36 on Apr 20,2026, Elapsed time: 0:02:41
+# Errors: 2, Warnings: 1
 # vsim -voptargs=""+acc"" -t 1ps -lib work alustim 
-# Start time: 17:57:17 on Apr 16,2026
+# Start time: 12:02:36 on Apr 20,2026
 # Loading sv_std.std
 # Loading work.alustim
 # Loading work.alu
@@ -89,10 +192,308 @@ do runlab.do
 # Loading work.mux4_1_64b
 # Loading work.mux2_1_64b
 # Loading work.zeroflag
-# ** Warning: (vsim-3015) [PCDPC] - Port size (64) does not match connection size (1) for port 'in2'. The port definition is at: mux8_1_64b.sv(2).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/flags File: alu.sv Line: 50
-# ** Warning: (vsim-3015) [PCDPC] - Port size (64) does not match connection size (1) for port 'in3'. The port definition is at: mux8_1_64b.sv(2).
-#    Time: 0 ps  Iteration: 0  Instance: /alustim/dut/flags File: alu.sv Line: 50
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+#    0.00 ns testing PASS_A operations
+# 1000.00 ns testing addition
+# ** Error: Assertion error.
+#    Time: 2 us  Scope: alustim File: alustim.sv Line: 53
+# 2000.00 ns testing subtraction
+# ** Error: Assertion error.
+#    Time: 3 us  Scope: alustim File: alustim.sv Line: 60
+# 3000.00 ns testing anding
+# 4000.00 ns testing oring
+# 5000.00 ns testing xoring
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 12:06:33 on Apr 20,2026
+# vlog -reportprogress 300 alu.sv alustim.sv andBitwise.sv flipBits.sv fullAdder.sv mux2_1_64b.sv mux4_1_64b.sv mux8_1_64b.sv orBitwise.sv xorBitwise.sv zeroflag.sv 
+# -- Compiling module alu
+# -- Compiling module alustim
+# -- Compiling module andBitwise
+# -- Compiling module flipBits
+# -- Compiling module fullAdder
+# -- Compiling module mux2_1_64b
+# -- Compiling module mux4_1_64b
+# -- Compiling module mux8_1_64b
+# -- Compiling module orBitwise
+# -- Compiling module xorBitwise
+# -- Compiling module zeroflag
+# 
+# Top level modules:
+# 	alustim
+# End time: 12:06:33 on Apr 20,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 12:06:35 on Apr 20,2026, Elapsed time: 0:03:59
+# Errors: 2, Warnings: 1
+# vsim -voptargs=""+acc"" -t 1ps -lib work alustim 
+# Start time: 12:06:35 on Apr 20,2026
+# Loading sv_std.std
+# Loading work.alustim
+# Loading work.alu
+# Loading work.fullAdder
+# Loading work.flipBits
+# Loading work.andBitwise
+# Loading work.orBitwise
+# Loading work.xorBitwise
+# Loading work.mux8_1_64b
+# Loading work.mux4_1_64b
+# Loading work.mux2_1_64b
+# Loading work.zeroflag
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+#    0.00 ns testing PASS_A operations
+# 1000.00 ns testing addition
+# ** Error: Assertion error.
+#    Time: 2 us  Scope: alustim File: alustim.sv Line: 53
+# 2000.00 ns testing subtraction
+# ** Error: Assertion error.
+#    Time: 3 us  Scope: alustim File: alustim.sv Line: 60
+# 3000.00 ns testing anding
+# 4000.00 ns testing oring
+# 5000.00 ns testing xoring
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 12:08:42 on Apr 20,2026
+# vlog -reportprogress 300 alu.sv alustim.sv andBitwise.sv flipBits.sv fullAdder.sv mux2_1_64b.sv mux4_1_64b.sv mux8_1_64b.sv orBitwise.sv xorBitwise.sv zeroflag.sv 
+# -- Compiling module alu
+# -- Compiling module alustim
+# -- Compiling module andBitwise
+# -- Compiling module flipBits
+# -- Compiling module fullAdder
+# -- Compiling module mux2_1_64b
+# -- Compiling module mux4_1_64b
+# -- Compiling module mux8_1_64b
+# -- Compiling module orBitwise
+# -- Compiling module xorBitwise
+# -- Compiling module zeroflag
+# 
+# Top level modules:
+# 	alustim
+# End time: 12:08:42 on Apr 20,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 12:08:44 on Apr 20,2026, Elapsed time: 0:02:09
+# Errors: 2, Warnings: 1
+# vsim -voptargs=""+acc"" -t 1ps -lib work alustim 
+# Start time: 12:08:44 on Apr 20,2026
+# Loading sv_std.std
+# Loading work.alustim
+# Loading work.alu
+# Loading work.fullAdder
+# Loading work.flipBits
+# Loading work.andBitwise
+# Loading work.orBitwise
+# Loading work.xorBitwise
+# Loading work.mux8_1_64b
+# Loading work.mux4_1_64b
+# Loading work.mux2_1_64b
+# Loading work.zeroflag
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+#    0.00 ns testing PASS_A operations
+# 1000.00 ns testing addition
+# ** Error: Assertion error.
+#    Time: 2 us  Scope: alustim File: alustim.sv Line: 53
+# 2000.00 ns testing subtraction
+# 3000.00 ns testing anding
+# 4000.00 ns testing oring
+# 5000.00 ns testing xoring
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 12:10:51 on Apr 20,2026
+# vlog -reportprogress 300 alu.sv alustim.sv andBitwise.sv flipBits.sv fullAdder.sv mux2_1_64b.sv mux4_1_64b.sv mux8_1_64b.sv orBitwise.sv xorBitwise.sv zeroflag.sv 
+# -- Compiling module alu
+# -- Compiling module alustim
+# -- Compiling module andBitwise
+# -- Compiling module flipBits
+# -- Compiling module fullAdder
+# -- Compiling module mux2_1_64b
+# -- Compiling module mux4_1_64b
+# -- Compiling module mux8_1_64b
+# -- Compiling module orBitwise
+# -- Compiling module xorBitwise
+# -- Compiling module zeroflag
+# 
+# Top level modules:
+# 	alustim
+# End time: 12:10:51 on Apr 20,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 12:10:54 on Apr 20,2026, Elapsed time: 0:02:10
+# Errors: 1, Warnings: 1
+# vsim -voptargs=""+acc"" -t 1ps -lib work alustim 
+# Start time: 12:10:54 on Apr 20,2026
+# Loading sv_std.std
+# Loading work.alustim
+# Loading work.alu
+# Loading work.fullAdder
+# Loading work.flipBits
+# Loading work.andBitwise
+# Loading work.orBitwise
+# Loading work.xorBitwise
+# Loading work.mux8_1_64b
+# Loading work.mux4_1_64b
+# Loading work.mux2_1_64b
+# Loading work.zeroflag
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+#    0.00 ns testing PASS_A operations
+# ** Error: Assertion error.
+#    Time: 1 us  Scope: alustim File: alustim.sv Line: 46
+# 1000.00 ns testing addition
+# ** Error: Assertion error.
+#    Time: 2 us  Scope: alustim File: alustim.sv Line: 53
+# 2000.00 ns testing subtraction
+# ** Error: Assertion error.
+#    Time: 3 us  Scope: alustim File: alustim.sv Line: 60
+# 3000.00 ns testing anding
+# ** Error: Assertion error.
+#    Time: 4 us  Scope: alustim File: alustim.sv Line: 67
+# 4000.00 ns testing oring
+# ** Error: Assertion error.
+#    Time: 5 us  Scope: alustim File: alustim.sv Line: 74
+# 5000.00 ns testing xoring
+# ** Error: Assertion error.
+#    Time: 6 us  Scope: alustim File: alustim.sv Line: 81
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 12:11:46 on Apr 20,2026
+# vlog -reportprogress 300 alu.sv alustim.sv andBitwise.sv flipBits.sv fullAdder.sv mux2_1_64b.sv mux4_1_64b.sv mux8_1_64b.sv orBitwise.sv xorBitwise.sv zeroflag.sv 
+# -- Compiling module alu
+# -- Compiling module alustim
+# -- Compiling module andBitwise
+# -- Compiling module flipBits
+# -- Compiling module fullAdder
+# -- Compiling module mux2_1_64b
+# -- Compiling module mux4_1_64b
+# -- Compiling module mux8_1_64b
+# -- Compiling module orBitwise
+# -- Compiling module xorBitwise
+# -- Compiling module zeroflag
+# 
+# Top level modules:
+# 	alustim
+# End time: 12:11:46 on Apr 20,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 12:11:49 on Apr 20,2026, Elapsed time: 0:00:55
+# Errors: 6, Warnings: 1
+# vsim -voptargs=""+acc"" -t 1ps -lib work alustim 
+# Start time: 12:11:49 on Apr 20,2026
+# Loading sv_std.std
+# Loading work.alustim
+# Loading work.alu
+# Loading work.fullAdder
+# Loading work.flipBits
+# Loading work.andBitwise
+# Loading work.orBitwise
+# Loading work.xorBitwise
+# Loading work.mux8_1_64b
+# Loading work.mux4_1_64b
+# Loading work.mux2_1_64b
+# Loading work.zeroflag
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+#    0.00 ns testing PASS_A operations
+# 1000.00 ns testing addition
+# ** Error: Assertion error.
+#    Time: 2 us  Scope: alustim File: alustim.sv Line: 53
+# 2000.00 ns testing subtraction
+# 3000.00 ns testing anding
+# 4000.00 ns testing oring
+# 5000.00 ns testing xoring
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 12:13:21 on Apr 20,2026
+# vlog -reportprogress 300 alu.sv alustim.sv andBitwise.sv flipBits.sv fullAdder.sv mux2_1_64b.sv mux4_1_64b.sv mux8_1_64b.sv orBitwise.sv xorBitwise.sv zeroflag.sv 
+# -- Compiling module alu
+# -- Compiling module alustim
+# -- Compiling module andBitwise
+# -- Compiling module flipBits
+# -- Compiling module fullAdder
+# -- Compiling module mux2_1_64b
+# -- Compiling module mux4_1_64b
+# -- Compiling module mux8_1_64b
+# -- Compiling module orBitwise
+# -- Compiling module xorBitwise
+# -- Compiling module zeroflag
+# 
+# Top level modules:
+# 	alustim
+# End time: 12:13:21 on Apr 20,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 12:13:23 on Apr 20,2026, Elapsed time: 0:01:34
+# Errors: 1, Warnings: 1
+# vsim -voptargs=""+acc"" -t 1ps -lib work alustim 
+# Start time: 12:13:23 on Apr 20,2026
+# Loading sv_std.std
+# Loading work.alustim
+# Loading work.alu
+# Loading work.fullAdder
+# Loading work.flipBits
+# Loading work.andBitwise
+# Loading work.orBitwise
+# Loading work.xorBitwise
+# Loading work.mux8_1_64b
+# Loading work.mux4_1_64b
+# Loading work.mux2_1_64b
+# Loading work.zeroflag
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+#    0.00 ns testing PASS_A operations
+# 1000.00 ns testing addition
+# ** Error: Assertion error.
+#    Time: 2 us  Scope: alustim File: alustim.sv Line: 53
+# 2000.00 ns testing subtraction
+# 3000.00 ns testing anding
+# 4000.00 ns testing oring
+# 5000.00 ns testing xoring
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 12:14:12 on Apr 20,2026
+# vlog -reportprogress 300 alu.sv alustim.sv andBitwise.sv flipBits.sv fullAdder.sv mux2_1_64b.sv mux4_1_64b.sv mux8_1_64b.sv orBitwise.sv xorBitwise.sv zeroflag.sv 
+# -- Compiling module alu
+# -- Compiling module alustim
+# -- Compiling module andBitwise
+# -- Compiling module flipBits
+# -- Compiling module fullAdder
+# -- Compiling module mux2_1_64b
+# -- Compiling module mux4_1_64b
+# -- Compiling module mux8_1_64b
+# -- Compiling module orBitwise
+# -- Compiling module xorBitwise
+# -- Compiling module zeroflag
+# 
+# Top level modules:
+# 	alustim
+# End time: 12:14:12 on Apr 20,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 12:14:15 on Apr 20,2026, Elapsed time: 0:00:52
+# Errors: 1, Warnings: 1
+# vsim -voptargs=""+acc"" -t 1ps -lib work alustim 
+# Start time: 12:14:15 on Apr 20,2026
+# Loading sv_std.std
+# Loading work.alustim
+# Loading work.alu
+# Loading work.fullAdder
+# Loading work.flipBits
+# Loading work.andBitwise
+# Loading work.orBitwise
+# Loading work.xorBitwise
+# Loading work.mux8_1_64b
+# Loading work.mux4_1_64b
+# Loading work.mux2_1_64b
+# Loading work.zeroflag
 # .main_pane.wave.interior.cs.body.pw.wf
 # .main_pane.structure.interior.cs.body.struct
 # .main_pane.objects.interior.cs.body.tree
@@ -102,5 +503,5 @@ do runlab.do
 # 3000.00 ns testing anding
 # 4000.00 ns testing oring
 # 5000.00 ns testing xoring
-# End time: 17:57:57 on Apr 16,2026, Elapsed time: 0:00:40
-# Errors: 0, Warnings: 3
+# End time: 12:14:29 on Apr 20,2026, Elapsed time: 0:00:14
+# Errors: 0, Warnings: 1

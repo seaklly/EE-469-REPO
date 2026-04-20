@@ -47,7 +47,7 @@ module alu(A, B, cntrl, result, negative, zero, overflow, carry_out);
 	mux8_1_64b head(.out(result), .in0(B), .in1(64'b0), .in2(addOut), .in3(subOut), .in4(andOut), .in5(orOut), .in6(xorOut), .in7(64'b0), .sel(cntrl));
 	
 	// SELECTING CORRECT CARRY OUT FOR SETTING FLAGS (Lets us check for overflow n stuff)
-	mux8_1_64b flags(.out(resultCarry), .in0(64'b0), .in1(64'b0), .in2(addCOut), .in3(subCOut), .in4(64'b0), .in5(64'b0), .in6(64'b0), .in7(64'b0), .sel(cntrl));
+	mux8_1_64b flags(.out(resultCarry), .in0(64'b0), .in1(64'b0), .in2(addCout), .in3(subCout), .in4(64'b0), .in5(64'b0), .in6(64'b0), .in7(64'b0), .sel(cntrl));
 	
 	// SETTING FLAGS
 	xor #(50) overflowflag (overflow , resultCarry[63] , resultCarry[62]); // seeing if last two carry outs differ
