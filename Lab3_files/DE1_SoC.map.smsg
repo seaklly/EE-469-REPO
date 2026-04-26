@@ -1,0 +1,2 @@
+Info (10281): Verilog HDL Declaration information at signExtend.sv(9): object "i" differs only in case from object "I" in the same scope File: U:/ee469/EE-469-REPO/Lab3_files/signExtend.sv Line: 9
+Info (10281): Verilog HDL Declaration information at signExtend.sv(15): object "j" differs only in case from object "J" in the same scope File: U:/ee469/EE-469-REPO/Lab3_files/signExtend.sv Line: 15
