@@ -56,3 +56,6 @@ set_global_assignment -name SYSTEMVERILOG_FILE programCounter.sv
 set_global_assignment -name SYSTEMVERILOG_FILE fullAdder.sv
 set_global_assignment -name SYSTEMVERILOG_FILE alu.sv
 set_global_assignment -name SYSTEMVERILOG_FILE regfile.sv
+set_global_assignment -name SYSTEMVERILOG_FILE flagStorage.sv
+set_global_assignment -name SYSTEMVERILOG_FILE lsl2.sv
+set_global_assignment -name SYSTEMVERILOG_FILE mux2_1_5b.sv
