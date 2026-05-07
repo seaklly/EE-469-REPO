@@ -1,46 +1,14 @@
 module CPU();
 	
+	// INSTRUCTION
+	logic [31:0] instruction;
+	
+	logic clk, reset;
+	
 	// CONTROL SIGNALS!
-	logic ALUSrc, ALUZero, MemWrite, RegWrite, MemToReg, Reg2Loc, BrTaken, UncondBr; 
+	logic ALUSrc, MemWrite, RegWrite, MemToReg, Reg2Loc, BrTaken, UncondBr; 
 	logic IType, Jump, SType, MemRead, Link;
 	logic [2:0] ALUop;
-	
-	
-	//		logic[63:0] Ab;
-	//		mux2_1_64b AbMUX(.out(Ab), .i0(Rd), .i1(Rm), .sel(Reg2Loc));
-	//		
-	//		
-	//		logic[63:0] address;
-	//		logic[31:0] instruction;
-	//		logic[63:0] Da, Db;
-	//		assign address = 0;
-	//		instructmem instruction(.address(address), .instruction(instruction), .clk(clk));
-	//		regfile reggy(.ReadData1(Da), .ReadData2(Db), .WriteData(), .ReadRegister1(), 
-	//						.ReadRegister2(), .WriteRegister(), .RegWrite(), .clk(clk));
-	//		programCounter pc(.current(), .condAd(), .brAd(), .condbr(), .branch(), .address()
-	//						.neg1(), .zero1(), .over1(), .carry1(), .neg2(), .zero2(), .over2(), .carry2());
-	//		
-	//		logic[63:0] DAddr, DAddy, ALUOut, DOut, Dw;
-	//		signExtend #(9)(.in(DAddr9), .out(DAddr));
-	//		mux2_1_64b AluMUX(.out(DAddy), .i0(Db), .i1(DAddr), .sel(ALUSrc));
-	//		alu registers(.A(Da), .B(DAddy), .cntrl(ALUOp), .result(ALUOut), .negative(ALUNegative), .zero(ALUZero), .overflow(ALUOverflow), .carry_out(ALUCarryOut));
-	//		mux2_1_64b MemRegMUX(.out(Dw), .i0(ALUOut), .i1(DOut), .sel(MemToReg));
-	//		
-	//		datamem dm(.address(ALUOut), .write_enable(MemWrite), .read_enable(), .write_data(Db), .clk(clk), .xfer_size(), .read_data(DOut));
-	
-	
-	
-	// DECODING INSTRUCTION
-	//ADDI = 1001000100
-	//ADDS = 10101011000
-	//B Imm26 = 000101
-	//B.LT Imm19 = 01010100 (+less than code at end 0x0B)
-	//BR Rd = 11010110000
-	//CBZ Rd Imm19 = 10110100
-	//LDUR Rd, [Rn, #Imm9] = 11111000010
-	//STUR Rd, [Rn, #Imm9] = 11111000000
-	//SUBS Rd, Rn, Rm = 11101011000
-	//BL imm26 = 100101
 		
 	// REGISTER Inputs
 	logic [4:0] Rd, Rn, Rm;
@@ -60,22 +28,26 @@ module CPU();
 	assign imm19 = instruction[23:5]; // For CB type CBZ / B.LT
 	assign imm26 = instruction[25:0]; // For B type B unconditional
 	
-	// ------ <<[[[ WIRING EVERYTHING TOGETHER ]]]>> --------
+	// -------------- << WIRING EVERYTHING TOGETHER >> ----------------
 	
 	// intermediate wires (written in green labels on design)
-	logic [63:0] Da, Db, imm9SE, imm12SE, immOUT, ALUin2, ALUout, Dout, Muxout; // Main
+	logic [63:0] Da, Db, imm9SE, imm12SE, immOUT, ALUin2, ALUout, Dout, Muxout, LinkMuxOut1, LinkMuxOut2; // Main
 	logic [4:0] Ab;
-	logic [63:0] imm19SE, imm26SE, AddrOUT, Addr4, AddrTarget, pcPlus4, pc, nextpc; // PC counter
+	logic [63:0] imm19SE, imm26SE, Addrout, Addr4, AddrTarget, pcPlus4, pc, nextpc, nextpctemp; // PC counter
 	// ALU flags
 	logic ALUNegative, ALUZero, ALUOverflow, ALUCarryOut;
-	// STORED flags (these update after s type instruction
-	logic [3:0] storedFlags // ORDER: [carryout, overflow, negative, zero]
+	// STORED flags (these update after s type instruction)
+	logic [3:0] storedFlags; // ORDER: [carryout, overflow, negative, zero]
 	
-	// MODULES
+	// MAIN MODULES
 	mux2_1_5b mux1(.out(Ab), .i0(Rd), .i1(Rm), .sel(Red2Loc)); // MUX 1
 	
-	regfile registerfile(.ReadData1(Da), .ReadData2(Db), .WriteData(Muxout), 
-	.ReadRegister1(Rn), .ReadRegister2(Ab), .WriteRegister(Rd), .RegWrite(RegWrite), .clk(clk)); // REGISTER FILE
+	mux2_1_64b muxlink1(.out(LinkMuxOut1), .i0(Muxout), .i1(pcPlus4), .sel(Link)); // MUX LINK 1
+	
+	mux2_1_5b muxlink2(.out(LinkMuxOut2), .i0(Rd), .i1(5'b11110), .sel(Link)); // MUX LINK 2
+	
+	regfile registerfile(.ReadData1(Da), .ReadData2(Db), .WriteData(LinkMuxOut1), 
+	.ReadRegister1(Rn), .ReadRegister2(Ab), .WriteRegister(LinkMuxOut2), .RegWrite(RegWrite), .clk(clk)); // REGISTER FILE
 	
 	mux2_1_64b mux2(.out(ALUin2), .i0(Db), .i1(immOUT), .sel(ALUSrc)); // MUX 2
 	
@@ -85,29 +57,179 @@ module CPU();
 	mux2_1_64b muxI(.out(immOUT), .i0(imm9SE), .i1(imm12SE), .sel(IType)); // MUX I (forgot ab this one lol)
 	
 	alu alu1(.A(Da), .B(ALUin2), .cntrl(ALUop), .result(ALUout), .negative(ALUNegative), .zero(ALUZero), 
-	.overflow(ALUOverflow), .carry_out(ALUCarryOut); // ALU
+	.overflow(ALUOverflow), .carry_out(ALUCarryOut)); // ALU
 	
-	flagStorage flagstore (.enable(SType), .reset(0), .clock(clk), 
+	flagStorage flagstore(.enable(SType), .reset(0), .clock(clk), 
 	.WriteData({ALUCarryOut , ALUOverflow, ALUNegative, ALUZero}), .out(storedFlags)); // FLAG STORAGE (FOR S TYPE)
 	
-	datamem (.address(ALUout), .write_enable(MemWrite), .read_enable(), write_data, clk, .xfer_size(4'b1000), read_data);
+	datamem datamemory(.address(ALUout), .write_enable(MemWrite), .read_enable(MemRead), .write_data(Db), .clk(clk),
+	.xfer_size(8), .read_data(Dout)); // DATA MEMORY
 	
+	mux2_1_64b mux3(.out(Muxout), .i0(ALUout), .i1(Dout), .sel(MemToReg)); // MUX 3
 	
+	// PC MODULES
+	programCounter prgmcntr(.pc_out(pc), .pc_in(nextpc), .reset(reset), .clk(clk)); // PROGRAM COUNTER
 	
+	instructmem instrmem(.address(pc), .instruction(intruction), .clk(clk)); // INSTRUCTION MEMORY
+	
+	signExtend #(.size(64)) SE3 (.in(imm19), .out(imm19SE)); // Sign Extender 3
+	signExtend #(.size(64)) SE4 (.in(imm26), .out(imm26SE)); // Sign Extender 4
+	
+	mux2_1_64b mux4(.out(Addrout), .i0(imm19SE), .i1(imm26SE), .sel(UncondBr)); // MUX 4
+	
+	lsl2 mul4(.in(Addrout), .out(Addr4)); // Left Shift By 2 (Multiply Relative Addresses by 4)
+	
+	alu adder1(.A(pc), .B(64'd4), .cntrl(3'b010), .result(pcPlus4), .negative(), .zero(), 
+	.overflow(), .carry_out()); // ADDER 1 to make PC + 4
+	
+	alu adder2(.A(pc), .B(Addr4), .cntrl(3'b010), .result(AddrTarget), .negative(), .zero(), 
+	.overflow(), .carry_out()); // ADDER 2 to make PC + (branch amount)*4
+	
+	mux2_1_64b mux5(.out(nextpctemp), .i0(pcPlus4), .i1(AddrTarget), .sel(BrTaken)); // MUX 5
+	
+	mux2_1_64b mux6(.out(nextpc), .i0(nextpctemp), .i1(Da), .sel(Jump)); // MUX 6 (JUMP?? For BR instruction)
 		
-	// CASEX OPCODE DETECTION & CONTROL UNIT
+	// ---------------------<< CONTROL UNIT >>------------------------
 	// Changes control signals based on opcode
+	
 	always_comb begin
+		Reg2Loc = 0; 
+		MemToReg = 0; 
+		ALUSrc= 0; 
+		RegWrite = 0; 
+		MemWrite = 0;
+		MemRead = 0;
+		BrTaken = 0; 
+		UncondBr = 0;
+		ALUop = 3'b000; 
+		IType = 0; 
+		SType = 0; 
+		Jump = 0; 
+		Link = 0; 
+	
 		casex (instruction[31:21])
-			11'b1001000100x: Reg2Loc = 0; ALUSrc= 1; RegWrite = 1; MemWrite = 0; BrTaken = 0; ALUop = 3'b010 IType = 1; SType = 0; Jump = 0; // ADDI
-			11'b10101011000: Reg2Loc = 1; ALUSrc= 0; RegWrite = 1; MemWrite = 0; BrTaken = 0; ALUop = 3'b010 IType = 0; SType = 0; Jump = 0;// ADDS
-			11'b000101xxxxx: RegWrite = 0; MemWrite = 0; BrTaken = 1; UncondBr = 1; SType = 0; Jump = 0; // B unconditional full 26b address
-			11'b01010100xxx: Reg2Loc = UncondBr = 0; BrTaken = (StoredNegative != StoredOverflow); RegWrite = 0; MemWrite = 0; // B.cond / B.LT
-			11'b11010110000: RegWrite = 0; MemWrite = 0; SType = 0; Jump = 1; // BR branch to register
-			11'b10110100xxx: Reg2Loc = 0; ALUSrc= 0; RegWrite = 0; MemWrite = 0; BrTaken = ALUZero; ALUop = 3'b000; SType = 0; Jump = 0; // CBZ
-			11'b11111000010: ALUSrc = 1; MemToReg = 1; RegWrite = 1; MemWrite = 0; BrTaken = 0; ALUop = 3'b010; IType = 0; SType = 0; Jump = 0; // LDUR
-			11'b11111000000: Reg2Loc = 0; ALUSrc= 1; RegWrite = 0; MemWrite = 1; BrTaken = 0; ALUop = 3'b010 IType = 0; SType = 0; Jump = 0; // STUR
-			11'b11101011000: Reg2Loc = 1; ALUSrc= 0; RegWrite = 1; MemWrite = 0; BrTaken = 0; ALUop = 3'b011 IType = 0; SType = 0; Jump = 0; // SUBS
+			11'b1001000100x: begin
+				Reg2Loc = 0; 
+				MemToReg = 0; 
+				ALUSrc= 1; 
+				RegWrite = 1; 
+				MemWrite = 0; 
+				BrTaken = 0; 
+				ALUop = 3'b010; 
+				IType = 1; 
+				SType = 0; 
+				Jump = 0; 
+				Link = 0; 
+				MemRead = 0; // ADDI
+			end
+			11'b10101011000: begin
+				Reg2Loc = 1; 
+				MemToReg = 0; 
+				ALUSrc= 0; 
+				RegWrite = 1; 
+				MemWrite = 0; 
+				BrTaken = 0; 
+				ALUop = 3'b010; 
+				IType = 0; 
+				SType = 0; 
+				Jump = 0; 
+				Link = 0; 
+				MemRead = 0;// ADDS
+			end
+			11'b000101xxxxx: begin
+				RegWrite = 0; 
+				MemToReg = 0;  
+				MemWrite = 0; 
+				BrTaken = 1; 
+				UncondBr = 1; 
+				SType = 0; 
+				Jump = 0; 
+				Link = 0; 
+				MemRead = 0; // B unconditional full 26b address
+			end
+			11'b01010100xxx: begin
+				Reg2Loc = 0; 
+				MemToReg = 0; 
+				UncondBr = 0; 
+				BrTaken = (storedFlags[1] != storedFlags[3]); 
+				RegWrite = 0; 
+				MemWrite = 0; 
+				Link = 0; 
+				MemRead = 0; // B.cond / B.LT
+			end
+			11'b11010110000: begin
+				RegWrite = 0; 
+				MemToReg = 0; 
+				MemWrite = 0; 
+				SType = 0; 
+				Jump = 1; // BR branch to register
+			end
+			11'b10110100xxx: begin
+				Reg2Loc = 0; 
+				MemToReg = 0; 
+				ALUSrc= 0; 
+				RegWrite = 0; 
+				MemWrite = 0; 
+				BrTaken = ALUZero; 
+				ALUop = 3'b000; 
+				SType = 0; 
+				Jump = 0; 
+				Link = 0; 
+				MemRead = 0;// CBZ
+			end
+			11'b11111000010: begin
+				ALUSrc = 1; 
+				MemToReg = 1; 
+				RegWrite = 1; 
+				MemWrite = 0; 
+				BrTaken = 0; 
+				ALUop = 3'b010; 
+				IType = 0; 
+				SType = 0; 
+				Jump = 0; 
+				Link = 0; 
+				MemRead = 1; // LDUR
+			end
+			11'b11111000000: begin
+				Reg2Loc = 0; 
+				MemToReg = 0; 
+				ALUSrc= 1; 
+				RegWrite = 0; 
+				MemWrite = 1; 
+				BrTaken = 0; 
+				ALUop = 3'b010; 
+				IType = 0; 
+				SType = 0; 
+				Jump = 0; 
+				Link = 0; 
+				MemRead = 0;// STUR
+			end
+			11'b11101011000: begin
+				Reg2Loc = 1; 
+				MemToReg = 0; 
+				ALUSrc= 0; 
+				RegWrite = 1; 
+				MemWrite = 0; 
+				BrTaken = 0;
+				ALUop = 3'b011; 
+				IType = 0; 
+				SType = 1; 
+				Jump = 0; 
+				Link = 0; 
+				MemRead = 0;// SUBS
+			end
+			11'b100101xxxxx: begin
+				RegWrite = 1; 
+				MemToReg = 0; 
+				MemWrite = 0; 
+				BrTaken = 1; 
+				UncondBr = 1; 
+				SType = 0; 
+				Jump = 0; 
+				Link = 1; 
+				MemRead = 0; // BL Branch w Link
+			end
+			
 		endcase
 	end
 

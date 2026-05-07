@@ -1,5 +1,5 @@
-Analysis & Elaboration report for DE1_SoC
-Sat Apr 25 17:00:46 2026
+Analysis & Synthesis report for DE1_SoC
+Wed May 06 23:48:20 2026
 Quartus Prime Version 17.0.0 Build 595 04/25/2017 SJ Lite Edition
 
 
@@ -7,10 +7,11 @@ Quartus Prime Version 17.0.0 Build 595 04/25/2017 SJ Lite Edition
 ; Table of Contents ;
 ---------------------
   1. Legal Notice
-  2. Analysis & Elaboration Summary
-  3. Parallel Compilation
-  4. Analysis & Elaboration Settings
-  5. Analysis & Elaboration Messages
+  2. Analysis & Synthesis Summary
+  3. Analysis & Synthesis Settings
+  4. Parallel Compilation
+  5. Analysis & Synthesis Messages
+  6. Analysis & Synthesis Suppressed Messages
 
 
 
@@ -34,47 +35,31 @@ agreement for further details.
 
 
 
-+-----------------------------------------------------------------------------+
-; Analysis & Elaboration Summary                                              ;
-+-------------------------------+---------------------------------------------+
-; Analysis & Elaboration Status ; Failed - Sat Apr 25 17:00:46 2026           ;
-; Quartus Prime Version         ; 17.0.0 Build 595 04/25/2017 SJ Lite Edition ;
-; Revision Name                 ; DE1_SoC                                     ;
-; Top-level Entity Name         ; DE1_SoC                                     ;
-; Family                        ; Cyclone V                                   ;
-; Logic utilization (in ALMs)   ; N/A until Partition Merge                   ;
-; Total registers               ; N/A until Partition Merge                   ;
-; Total pins                    ; N/A until Partition Merge                   ;
-; Total virtual pins            ; N/A until Partition Merge                   ;
-; Total block memory bits       ; N/A until Partition Merge                   ;
-; Total PLLs                    ; N/A until Partition Merge                   ;
-; Total DLLs                    ; N/A until Partition Merge                   ;
-+-------------------------------+---------------------------------------------+
-
-
-+------------------------------------------+
-; Parallel Compilation                     ;
-+----------------------------+-------------+
-; Processors                 ; Number      ;
-+----------------------------+-------------+
-; Number detected on machine ; 20          ;
-; Maximum allowed            ; 16          ;
-;                            ;             ;
-; Average used               ; 1.00        ;
-; Maximum used               ; 1           ;
-;                            ;             ;
-; Usage by Processor         ; % Time Used ;
-;     Processor 1            ; 100.0%      ;
-+----------------------------+-------------+
++---------------------------------------------------------------------------+
+; Analysis & Synthesis Summary                                              ;
++-----------------------------+---------------------------------------------+
+; Analysis & Synthesis Status ; Failed - Wed May 06 23:48:20 2026           ;
+; Quartus Prime Version       ; 17.0.0 Build 595 04/25/2017 SJ Lite Edition ;
+; Revision Name               ; DE1_SoC                                     ;
+; Top-level Entity Name       ; CPU                                         ;
+; Family                      ; Cyclone V                                   ;
+; Logic utilization (in ALMs) ; N/A until Partition Merge                   ;
+; Total registers             ; N/A until Partition Merge                   ;
+; Total pins                  ; N/A until Partition Merge                   ;
+; Total virtual pins          ; N/A until Partition Merge                   ;
+; Total block memory bits     ; N/A until Partition Merge                   ;
+; Total PLLs                  ; N/A until Partition Merge                   ;
+; Total DLLs                  ; N/A until Partition Merge                   ;
++-----------------------------+---------------------------------------------+
 
 
 +---------------------------------------------------------------------------------------------------------------------------+
-; Analysis & Elaboration Settings                                                                                           ;
+; Analysis & Synthesis Settings                                                                                             ;
 +---------------------------------------------------------------------------------+--------------------+--------------------+
 ; Option                                                                          ; Setting            ; Default Value      ;
 +---------------------------------------------------------------------------------+--------------------+--------------------+
 ; Device                                                                          ; 5CGXFC7C7F23C8     ;                    ;
-; Top-level entity name                                                           ; DE1_SoC            ; DE1_SoC            ;
+; Top-level entity name                                                           ; CPU                ; DE1_SoC            ;
 ; Family name                                                                     ; Cyclone V          ; Cyclone V          ;
 ; Use smart compilation                                                           ; Off                ; Off                ;
 ; Enable parallel Assembler and TimeQuest Timing Analyzer during compilation      ; On                 ; On                 ;
@@ -155,36 +140,153 @@ agreement for further details.
 +---------------------------------------------------------------------------------+--------------------+--------------------+
 
 
-+---------------------------------+
-; Analysis & Elaboration Messages ;
-+---------------------------------+
++------------------------------------------+
+; Parallel Compilation                     ;
++----------------------------+-------------+
+; Processors                 ; Number      ;
++----------------------------+-------------+
+; Number detected on machine ; 12          ;
+; Maximum allowed            ; 10          ;
+;                            ;             ;
+; Average used               ; 1.00        ;
+; Maximum used               ; 1           ;
+;                            ;             ;
+; Usage by Processor         ; % Time Used ;
+;     Processor 1            ; 100.0%      ;
++----------------------------+-------------+
+
+
++-------------------------------+
+; Analysis & Synthesis Messages ;
++-------------------------------+
 Info: *******************************************************************
-Info: Running Quartus Prime Analysis & Elaboration
+Info: Running Quartus Prime Analysis & Synthesis
     Info: Version 17.0.0 Build 595 04/25/2017 SJ Lite Edition
-    Info: Processing started: Sat Apr 25 17:00:41 2026
-Info: Command: quartus_map --read_settings_files=on --write_settings_files=off DE1_SoC -c DE1_SoC --analysis_and_elaboration
+    Info: Processing started: Wed May 06 23:47:52 2026
+Info: Command: quartus_map --read_settings_files=on --write_settings_files=off DE1_SoC -c DE1_SoC
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
-Info (20030): Parallel compilation is enabled and will use 16 of the 20 processors detected
+Info (20030): Parallel compilation is enabled and will use 10 of the 10 processors detected
 Info (12021): Found 2 design units, including 2 entities, in source file instructmem.sv
-    Info (12023): Found entity 1: instructmem File: U:/ee469/EE-469-REPO/Lab3_files/instructmem.sv Line: 17
-    Info (12023): Found entity 2: instructmem_testbench File: U:/ee469/EE-469-REPO/Lab3_files/instructmem.sv Line: 57
+    Info (12023): Found entity 1: instructmem File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/instructmem.sv Line: 17
+    Info (12023): Found entity 2: instructmem_testbench File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/instructmem.sv Line: 57
 Info (12021): Found 4 design units, including 4 entities, in source file math.sv
-    Info (12023): Found entity 1: mult File: U:/ee469/EE-469-REPO/Lab3_files/math.sv Line: 6
-    Info (12023): Found entity 2: shifter File: U:/ee469/EE-469-REPO/Lab3_files/math.sv Line: 36
-    Info (12023): Found entity 3: shifter_testbench File: U:/ee469/EE-469-REPO/Lab3_files/math.sv Line: 51
-    Info (12023): Found entity 4: mult_testbench File: U:/ee469/EE-469-REPO/Lab3_files/math.sv Line: 71
+    Info (12023): Found entity 1: mult File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/math.sv Line: 6
+    Info (12023): Found entity 2: shifter File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/math.sv Line: 36
+    Info (12023): Found entity 3: shifter_testbench File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/math.sv Line: 51
+    Info (12023): Found entity 4: mult_testbench File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/math.sv Line: 71
 Info (12021): Found 2 design units, including 2 entities, in source file datamem.sv
-    Info (12023): Found entity 1: datamem File: U:/ee469/EE-469-REPO/Lab3_files/datamem.sv Line: 12
-    Info (12023): Found entity 2: datamem_testbench File: U:/ee469/EE-469-REPO/Lab3_files/datamem.sv Line: 70
-Error (10170): Verilog HDL syntax error at CPU.sv(9) near text: "casex";  expecting "endmodule". Check for and fix any syntax errors that appear immediately before or at the specified keyword. The Intel FPGA Knowledge Database contains many articles with specific details on how to resolve this error. Visit the Knowledge Database at https://www.altera.com/support/support-resources/knowledge-base/search.html and search for this specific error message number. File: U:/ee469/EE-469-REPO/Lab3_files/CPU.sv Line: 9
-Error (10112): Ignored design unit "CPU" at CPU.sv(1) due to previous errors File: U:/ee469/EE-469-REPO/Lab3_files/CPU.sv Line: 1
-Info (12021): Found 0 design units, including 0 entities, in source file cpu.sv
+    Info (12023): Found entity 1: datamem File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/datamem.sv Line: 12
+    Info (12023): Found entity 2: datamem_testbench File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/datamem.sv Line: 70
+Info (12021): Found 1 design units, including 1 entities, in source file cpu.sv
+    Info (12023): Found entity 1: CPU File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 1
 Info (12021): Found 1 design units, including 1 entities, in source file signextend.sv
-    Info (12023): Found entity 1: signExtend File: U:/ee469/EE-469-REPO/Lab3_files/signExtend.sv Line: 2
-Error: Quartus Prime Analysis & Elaboration was unsuccessful. 2 errors, 1 warning
-    Error: Peak virtual memory: 4770 megabytes
-    Error: Processing ended: Sat Apr 25 17:00:46 2026
-    Error: Elapsed time: 00:00:05
-    Error: Total CPU time (on all processors): 00:00:11
+    Info (12023): Found entity 1: signExtend File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/signExtend.sv Line: 2
+Info (12021): Found 1 design units, including 1 entities, in source file programcounter.sv
+    Info (12023): Found entity 1: programCounter File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/programCounter.sv Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file fulladder.sv
+    Info (12023): Found entity 1: fullAdder File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/fullAdder.sv Line: 2
+Info (12021): Found 1 design units, including 1 entities, in source file alu.sv
+    Info (12023): Found entity 1: alu File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/alu.sv Line: 2
+Info (12021): Found 1 design units, including 1 entities, in source file regfile.sv
+    Info (12023): Found entity 1: regfile File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/regfile.sv Line: 2
+Info (12021): Found 1 design units, including 1 entities, in source file flagstorage.sv
+    Info (12023): Found entity 1: flagStorage File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/flagStorage.sv Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file lsl2.sv
+    Info (12023): Found entity 1: lsl2 File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/lsl2.sv Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file mux2_1_5b.sv
+    Info (12023): Found entity 1: mux2_1_64b File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/mux2_1_5b.sv Line: 4
+Warning (10236): Verilog HDL Implicit Net warning at CPU.sv(43): created implicit net for "Red2Loc" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 43
+Warning (10236): Verilog HDL Implicit Net warning at CPU.sv(73): created implicit net for "intruction" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 73
+Info (12127): Elaborating entity "CPU" for the top level hierarchy
+Warning (10858): Verilog HDL warning at CPU.sv(4): object instruction used but never assigned File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 4
+Warning (10036): Verilog HDL or VHDL warning at CPU.sv(9): object "Reg2Loc" assigned a value but never read File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 9
+Warning (10270): Verilog HDL Case Statement warning at CPU.sv(110): incomplete case statement has no default case item File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 110
+Warning (10030): Net "instruction" at CPU.sv(4) has no driver or initial value, using a default initial value '0' File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 4
+Info (12128): Elaborating entity "mux2_1_64b" for hierarchy "mux2_1_64b:muxlink1" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 45
+Info (12128): Elaborating entity "regfile" for hierarchy "regfile:registerfile" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 50
+Warning (12125): Using design file dec5_32.sv, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info (12023): Found entity 1: dec5_32 File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/dec5_32.sv Line: 2
+Info (12128): Elaborating entity "dec5_32" for hierarchy "regfile:registerfile|dec5_32:decode" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/regfile.sv Line: 14
+Warning (12125): Using design file dec2_4.sv, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info (12023): Found entity 1: dec2_4 File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/dec2_4.sv Line: 4
+Info (12128): Elaborating entity "dec2_4" for hierarchy "regfile:registerfile|dec5_32:decode|dec2_4:dec0" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/dec5_32.sv Line: 11
+Warning (12125): Using design file dec3_8.sv, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info (12023): Found entity 1: dec3_8 File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/dec3_8.sv Line: 3
+Info (12128): Elaborating entity "dec3_8" for hierarchy "regfile:registerfile|dec5_32:decode|dec3_8:dec1" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/dec5_32.sv Line: 13
+Warning (12125): Using design file readreg.sv, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info (12023): Found entity 1: readreg File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/readreg.sv Line: 2
+Info (12128): Elaborating entity "readreg" for hierarchy "regfile:registerfile|readreg:I[0].read" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/regfile.sv Line: 21
+Warning (12125): Using design file en_d_ff.sv, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info (12023): Found entity 1: en_D_FF File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/en_d_ff.sv Line: 3
+Info (12128): Elaborating entity "en_D_FF" for hierarchy "regfile:registerfile|readreg:I[0].read|en_D_FF:I[0].flop" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/readreg.sv Line: 11
+Warning (12125): Using design file mux2_1.sv, which is not specified as a design file for the current project, but contains definitions for 2 design units and 2 entities in project
+    Info (12023): Found entity 1: mux2_1 File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/mux2_1.sv Line: 4
+    Info (12023): Found entity 2: mux2_1_testbench File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/mux2_1.sv Line: 21
+Info (12128): Elaborating entity "mux2_1" for hierarchy "regfile:registerfile|readreg:I[0].read|en_D_FF:I[0].flop|mux2_1:m0" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/en_d_ff.sv Line: 9
+Warning (12125): Using design file d_ff.sv, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info (12023): Found entity 1: D_FF File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/d_ff.sv Line: 2
+Info (12128): Elaborating entity "D_FF" for hierarchy "regfile:registerfile|readreg:I[0].read|en_D_FF:I[0].flop|D_FF:dff0" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/en_d_ff.sv Line: 12
+Warning (10229): Verilog HDL Expression warning at mux32_1.sv(22): truncated literal to match 32 bits File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/mux32_1.sv Line: 22
+Warning (10229): Verilog HDL Expression warning at mux32_1.sv(23): truncated literal to match 32 bits File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/mux32_1.sv Line: 23
+Warning (12125): Using design file mux32_1.sv, which is not specified as a design file for the current project, but contains definitions for 2 design units and 2 entities in project
+    Info (12023): Found entity 1: mux32_1 File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/mux32_1.sv Line: 3
+    Info (12023): Found entity 2: mux32_1_testbench File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/mux32_1.sv Line: 16
+Info (12128): Elaborating entity "mux32_1" for hierarchy "regfile:registerfile|mux32_1:J[0].one" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/regfile.sv Line: 44
+Warning (12125): Using design file mux16_1.sv, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info (12023): Found entity 1: mux16_1 File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/mux16_1.sv Line: 2
+Info (12128): Elaborating entity "mux16_1" for hierarchy "regfile:registerfile|mux32_1:J[0].one|mux16_1:m0" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/mux32_1.sv Line: 10
+Warning (12125): Using design file mux8_1.sv, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info (12023): Found entity 1: mux8_1 File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/mux8_1.sv Line: 2
+Info (12128): Elaborating entity "mux8_1" for hierarchy "regfile:registerfile|mux32_1:J[0].one|mux16_1:m0|mux8_1:m0" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/mux16_1.sv Line: 9
+Warning (12125): Using design file mux4_1.sv, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info (12023): Found entity 1: mux4_1 File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/mux4_1.sv Line: 2
+Info (12128): Elaborating entity "mux4_1" for hierarchy "regfile:registerfile|mux32_1:J[0].one|mux16_1:m0|mux8_1:m0|mux4_1:m0" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/mux8_1.sv Line: 9
+Info (12128): Elaborating entity "signExtend" for hierarchy "signExtend:SE1" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 54
+Warning (10036): Verilog HDL or VHDL warning at signExtend.sv(4): object "signBit" assigned a value but never read File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/signExtend.sv Line: 4
+Info (12128): Elaborating entity "alu" for hierarchy "alu:alu1" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 60
+Info (12128): Elaborating entity "fullAdder" for hierarchy "alu:alu1|fullAdder:addFirst" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/alu.sv Line: 12
+Warning (12125): Using design file flipbits.sv, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info (12023): Found entity 1: flipBits File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/flipbits.sv Line: 3
+Info (12128): Elaborating entity "flipBits" for hierarchy "alu:alu1|flipBits:negB" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/alu.sv Line: 24
+Warning (12125): Using design file andbitwise.sv, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info (12023): Found entity 1: andBitwise File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/andbitwise.sv Line: 2
+Info (12128): Elaborating entity "andBitwise" for hierarchy "alu:alu1|andBitwise:anded" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/alu.sv Line: 40
+Warning (12125): Using design file orbitwise.sv, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info (12023): Found entity 1: orBitwise File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/orbitwise.sv Line: 2
+Info (12128): Elaborating entity "orBitwise" for hierarchy "alu:alu1|orBitwise:ored" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/alu.sv Line: 42
+Warning (12125): Using design file xorbitwise.sv, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info (12023): Found entity 1: xorBitwise File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/xorbitwise.sv Line: 2
+Info (12128): Elaborating entity "xorBitwise" for hierarchy "alu:alu1|xorBitwise:xored" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/alu.sv Line: 44
+Warning (12125): Using design file mux8_1_64b.sv, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info (12023): Found entity 1: mux8_1_64b File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/mux8_1_64b.sv Line: 2
+Info (12128): Elaborating entity "mux8_1_64b" for hierarchy "alu:alu1|mux8_1_64b:head" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/alu.sv Line: 47
+Warning (12125): Using design file mux4_1_64b.sv, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info (12023): Found entity 1: mux4_1_64b File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/mux4_1_64b.sv Line: 2
+Info (12128): Elaborating entity "mux4_1_64b" for hierarchy "alu:alu1|mux8_1_64b:head|mux4_1_64b:m0" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/mux8_1_64b.sv Line: 9
+Warning (12125): Using design file zeroflag.sv, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info (12023): Found entity 1: zeroflag File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/zeroflag.sv Line: 2
+Info (12128): Elaborating entity "zeroflag" for hierarchy "alu:alu1|zeroflag:zerof" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/alu.sv Line: 56
+Warning (10739): Verilog HDL warning at zeroflag.sv(7): actual bit length 32 differs from formal bit length 1 File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/zeroflag.sv Line: 7
+Info (12128): Elaborating entity "flagStorage" for hierarchy "flagStorage:flagstore" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 63
+Info (12128): Elaborating entity "datamem" for hierarchy "datamem:datamemory" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 66
+Warning (10175): Verilog HDL warning at datamem.sv(23): ignoring unsupported system task File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/datamem.sv Line: 23
+Info (10264): Verilog HDL Case Statement information at datamem.sv(43): all case item expressions in this case statement are onehot File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/datamem.sv Line: 43
+Error (10232): Verilog HDL error at datamem.sv(58): index 71 cannot fall outside the declared range [63:0] for vector "read_data" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/datamem.sv Line: 58
+Error (10232): Verilog HDL error at datamem.sv(58): index 64 cannot fall outside the declared range [63:0] for vector "read_data" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/datamem.sv Line: 58
+Warning (10240): Verilog HDL Always Construct warning at datamem.sv(55): inferring latch(es) for variable "i", which holds its previous value in one or more paths through the always construct File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/datamem.sv Line: 55
+Error (10166): SystemVerilog RTL Coding error at datamem.sv(55): always_comb construct does not infer purely combinational logic. File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/datamem.sv Line: 55
+Error (12152): Can't elaborate user hierarchy "datamem:datamemory" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 66
+Info (144001): Generated suppressed messages file C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/DE1_SoC.map.smsg
+Error: Quartus Prime Analysis & Synthesis was unsuccessful. 4 errors, 31 warnings
+    Error: Peak virtual memory: 4870 megabytes
+    Error: Processing ended: Wed May 06 23:48:22 2026
+    Error: Elapsed time: 00:00:30
+    Error: Total CPU time (on all processors): 00:00:58
+
+
++------------------------------------------+
+; Analysis & Synthesis Suppressed Messages ;
++------------------------------------------+
+The suppressed messages can be found in C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/DE1_SoC.map.smsg.
 
 
