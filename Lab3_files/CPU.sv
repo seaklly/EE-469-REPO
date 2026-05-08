@@ -89,7 +89,7 @@ module CPU(clk, reset);
 	
 	mux2_1_64b mux5(.out(nextpctemp), .i0(pcPlus4), .i1(AddrTarget), .sel(BrTaken)); // MUX 5
 	
-	mux2_1_64b mux6(.out(nextpc), .i0(nextpctemp), .i1(Da), .sel(Jump)); // MUX 6 (JUMP?? For BR instruction)
+	mux2_1_64b mux6(.out(nextpc), .i0(nextpctemp), .i1(Db), .sel(Jump)); // MUX 6 (JUMP?? For BR instruction)
 		
 	// ---------------------<< CONTROL UNIT >>------------------------
 	// Changes control signals based on opcode
@@ -114,7 +114,7 @@ module CPU_tb();
 	
 	initial begin
 		reset = 1; @(posedge clk); 
-		reset = 0; repeat(50) @(posedge clk);
+		reset = 0; repeat(700) @(posedge clk);
 		
 		$stop;		
 	end

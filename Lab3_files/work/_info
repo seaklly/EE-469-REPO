@@ -11,7 +11,7 @@ cModel Technology
 dC:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files
 valu
 Z0 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
-Z1 !s110 1778276017
+Z1 !s110 1778283526
 !i10b 1
 !s100 0F;kJm]FaPAfLcJXi6QEc2
 Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
@@ -22,13 +22,13 @@ Z4 dC:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files
 Z5 w1778024257
 8alu.sv
 Falu.sv
-!i122 27
+!i122 39
 L0 2 57
 Z6 OV;L;2020.1;71
 r1
 !s85 0
 31
-Z7 !s108 1778276016.000000
+Z7 !s108 1778283526.000000
 !s107 zeroflag.sv|xorBitwise.sv|signExtend.sv|regstim.sv|regfile.sv|readreg.sv|programCounter.sv|orBitwise.sv|mux8_1_64b.sv|mux8_1.sv|mux4_1_64b.sv|mux4_1.sv|mux32_1.sv|mux2_1_64b.sv|mux2_1_5b.sv|mux2_1.sv|mux16_1.sv|math.sv|lsl2.sv|instructmem.sv|fullAdder.sv|flipBits.sv|flagStorage.sv|en_D_FF.sv|dec5_32.sv|dec3_8.sv|dec2_4.sv|datamem.sv|control.sv|andBitwise.sv|alustim.sv|alu.sv|D_FF.sv|CPU.sv|
 Z8 !s90 -reportprogress|300|CPU.sv|D_FF.sv|alu.sv|alustim.sv|andBitwise.sv|control.sv|datamem.sv|dec2_4.sv|dec3_8.sv|dec5_32.sv|en_D_FF.sv|flagStorage.sv|flipBits.sv|fullAdder.sv|instructmem.sv|lsl2.sv|math.sv|mux16_1.sv|mux2_1.sv|mux2_1_5b.sv|mux2_1_64b.sv|mux32_1.sv|mux4_1.sv|mux4_1_64b.sv|mux8_1.sv|mux8_1_64b.sv|orBitwise.sv|programCounter.sv|readreg.sv|regfile.sv|regstim.sv|signExtend.sv|xorBitwise.sv|zeroflag.sv|
 !i113 1
@@ -46,7 +46,7 @@ R4
 R5
 8alustim.sv
 Falustim.sv
-!i122 27
+!i122 39
 L0 20 66
 R6
 r1
@@ -70,7 +70,7 @@ R4
 R5
 8andBitwise.sv
 FandBitwise.sv
-!i122 27
+!i122 39
 L0 2 11
 R6
 r1
@@ -86,17 +86,17 @@ vcontrol
 R0
 R1
 !i10b 1
-!s100 3@D[H9nUOimUL@<XOG5ac0
+!s100 0C6mFj1E:YGMF`Y]CXkQz1
 R2
-IN85SXER]Qka:IFYSS9G`<2
+INmSofbZ;O?Q6FzJnzI0EJ1
 R3
 S1
 R4
-w1778274825
+w1778282205
 8control.sv
 Fcontrol.sv
-!i122 27
-L0 1 154
+!i122 39
+L0 1 155
 R6
 r1
 !s85 0
@@ -110,16 +110,16 @@ vCPU
 R0
 R1
 !i10b 1
-!s100 =K8a0PS0F@SWG85Z?cAFV3
+!s100 f?g_mXe51n`lXgFOi@ShR2
 R2
-I=j0:zSnfT7f_:nh9kiDBU2
+Ii1OQ4ZU3;i8144AK7NiQL1
 R3
 S1
 R4
-Z11 w1778275894
+Z11 w1778283521
 Z12 8CPU.sv
 Z13 FCPU.sv
-!i122 27
+!i122 39
 L0 3 97
 R6
 r1
@@ -135,16 +135,16 @@ vCPU_tb
 R0
 R1
 !i10b 1
-!s100 ;da?YT`OzH4eeOYS^@^z[1
+!s100 L2m1h4j0BGUEom[a_@1ZV3
 R2
-Ii]d8`^L@V7Df9O`K>IB1j3
+IBG@F?iXRGeHB6g3YccbNA0
 R3
 S1
 R4
 R11
 R12
 R13
-!i122 27
+!i122 39
 L0 101 21
 R6
 r1
@@ -169,7 +169,7 @@ R4
 R5
 8D_FF.sv
 FD_FF.sv
-!i122 27
+!i122 39
 L0 2 10
 R6
 r1
@@ -194,7 +194,7 @@ R4
 Z14 w1778201968
 Z15 8datamem.sv
 Z16 Fdatamem.sv
-!i122 27
+!i122 39
 L0 12 58
 R6
 r1
@@ -218,7 +218,7 @@ R4
 R14
 R15
 R16
-!i122 27
+!i122 39
 L0 71 56
 R6
 r1
@@ -242,7 +242,7 @@ R4
 R5
 8dec2_4.sv
 Fdec2_4.sv
-!i122 27
+!i122 39
 L0 4 22
 R6
 r1
@@ -266,7 +266,7 @@ R4
 R5
 8dec3_8.sv
 Fdec3_8.sv
-!i122 27
+!i122 39
 L0 3 16
 R6
 r1
@@ -290,7 +290,7 @@ R4
 R5
 8dec5_32.sv
 Fdec5_32.sv
-!i122 27
+!i122 39
 Z17 L0 2 20
 R6
 r1
@@ -314,7 +314,7 @@ R4
 R5
 8en_D_FF.sv
 Fen_D_FF.sv
-!i122 27
+!i122 39
 Z18 L0 3 12
 R6
 r1
@@ -339,7 +339,7 @@ R4
 w1778111471
 8flagStorage.sv
 FflagStorage.sv
-!i122 27
+!i122 39
 L0 1 13
 R6
 r1
@@ -364,7 +364,7 @@ R4
 R5
 8flipBits.sv
 FflipBits.sv
-!i122 27
+!i122 39
 L0 3 22
 R6
 r1
@@ -389,7 +389,7 @@ R4
 R5
 8fullAdder.sv
 FfullAdder.sv
-!i122 27
+!i122 39
 Z19 L0 2 12
 R6
 r1
@@ -405,17 +405,17 @@ vinstructmem
 R0
 R1
 !i10b 1
-!s100 3O>I``MS[iDGDW:L>l_IA3
+!s100 ISl0YfJ6Edmf^>So<Im2F3
 R2
-IliV57EW4GIYTbZeLPS:]g0
+INPa=2SW9;0AF5g5FZ2LHQ3
 R3
 S1
 R4
-Z20 w1778276011
+Z20 w1778283218
 Z21 8instructmem.sv
 Z22 Finstructmem.sv
-!i122 27
-L0 18 39
+!i122 39
+L0 22 39
 R6
 r1
 !s85 0
@@ -429,17 +429,17 @@ vinstructmem_testbench
 R0
 R1
 !i10b 1
-!s100 7ZfbWId8FjK82[:[olI0k3
+!s100 `h1CZVm8?HOcLZz8jQfVX1
 R2
-I^9<4UhEDBEl;;FCXZi2I31
+I1z9I[^N1Wi2zZX8:<`E>M2
 R3
 S1
 R4
 R20
 R21
 R22
-!i122 27
-L0 58 26
+!i122 39
+L0 62 26
 R6
 r1
 !s85 0
@@ -462,7 +462,7 @@ R4
 w1778134519
 8lsl2.sv
 Flsl2.sv
-!i122 27
+!i122 39
 L0 1 7
 R6
 r1
@@ -486,7 +486,7 @@ R4
 R5
 Z23 8math.sv
 Z24 Fmath.sv
-!i122 27
+!i122 39
 L0 6 29
 R6
 r1
@@ -510,7 +510,7 @@ R4
 R5
 R23
 R24
-!i122 27
+!i122 39
 L0 71 23
 R6
 r1
@@ -534,7 +534,7 @@ R4
 R5
 8mux16_1.sv
 Fmux16_1.sv
-!i122 27
+!i122 39
 R19
 R6
 r1
@@ -558,7 +558,7 @@ R4
 R5
 Z25 8mux2_1.sv
 Z26 Fmux2_1.sv
-!i122 27
+!i122 39
 L0 4 14
 R6
 r1
@@ -582,7 +582,7 @@ R4
 w1778198193
 8mux2_1_5b.sv
 Fmux2_1_5b.sv
-!i122 27
+!i122 39
 Z27 L0 4 21
 R6
 r1
@@ -606,7 +606,7 @@ R4
 R5
 8mux2_1_64b.sv
 Fmux2_1_64b.sv
-!i122 27
+!i122 39
 R27
 R6
 r1
@@ -630,7 +630,7 @@ R4
 R5
 R25
 R26
-!i122 27
+!i122 39
 L0 21 15
 R6
 r1
@@ -654,7 +654,7 @@ R4
 Z28 w1778267391
 Z29 8mux32_1.sv
 Z30 Fmux32_1.sv
-!i122 27
+!i122 39
 R18
 R6
 r1
@@ -678,7 +678,7 @@ R4
 R28
 R29
 R30
-!i122 27
+!i122 39
 L0 16 12
 R6
 r1
@@ -702,7 +702,7 @@ R4
 R5
 8mux4_1.sv
 Fmux4_1.sv
-!i122 27
+!i122 39
 L0 2 8
 R6
 r1
@@ -726,7 +726,7 @@ R4
 R5
 8mux4_1_64b.sv
 Fmux4_1_64b.sv
-!i122 27
+!i122 39
 L0 2 9
 R6
 r1
@@ -750,7 +750,7 @@ R4
 R5
 8mux8_1.sv
 Fmux8_1.sv
-!i122 27
+!i122 39
 R19
 R6
 r1
@@ -774,7 +774,7 @@ R4
 R5
 8mux8_1_64b.sv
 Fmux8_1_64b.sv
-!i122 27
+!i122 39
 R19
 R6
 r1
@@ -798,7 +798,7 @@ R4
 R5
 8orBitwise.sv
 ForBitwise.sv
-!i122 27
+!i122 39
 R19
 R6
 r1
@@ -823,7 +823,7 @@ R4
 w1778199753
 8programCounter.sv
 FprogramCounter.sv
-!i122 27
+!i122 39
 L0 4 9
 R6
 r1
@@ -848,7 +848,7 @@ R4
 R5
 8readreg.sv
 Freadreg.sv
-!i122 27
+!i122 39
 L0 2 13
 R6
 r1
@@ -872,7 +872,7 @@ R4
 w1778271525
 8regfile.sv
 Fregfile.sv
-!i122 27
+!i122 39
 L0 2 55
 R6
 r1
@@ -896,7 +896,7 @@ R4
 R5
 8regstim.sv
 Fregstim.sv
-!i122 27
+!i122 39
 L0 4 68
 R6
 r1
@@ -920,7 +920,7 @@ R4
 R5
 R23
 R24
-!i122 27
+!i122 39
 L0 36 14
 R6
 r1
@@ -944,7 +944,7 @@ R4
 R5
 R23
 R24
-!i122 27
+!i122 39
 L0 51 19
 R6
 r1
@@ -968,7 +968,7 @@ R4
 R28
 8signExtend.sv
 FsignExtend.sv
-!i122 27
+!i122 39
 R17
 R6
 r1
@@ -993,7 +993,7 @@ R4
 R5
 8xorBitwise.sv
 FxorBitwise.sv
-!i122 27
+!i122 39
 R19
 R6
 r1
@@ -1018,7 +1018,7 @@ R4
 R5
 8zeroflag.sv
 Fzeroflag.sv
-!i122 27
+!i122 39
 L0 2 14
 R6
 r1

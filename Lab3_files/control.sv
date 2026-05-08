@@ -73,6 +73,7 @@ module control(instruction, Reg2Loc, MemToReg, ALUSrc, RegWrite, MemWrite, MemRe
 				Jump = 0; // B.cond / B.LT
 			end
 			11'b11010110000: begin
+				Reg2Loc = 0;
 				UncondBr = 0;
 				BrTaken = 1;
 				RegWrite = 0; 

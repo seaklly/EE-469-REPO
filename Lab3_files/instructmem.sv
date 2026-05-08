@@ -7,8 +7,12 @@
 //`define BENCHMARK "benchmarks/test02_AddsSubs.arm" // WORKS!
 //`define BENCHMARK "benchmarks/test03_CbzB.arm" // WORKS!
 //`define BENCHMARK "benchmarks/test04_LdurStur.arm" // WORKS!
-`define BENCHMARK "benchmarks/test05_Blt.arm" // WORKS!
-//`define BENCHMARK "benchmarks/test06_BlBr.arm" // ERROR!
+//`define BENCHMARK "benchmarks/test05_Blt.arm" // WORKS!
+//`define BENCHMARK "benchmarks/test06_BlBr.arm" // WORKS!
+//`define BENCHMARK "benchmarks/test10_forwarding.arm" // WORKS!
+//`define BENCHMARK "benchmarks/test11_Sort.arm" // ????
+`define BENCHMARK "benchmarks/test12_Fibonacci.arm" // WORKS!
+
 
 `timescale 1ns/10ps
 
