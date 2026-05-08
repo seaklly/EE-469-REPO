@@ -61,8 +61,19 @@ add wave -noupdate /CPU_tb/dut/registerfile/ReadData2
 add wave -noupdate /CPU_tb/dut/registerfile/ReadData1
 add wave -noupdate /CPU_tb/dut/registerfile/decout
 add wave -noupdate /CPU_tb/dut/registerfile/clk
+add wave -noupdate -divider {data mem}
+add wave -noupdate /CPU_tb/dut/datamemory/address
+add wave -noupdate /CPU_tb/dut/datamemory/write_enable
+add wave -noupdate /CPU_tb/dut/datamemory/read_enable
+add wave -noupdate /CPU_tb/dut/datamemory/write_data
+add wave -noupdate /CPU_tb/dut/datamemory/clk
+add wave -noupdate /CPU_tb/dut/datamemory/xfer_size
+add wave -noupdate /CPU_tb/dut/datamemory/read_data
+add wave -noupdate /CPU_tb/dut/datamemory/aligned_address
+add wave -noupdate /CPU_tb/dut/datamemory/i
+add wave -noupdate /CPU_tb/dut/datamemory/j
 TreeUpdate [SetDefaultTree]
-WaveRestoreCursors {{Cursor 1} {45764053 ps} 0}
+WaveRestoreCursors {{Cursor 1} {67833982 ps} 0}
 quietly wave cursor active 1
 configure wave -namecolwidth 156
 configure wave -valuecolwidth 210
@@ -78,4 +89,4 @@ configure wave -griddelta 40
 configure wave -timeline 0
 configure wave -timelineunits ps
 update
-WaveRestoreZoom {0 ps} {107196800 ps}
+WaveRestoreZoom {0 ps} {91532812 ps}

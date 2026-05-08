@@ -1,18 +1,17 @@
 # Reading pref.tcl
-# Loading project lab 1
-# reading C:/intelFPGA/20.1/modelsim_ase/win32aloem/../modelsim.ini
 # Loading project lab 3
 do runlab.do
 # ** Warning: (vlib-34) Library already exists at "work".
 # Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 13:05:16 on May 08,2026
-# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
+# Start time: 14:14:42 on May 08,2026
+# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv control.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
 # -- Compiling module CPU
 # -- Compiling module CPU_tb
 # -- Compiling module D_FF
 # -- Compiling module alu
 # -- Compiling module alustim
 # -- Compiling module andBitwise
+# -- Compiling module control
 # -- Compiling module datamem
 # -- Compiling module datamem_testbench
 # -- Compiling module dec2_4
@@ -59,10 +58,10 @@ do runlab.do
 # 	mux2_1_testbench
 # 	mux32_1_testbench
 # 	regstim
-# End time: 13:05:16 on May 08,2026, Elapsed time: 0:00:00
+# End time: 14:14:43 on May 08,2026, Elapsed time: 0:00:01
 # Errors: 0, Warnings: 0
 # vsim -voptargs=""+acc"" -t 1ps -lib work CPU_tb 
-# Start time: 13:05:16 on May 08,2026
+# Start time: 14:14:43 on May 08,2026
 # Loading sv_std.std
 # Loading work.CPU_tb
 # Loading work.CPU
@@ -88,6 +87,7 @@ do runlab.do
 # Loading work.programCounter
 # Loading work.instructmem
 # Loading work.lsl2
+# Loading work.control
 # Loading work.en_D_FF
 # Loading work.mux2_1
 # Loading work.D_FF
@@ -95,913 +95,582 @@ do runlab.do
 # Loading work.mux16_1
 # Loading work.mux8_1
 # Loading work.mux4_1
-# ** Warning: Design size of 12958 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
+# ** Warning: Design size of 12959 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
 # This may because you are loading cell libraries which are not recommended with
 # the ModelSim - Intel FPGA Edition. Expect performance to be adversely affected.
 # ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
 #           File in use by: SeanK  Hostname: SKLINKAM  ProcessID: 18944
-#           Attempting to use alternate WLF file "./wlft812fkq".
+#           Attempting to use alternate WLF file "./wlftbfe65m".
 # ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
-#           Using alternate file: ./wlft812fkq
-# .main_pane.wave.interior.cs.body.pw.wf
-# .main_pane.structure.interior.cs.body.struct
-# .main_pane.objects.interior.cs.body.tree
-# Running benchmark: benchmarks/test01_AddiB.arm
-# ** Note: $stop    : CPU.sv(264)
-#    Time: 252500 ps  Iteration: 1  Instance: /CPU_tb
-# Break in Module CPU_tb at CPU.sv line 264
-add wave -position end  sim:/CPU_tb/dut/registerfile/WriteRegister
-add wave -position end  sim:/CPU_tb/dut/registerfile/WriteData
-add wave -position end  sim:/CPU_tb/dut/registerfile/shifted
-add wave -position end  sim:/CPU_tb/dut/registerfile/reset
-add wave -position end  sim:/CPU_tb/dut/registerfile/RegWrite
-add wave -position end  sim:/CPU_tb/dut/registerfile/regout
-add wave -position end  sim:/CPU_tb/dut/registerfile/ReadRegister2
-add wave -position end  sim:/CPU_tb/dut/registerfile/ReadRegister1
-add wave -position end  sim:/CPU_tb/dut/registerfile/ReadData2
-add wave -position end  sim:/CPU_tb/dut/registerfile/ReadData1
-add wave -position end  sim:/CPU_tb/dut/registerfile/decout
-add wave -position end  sim:/CPU_tb/dut/registerfile/clk
-write format wave -window .main_pane.wave.interior.cs.body.pw.wf {C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/wave.do}
-do runlab.do
-# ** Warning: (vlib-34) Library already exists at "work".
-# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 13:09:21 on May 08,2026
-# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
-# -- Compiling module CPU
-# -- Compiling module CPU_tb
-# -- Compiling module D_FF
-# -- Compiling module alu
-# -- Compiling module alustim
-# -- Compiling module andBitwise
-# -- Compiling module datamem
-# -- Compiling module datamem_testbench
-# -- Compiling module dec2_4
-# -- Compiling module dec3_8
-# -- Compiling module dec5_32
-# -- Compiling module en_D_FF
-# -- Compiling module flagStorage
-# -- Compiling module flipBits
-# -- Compiling module fullAdder
-# -- Compiling module instructmem
-# -- Compiling module instructmem_testbench
-# -- Compiling module lsl2
-# -- Compiling module mult
-# -- Compiling module shifter
-# -- Compiling module shifter_testbench
-# -- Compiling module mult_testbench
-# -- Compiling module mux16_1
-# -- Compiling module mux2_1
-# -- Compiling module mux2_1_testbench
-# -- Compiling module mux2_1_5b
-# -- Compiling module mux2_1_64b
-# -- Compiling module mux32_1
-# -- Compiling module mux32_1_testbench
-# -- Compiling module mux4_1
-# -- Compiling module mux4_1_64b
-# -- Compiling module mux8_1
-# -- Compiling module mux8_1_64b
-# -- Compiling module orBitwise
-# -- Compiling module programCounter
-# -- Compiling module readreg
-# -- Compiling module regfile
-# -- Compiling module regstim
-# -- Compiling module signExtend
-# -- Compiling module xorBitwise
-# -- Compiling module zeroflag
-# 
-# Top level modules:
-# 	CPU_tb
-# 	alustim
-# 	datamem_testbench
-# 	instructmem_testbench
-# 	shifter_testbench
-# 	mult_testbench
-# 	mux2_1_testbench
-# 	mux32_1_testbench
-# 	regstim
-# End time: 13:09:22 on May 08,2026, Elapsed time: 0:00:01
-# Errors: 0, Warnings: 0
-# End time: 13:09:24 on May 08,2026, Elapsed time: 0:04:08
-# Errors: 0, Warnings: 6
-# vsim -voptargs=""+acc"" -t 1ps -lib work CPU_tb 
-# Start time: 13:09:24 on May 08,2026
-# Loading sv_std.std
-# Loading work.CPU_tb
-# Loading work.CPU
-# Loading work.mux2_1_5b
-# Loading work.mux2_1_64b
-# Loading work.regfile
-# Loading work.dec5_32
-# Loading work.dec2_4
-# Loading work.dec3_8
-# Loading work.readreg
-# Loading work.signExtend
-# Loading work.alu
-# Loading work.fullAdder
-# Loading work.flipBits
-# Loading work.andBitwise
-# Loading work.orBitwise
-# Loading work.xorBitwise
-# Loading work.mux8_1_64b
-# Loading work.mux4_1_64b
-# Loading work.zeroflag
-# Loading work.flagStorage
-# Loading work.datamem
-# Loading work.programCounter
-# Loading work.instructmem
-# Loading work.lsl2
-# Loading work.en_D_FF
-# Loading work.mux2_1
-# Loading work.D_FF
-# Loading work.mux32_1
-# Loading work.mux16_1
-# Loading work.mux8_1
-# Loading work.mux4_1
-# ** Warning: Design size of 12958 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
-# This may because you are loading cell libraries which are not recommended with
-# the ModelSim - Intel FPGA Edition. Expect performance to be adversely affected.
-# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
-#           File in use by: SeanK  Hostname: SKLINKAM  ProcessID: 18944
-#           Attempting to use alternate WLF file "./wlftmjyq56".
-# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
-#           Using alternate file: ./wlftmjyq56
-# .main_pane.wave.interior.cs.body.pw.wf
-# .main_pane.structure.interior.cs.body.struct
-# .main_pane.objects.interior.cs.body.tree
-# Running benchmark: benchmarks/test01_AddiB.arm
-# ** Note: $stop    : CPU.sv(264)
-#    Time: 252500 ps  Iteration: 1  Instance: /CPU_tb
-# Break in Module CPU_tb at CPU.sv line 264
-do runlab.do
-# ** Warning: (vlib-34) Library already exists at "work".
-# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 13:10:23 on May 08,2026
-# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
-# -- Compiling module CPU
-# -- Compiling module CPU_tb
-# -- Compiling module D_FF
-# -- Compiling module alu
-# -- Compiling module alustim
-# -- Compiling module andBitwise
-# -- Compiling module datamem
-# -- Compiling module datamem_testbench
-# -- Compiling module dec2_4
-# -- Compiling module dec3_8
-# -- Compiling module dec5_32
-# -- Compiling module en_D_FF
-# -- Compiling module flagStorage
-# -- Compiling module flipBits
-# -- Compiling module fullAdder
-# -- Compiling module instructmem
-# -- Compiling module instructmem_testbench
-# -- Compiling module lsl2
-# -- Compiling module mult
-# -- Compiling module shifter
-# -- Compiling module shifter_testbench
-# -- Compiling module mult_testbench
-# -- Compiling module mux16_1
-# -- Compiling module mux2_1
-# -- Compiling module mux2_1_testbench
-# -- Compiling module mux2_1_5b
-# -- Compiling module mux2_1_64b
-# -- Compiling module mux32_1
-# -- Compiling module mux32_1_testbench
-# -- Compiling module mux4_1
-# -- Compiling module mux4_1_64b
-# -- Compiling module mux8_1
-# -- Compiling module mux8_1_64b
-# -- Compiling module orBitwise
-# -- Compiling module programCounter
-# -- Compiling module readreg
-# -- Compiling module regfile
-# -- Compiling module regstim
-# -- Compiling module signExtend
-# -- Compiling module xorBitwise
-# -- Compiling module zeroflag
-# 
-# Top level modules:
-# 	CPU_tb
-# 	alustim
-# 	datamem_testbench
-# 	instructmem_testbench
-# 	shifter_testbench
-# 	mult_testbench
-# 	mux2_1_testbench
-# 	mux32_1_testbench
-# 	regstim
-# End time: 13:10:24 on May 08,2026, Elapsed time: 0:00:01
-# Errors: 0, Warnings: 0
-# End time: 13:10:29 on May 08,2026, Elapsed time: 0:01:05
-# Errors: 0, Warnings: 4
-# vsim -voptargs=""+acc"" -t 1ps -lib work CPU_tb 
-# Start time: 13:10:29 on May 08,2026
-# Loading sv_std.std
-# Loading work.CPU_tb
-# Loading work.CPU
-# Loading work.mux2_1_5b
-# Loading work.mux2_1_64b
-# Loading work.regfile
-# Loading work.dec5_32
-# Loading work.dec2_4
-# Loading work.dec3_8
-# Loading work.readreg
-# Loading work.signExtend
-# Loading work.alu
-# Loading work.fullAdder
-# Loading work.flipBits
-# Loading work.andBitwise
-# Loading work.orBitwise
-# Loading work.xorBitwise
-# Loading work.mux8_1_64b
-# Loading work.mux4_1_64b
-# Loading work.zeroflag
-# Loading work.flagStorage
-# Loading work.datamem
-# Loading work.programCounter
-# Loading work.instructmem
-# Loading work.lsl2
-# Loading work.en_D_FF
-# Loading work.mux2_1
-# Loading work.D_FF
-# Loading work.mux32_1
-# Loading work.mux16_1
-# Loading work.mux8_1
-# Loading work.mux4_1
-# ** Warning: Design size of 12958 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
-# This may because you are loading cell libraries which are not recommended with
-# the ModelSim - Intel FPGA Edition. Expect performance to be adversely affected.
-# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
-#           File in use by: SeanK  Hostname: SKLINKAM  ProcessID: 18944
-#           Attempting to use alternate WLF file "./wlftve2h6d".
-# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
-#           Using alternate file: ./wlftve2h6d
-# .main_pane.wave.interior.cs.body.pw.wf
-# .main_pane.structure.interior.cs.body.struct
-# .main_pane.objects.interior.cs.body.tree
-# Running benchmark: benchmarks/test01_AddiB.arm
-# ** Note: $stop    : CPU.sv(264)
-#    Time: 25250 ns  Iteration: 1  Instance: /CPU_tb
-# Break in Module CPU_tb at CPU.sv line 264
-do runlab.do
-# ** Warning: (vlib-34) Library already exists at "work".
-# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 13:11:08 on May 08,2026
-# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
-# -- Compiling module CPU
-# -- Compiling module CPU_tb
-# -- Compiling module D_FF
-# -- Compiling module alu
-# -- Compiling module alustim
-# -- Compiling module andBitwise
-# -- Compiling module datamem
-# -- Compiling module datamem_testbench
-# -- Compiling module dec2_4
-# -- Compiling module dec3_8
-# -- Compiling module dec5_32
-# -- Compiling module en_D_FF
-# -- Compiling module flagStorage
-# -- Compiling module flipBits
-# -- Compiling module fullAdder
-# -- Compiling module instructmem
-# -- Compiling module instructmem_testbench
-# -- Compiling module lsl2
-# -- Compiling module mult
-# -- Compiling module shifter
-# -- Compiling module shifter_testbench
-# -- Compiling module mult_testbench
-# -- Compiling module mux16_1
-# -- Compiling module mux2_1
-# -- Compiling module mux2_1_testbench
-# -- Compiling module mux2_1_5b
-# -- Compiling module mux2_1_64b
-# -- Compiling module mux32_1
-# -- Compiling module mux32_1_testbench
-# -- Compiling module mux4_1
-# -- Compiling module mux4_1_64b
-# -- Compiling module mux8_1
-# -- Compiling module mux8_1_64b
-# -- Compiling module orBitwise
-# -- Compiling module programCounter
-# -- Compiling module readreg
-# -- Compiling module regfile
-# -- Compiling module regstim
-# -- Compiling module signExtend
-# -- Compiling module xorBitwise
-# -- Compiling module zeroflag
-# 
-# Top level modules:
-# 	CPU_tb
-# 	alustim
-# 	datamem_testbench
-# 	instructmem_testbench
-# 	shifter_testbench
-# 	mult_testbench
-# 	mux2_1_testbench
-# 	mux32_1_testbench
-# 	regstim
-# End time: 13:11:08 on May 08,2026, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# End time: 13:11:12 on May 08,2026, Elapsed time: 0:00:43
-# Errors: 0, Warnings: 4
-# vsim -voptargs=""+acc"" -t 1ps -lib work CPU_tb 
-# Start time: 13:11:12 on May 08,2026
-# Loading sv_std.std
-# Loading work.CPU_tb
-# Loading work.CPU
-# Loading work.mux2_1_5b
-# Loading work.mux2_1_64b
-# Loading work.regfile
-# Loading work.dec5_32
-# Loading work.dec2_4
-# Loading work.dec3_8
-# Loading work.readreg
-# Loading work.signExtend
-# Loading work.alu
-# Loading work.fullAdder
-# Loading work.flipBits
-# Loading work.andBitwise
-# Loading work.orBitwise
-# Loading work.xorBitwise
-# Loading work.mux8_1_64b
-# Loading work.mux4_1_64b
-# Loading work.zeroflag
-# Loading work.flagStorage
-# Loading work.datamem
-# Loading work.programCounter
-# Loading work.instructmem
-# Loading work.lsl2
-# Loading work.en_D_FF
-# Loading work.mux2_1
-# Loading work.D_FF
-# Loading work.mux32_1
-# Loading work.mux16_1
-# Loading work.mux8_1
-# Loading work.mux4_1
-# ** Warning: Design size of 12958 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
-# This may because you are loading cell libraries which are not recommended with
-# the ModelSim - Intel FPGA Edition. Expect performance to be adversely affected.
-# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
-#           File in use by: SeanK  Hostname: SKLINKAM  ProcessID: 18944
-#           Attempting to use alternate WLF file "./wlftm6cc4y".
-# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
-#           Using alternate file: ./wlftm6cc4y
-# .main_pane.wave.interior.cs.body.pw.wf
-# .main_pane.structure.interior.cs.body.struct
-# .main_pane.objects.interior.cs.body.tree
-# Running benchmark: benchmarks/test01_AddiB.arm
-# ** Note: $stop    : CPU.sv(264)
-#    Time: 252500 ns  Iteration: 1  Instance: /CPU_tb
-# Break in Module CPU_tb at CPU.sv line 264
-do runlab.do
-# ** Warning: (vlib-34) Library already exists at "work".
-# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 13:16:21 on May 08,2026
-# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
-# -- Compiling module CPU
-# -- Compiling module CPU_tb
-# -- Compiling module D_FF
-# -- Compiling module alu
-# -- Compiling module alustim
-# -- Compiling module andBitwise
-# -- Compiling module datamem
-# -- Compiling module datamem_testbench
-# -- Compiling module dec2_4
-# -- Compiling module dec3_8
-# -- Compiling module dec5_32
-# -- Compiling module en_D_FF
-# -- Compiling module flagStorage
-# -- Compiling module flipBits
-# -- Compiling module fullAdder
-# -- Compiling module instructmem
-# -- Compiling module instructmem_testbench
-# -- Compiling module lsl2
-# -- Compiling module mult
-# -- Compiling module shifter
-# -- Compiling module shifter_testbench
-# -- Compiling module mult_testbench
-# -- Compiling module mux16_1
-# -- Compiling module mux2_1
-# -- Compiling module mux2_1_testbench
-# -- Compiling module mux2_1_5b
-# -- Compiling module mux2_1_64b
-# -- Compiling module mux32_1
-# -- Compiling module mux32_1_testbench
-# -- Compiling module mux4_1
-# -- Compiling module mux4_1_64b
-# -- Compiling module mux8_1
-# -- Compiling module mux8_1_64b
-# -- Compiling module orBitwise
-# -- Compiling module programCounter
-# -- Compiling module readreg
-# -- Compiling module regfile
-# -- Compiling module regstim
-# -- Compiling module signExtend
-# -- Compiling module xorBitwise
-# -- Compiling module zeroflag
-# 
-# Top level modules:
-# 	CPU_tb
-# 	alustim
-# 	datamem_testbench
-# 	instructmem_testbench
-# 	shifter_testbench
-# 	mult_testbench
-# 	mux2_1_testbench
-# 	mux32_1_testbench
-# 	regstim
-# End time: 13:16:22 on May 08,2026, Elapsed time: 0:00:01
-# Errors: 0, Warnings: 0
-# End time: 13:16:27 on May 08,2026, Elapsed time: 0:05:15
-# Errors: 0, Warnings: 4
-# vsim -voptargs=""+acc"" -t 1ps -lib work CPU_tb 
-# Start time: 13:16:27 on May 08,2026
-# Loading sv_std.std
-# Loading work.CPU_tb
-# Loading work.CPU
-# Loading work.mux2_1_5b
-# Loading work.mux2_1_64b
-# Loading work.regfile
-# Loading work.dec5_32
-# Loading work.dec2_4
-# Loading work.dec3_8
-# Loading work.signExtend
-# Loading work.alu
-# Loading work.fullAdder
-# Loading work.flipBits
-# Loading work.andBitwise
-# Loading work.orBitwise
-# Loading work.xorBitwise
-# Loading work.mux8_1_64b
-# Loading work.mux4_1_64b
-# Loading work.zeroflag
-# Loading work.flagStorage
-# Loading work.datamem
-# Loading work.programCounter
-# Loading work.readreg
-# Loading work.instructmem
-# Loading work.lsl2
-# Loading work.mux32_1
-# Loading work.mux16_1
-# Loading work.mux8_1
-# Loading work.mux4_1
-# Loading work.mux2_1
-# Loading work.en_D_FF
-# Loading work.D_FF
-# ** Warning: Design size of 12765 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
-# This may because you are loading cell libraries which are not recommended with
-# the ModelSim - Intel FPGA Edition. Expect performance to be adversely affected.
-# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
-#           File in use by: SeanK  Hostname: SKLINKAM  ProcessID: 18944
-#           Attempting to use alternate WLF file "./wlfta2be7n".
-# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
-#           Using alternate file: ./wlfta2be7n
-# .main_pane.wave.interior.cs.body.pw.wf
-# .main_pane.structure.interior.cs.body.struct
-# .main_pane.objects.interior.cs.body.tree
-# Running benchmark: benchmarks/test01_AddiB.arm
-# ** Note: $stop    : CPU.sv(264)
-#    Time: 252500 ns  Iteration: 1  Instance: /CPU_tb
-# Break in Module CPU_tb at CPU.sv line 264
-do runlab.do
-# ** Warning: (vlib-34) Library already exists at "work".
-# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 13:18:05 on May 08,2026
-# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
-# -- Compiling module CPU
-# -- Compiling module CPU_tb
-# -- Compiling module D_FF
-# -- Compiling module alu
-# -- Compiling module alustim
-# -- Compiling module andBitwise
-# -- Compiling module datamem
-# -- Compiling module datamem_testbench
-# -- Compiling module dec2_4
-# -- Compiling module dec3_8
-# -- Compiling module dec5_32
-# -- Compiling module en_D_FF
-# -- Compiling module flagStorage
-# -- Compiling module flipBits
-# -- Compiling module fullAdder
-# -- Compiling module instructmem
-# -- Compiling module instructmem_testbench
-# -- Compiling module lsl2
-# -- Compiling module mult
-# -- Compiling module shifter
-# -- Compiling module shifter_testbench
-# -- Compiling module mult_testbench
-# -- Compiling module mux16_1
-# -- Compiling module mux2_1
-# -- Compiling module mux2_1_testbench
-# -- Compiling module mux2_1_5b
-# -- Compiling module mux2_1_64b
-# -- Compiling module mux32_1
-# -- Compiling module mux32_1_testbench
-# -- Compiling module mux4_1
-# -- Compiling module mux4_1_64b
-# -- Compiling module mux8_1
-# -- Compiling module mux8_1_64b
-# -- Compiling module orBitwise
-# -- Compiling module programCounter
-# -- Compiling module readreg
-# -- Compiling module regfile
-# -- Compiling module regstim
-# -- Compiling module signExtend
-# -- Compiling module xorBitwise
-# -- Compiling module zeroflag
-# 
-# Top level modules:
-# 	CPU_tb
-# 	alustim
-# 	datamem_testbench
-# 	instructmem_testbench
-# 	shifter_testbench
-# 	mult_testbench
-# 	mux2_1_testbench
-# 	mux32_1_testbench
-# 	regstim
-# End time: 13:18:05 on May 08,2026, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# End time: 13:18:27 on May 08,2026, Elapsed time: 0:02:00
-# Errors: 0, Warnings: 4
-# vsim -voptargs=""+acc"" -t 1ps -lib work CPU_tb 
-# Start time: 13:18:27 on May 08,2026
-# Loading sv_std.std
-# Loading work.CPU_tb
-# Loading work.CPU
-# Loading work.mux2_1_5b
-# Loading work.mux2_1_64b
-# Loading work.regfile
-# Loading work.dec5_32
-# Loading work.dec2_4
-# Loading work.dec3_8
-# Loading work.readreg
-# Loading work.signExtend
-# Loading work.alu
-# Loading work.fullAdder
-# Loading work.flipBits
-# Loading work.andBitwise
-# Loading work.orBitwise
-# Loading work.xorBitwise
-# Loading work.mux8_1_64b
-# Loading work.mux4_1_64b
-# Loading work.zeroflag
-# Loading work.flagStorage
-# Loading work.datamem
-# Loading work.programCounter
-# Loading work.instructmem
-# Loading work.lsl2
-# Loading work.en_D_FF
-# Loading work.mux2_1
-# Loading work.D_FF
-# Loading work.mux32_1
-# Loading work.mux16_1
-# Loading work.mux8_1
-# Loading work.mux4_1
-# ** Warning: Design size of 12958 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
-# This may because you are loading cell libraries which are not recommended with
-# the ModelSim - Intel FPGA Edition. Expect performance to be adversely affected.
-# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
-#           File in use by: SeanK  Hostname: SKLINKAM  ProcessID: 18944
-#           Attempting to use alternate WLF file "./wlftc95y1f".
-# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
-#           Using alternate file: ./wlftc95y1f
-# .main_pane.wave.interior.cs.body.pw.wf
-# .main_pane.structure.interior.cs.body.struct
-# .main_pane.objects.interior.cs.body.tree
-# Running benchmark: benchmarks/test01_AddiB.arm
-# ** Note: $stop    : CPU.sv(264)
-#    Time: 252500 ns  Iteration: 1  Instance: /CPU_tb
-# Break in Module CPU_tb at CPU.sv line 264
-do runlab.do
-# ** Warning: (vlib-34) Library already exists at "work".
-# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 13:19:24 on May 08,2026
-# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
-# -- Compiling module CPU
-# -- Compiling module CPU_tb
-# -- Compiling module D_FF
-# -- Compiling module alu
-# -- Compiling module alustim
-# -- Compiling module andBitwise
-# -- Compiling module datamem
-# -- Compiling module datamem_testbench
-# -- Compiling module dec2_4
-# -- Compiling module dec3_8
-# -- Compiling module dec5_32
-# -- Compiling module en_D_FF
-# -- Compiling module flagStorage
-# -- Compiling module flipBits
-# -- Compiling module fullAdder
-# -- Compiling module instructmem
-# -- Compiling module instructmem_testbench
-# -- Compiling module lsl2
-# -- Compiling module mult
-# -- Compiling module shifter
-# -- Compiling module shifter_testbench
-# -- Compiling module mult_testbench
-# -- Compiling module mux16_1
-# -- Compiling module mux2_1
-# -- Compiling module mux2_1_testbench
-# -- Compiling module mux2_1_5b
-# -- Compiling module mux2_1_64b
-# -- Compiling module mux32_1
-# -- Compiling module mux32_1_testbench
-# -- Compiling module mux4_1
-# -- Compiling module mux4_1_64b
-# -- Compiling module mux8_1
-# -- Compiling module mux8_1_64b
-# -- Compiling module orBitwise
-# -- Compiling module programCounter
-# -- Compiling module readreg
-# -- Compiling module regfile
-# -- Compiling module regstim
-# -- Compiling module signExtend
-# -- Compiling module xorBitwise
-# -- Compiling module zeroflag
-# 
-# Top level modules:
-# 	CPU_tb
-# 	alustim
-# 	datamem_testbench
-# 	instructmem_testbench
-# 	shifter_testbench
-# 	mult_testbench
-# 	mux2_1_testbench
-# 	mux32_1_testbench
-# 	regstim
-# End time: 13:19:24 on May 08,2026, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# End time: 13:19:52 on May 08,2026, Elapsed time: 0:01:25
-# Errors: 0, Warnings: 4
-# vsim -voptargs=""+acc"" -t 1ps -lib work CPU_tb 
-# Start time: 13:19:52 on May 08,2026
-# Loading sv_std.std
-# Loading work.CPU_tb
-# Loading work.CPU
-# Loading work.mux2_1_5b
-# Loading work.mux2_1_64b
-# Loading work.regfile
-# Loading work.dec5_32
-# Loading work.dec2_4
-# Loading work.dec3_8
-# Loading work.readreg
-# Loading work.signExtend
-# Loading work.alu
-# Loading work.fullAdder
-# Loading work.flipBits
-# Loading work.andBitwise
-# Loading work.orBitwise
-# Loading work.xorBitwise
-# Loading work.mux8_1_64b
-# Loading work.mux4_1_64b
-# Loading work.zeroflag
-# Loading work.flagStorage
-# Loading work.datamem
-# Loading work.programCounter
-# Loading work.instructmem
-# Loading work.lsl2
-# Loading work.en_D_FF
-# Loading work.mux2_1
-# Loading work.D_FF
-# Loading work.mux32_1
-# Loading work.mux16_1
-# Loading work.mux8_1
-# Loading work.mux4_1
-# ** Warning: Design size of 12958 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
-# This may because you are loading cell libraries which are not recommended with
-# the ModelSim - Intel FPGA Edition. Expect performance to be adversely affected.
-# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
-#           File in use by: SeanK  Hostname: SKLINKAM  ProcessID: 18944
-#           Attempting to use alternate WLF file "./wlftm5z1ia".
-# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
-#           Using alternate file: ./wlftm5z1ia
-# .main_pane.wave.interior.cs.body.pw.wf
-# .main_pane.structure.interior.cs.body.struct
-# .main_pane.objects.interior.cs.body.tree
-# Running benchmark: benchmarks/test01_AddiB.arm
-# ** Note: $stop    : CPU.sv(264)
-#    Time: 252500 ns  Iteration: 1  Instance: /CPU_tb
-# Break in Module CPU_tb at CPU.sv line 264
-write format wave -window .main_pane.wave.interior.cs.body.pw.wf {C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/wave.do}
-do runlab.do
-# ** Warning: (vlib-34) Library already exists at "work".
-# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 13:23:30 on May 08,2026
-# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
-# -- Compiling module CPU
-# -- Compiling module CPU_tb
-# -- Compiling module D_FF
-# -- Compiling module alu
-# -- Compiling module alustim
-# -- Compiling module andBitwise
-# -- Compiling module datamem
-# -- Compiling module datamem_testbench
-# -- Compiling module dec2_4
-# -- Compiling module dec3_8
-# -- Compiling module dec5_32
-# -- Compiling module en_D_FF
-# -- Compiling module flagStorage
-# -- Compiling module flipBits
-# -- Compiling module fullAdder
-# -- Compiling module instructmem
-# -- Compiling module instructmem_testbench
-# -- Compiling module lsl2
-# -- Compiling module mult
-# -- Compiling module shifter
-# -- Compiling module shifter_testbench
-# -- Compiling module mult_testbench
-# -- Compiling module mux16_1
-# -- Compiling module mux2_1
-# -- Compiling module mux2_1_testbench
-# -- Compiling module mux2_1_5b
-# -- Compiling module mux2_1_64b
-# -- Compiling module mux32_1
-# -- Compiling module mux32_1_testbench
-# -- Compiling module mux4_1
-# -- Compiling module mux4_1_64b
-# -- Compiling module mux8_1
-# -- Compiling module mux8_1_64b
-# -- Compiling module orBitwise
-# -- Compiling module programCounter
-# -- Compiling module readreg
-# -- Compiling module regfile
-# -- Compiling module regstim
-# -- Compiling module signExtend
-# -- Compiling module xorBitwise
-# -- Compiling module zeroflag
-# 
-# Top level modules:
-# 	CPU_tb
-# 	alustim
-# 	datamem_testbench
-# 	instructmem_testbench
-# 	shifter_testbench
-# 	mult_testbench
-# 	mux2_1_testbench
-# 	mux32_1_testbench
-# 	regstim
-# End time: 13:23:30 on May 08,2026, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# End time: 13:23:32 on May 08,2026, Elapsed time: 0:03:40
-# Errors: 0, Warnings: 4
-# vsim -voptargs=""+acc"" -t 1ps -lib work CPU_tb 
-# Start time: 13:23:32 on May 08,2026
-# Loading sv_std.std
-# Loading work.CPU_tb
-# Loading work.CPU
-# Loading work.mux2_1_5b
-# Loading work.mux2_1_64b
-# Loading work.regfile
-# Loading work.dec5_32
-# Loading work.dec2_4
-# Loading work.dec3_8
-# Loading work.readreg
-# Loading work.signExtend
-# Loading work.alu
-# Loading work.fullAdder
-# Loading work.flipBits
-# Loading work.andBitwise
-# Loading work.orBitwise
-# Loading work.xorBitwise
-# Loading work.mux8_1_64b
-# Loading work.mux4_1_64b
-# Loading work.zeroflag
-# Loading work.flagStorage
-# Loading work.datamem
-# Loading work.programCounter
-# Loading work.instructmem
-# Loading work.lsl2
-# Loading work.en_D_FF
-# Loading work.mux2_1
-# Loading work.D_FF
-# Loading work.mux32_1
-# Loading work.mux16_1
-# Loading work.mux8_1
-# Loading work.mux4_1
-# ** Warning: Design size of 12958 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
-# This may because you are loading cell libraries which are not recommended with
-# the ModelSim - Intel FPGA Edition. Expect performance to be adversely affected.
-# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
-#           File in use by: SeanK  Hostname: SKLINKAM  ProcessID: 18944
-#           Attempting to use alternate WLF file "./wlftjsy7h6".
-# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
-#           Using alternate file: ./wlftjsy7h6
-# .main_pane.wave.interior.cs.body.pw.wf
-# .main_pane.structure.interior.cs.body.struct
-# .main_pane.objects.interior.cs.body.tree
-# Running benchmark: benchmarks/test02_AddsSubs.arm
-# ** Note: $stop    : CPU.sv(264)
-#    Time: 252500 ns  Iteration: 1  Instance: /CPU_tb
-# Break in Module CPU_tb at CPU.sv line 264
-write format wave -window .main_pane.wave.interior.cs.body.pw.wf {C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/wave.do}
-do runlab.do
-# ** Warning: (vlib-34) Library already exists at "work".
-# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 13:27:30 on May 08,2026
-# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
-# -- Compiling module CPU
-# -- Compiling module CPU_tb
-# -- Compiling module D_FF
-# -- Compiling module alu
-# -- Compiling module alustim
-# -- Compiling module andBitwise
-# -- Compiling module datamem
-# -- Compiling module datamem_testbench
-# -- Compiling module dec2_4
-# -- Compiling module dec3_8
-# -- Compiling module dec5_32
-# -- Compiling module en_D_FF
-# -- Compiling module flagStorage
-# -- Compiling module flipBits
-# -- Compiling module fullAdder
-# -- Compiling module instructmem
-# -- Compiling module instructmem_testbench
-# -- Compiling module lsl2
-# -- Compiling module mult
-# -- Compiling module shifter
-# -- Compiling module shifter_testbench
-# -- Compiling module mult_testbench
-# -- Compiling module mux16_1
-# -- Compiling module mux2_1
-# -- Compiling module mux2_1_testbench
-# -- Compiling module mux2_1_5b
-# -- Compiling module mux2_1_64b
-# -- Compiling module mux32_1
-# -- Compiling module mux32_1_testbench
-# -- Compiling module mux4_1
-# -- Compiling module mux4_1_64b
-# -- Compiling module mux8_1
-# -- Compiling module mux8_1_64b
-# -- Compiling module orBitwise
-# -- Compiling module programCounter
-# -- Compiling module readreg
-# -- Compiling module regfile
-# -- Compiling module regstim
-# -- Compiling module signExtend
-# -- Compiling module xorBitwise
-# -- Compiling module zeroflag
-# 
-# Top level modules:
-# 	CPU_tb
-# 	alustim
-# 	datamem_testbench
-# 	instructmem_testbench
-# 	shifter_testbench
-# 	mult_testbench
-# 	mux2_1_testbench
-# 	mux32_1_testbench
-# 	regstim
-# End time: 13:27:30 on May 08,2026, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# End time: 13:27:33 on May 08,2026, Elapsed time: 0:04:01
-# Errors: 0, Warnings: 4
-# vsim -voptargs=""+acc"" -t 1ps -lib work CPU_tb 
-# Start time: 13:27:33 on May 08,2026
-# Loading sv_std.std
-# Loading work.CPU_tb
-# Loading work.CPU
-# Loading work.mux2_1_5b
-# Loading work.mux2_1_64b
-# Loading work.regfile
-# Loading work.dec5_32
-# Loading work.dec2_4
-# Loading work.dec3_8
-# Loading work.readreg
-# Loading work.signExtend
-# Loading work.alu
-# Loading work.fullAdder
-# Loading work.flipBits
-# Loading work.andBitwise
-# Loading work.orBitwise
-# Loading work.xorBitwise
-# Loading work.mux8_1_64b
-# Loading work.mux4_1_64b
-# Loading work.zeroflag
-# Loading work.flagStorage
-# Loading work.datamem
-# Loading work.programCounter
-# Loading work.instructmem
-# Loading work.lsl2
-# Loading work.en_D_FF
-# Loading work.mux2_1
-# Loading work.D_FF
-# Loading work.mux32_1
-# Loading work.mux16_1
-# Loading work.mux8_1
-# Loading work.mux4_1
-# ** Warning: Design size of 12958 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
-# This may because you are loading cell libraries which are not recommended with
-# the ModelSim - Intel FPGA Edition. Expect performance to be adversely affected.
-# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
-#           File in use by: SeanK  Hostname: SKLINKAM  ProcessID: 18944
-#           Attempting to use alternate WLF file "./wlftarmyai".
-# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
-#           Using alternate file: ./wlftarmyai
+#           Using alternate file: ./wlftbfe65m
 # .main_pane.wave.interior.cs.body.pw.wf
 # .main_pane.structure.interior.cs.body.struct
 # .main_pane.objects.interior.cs.body.tree
 # Running benchmark: benchmarks/test03_CbzB.arm
+# ** Note: $stop    : CPU.sv(119)
+#    Time: 252500 ns  Iteration: 1  Instance: /CPU_tb
+# Break in Module CPU_tb at CPU.sv line 119
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 14:15:39 on May 08,2026
+# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv control.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
+# -- Compiling module CPU
+# -- Compiling module CPU_tb
+# -- Compiling module D_FF
+# -- Compiling module alu
+# -- Compiling module alustim
+# -- Compiling module andBitwise
+# -- Compiling module control
+# -- Compiling module datamem
+# -- Compiling module datamem_testbench
+# -- Compiling module dec2_4
+# -- Compiling module dec3_8
+# -- Compiling module dec5_32
+# -- Compiling module en_D_FF
+# -- Compiling module flagStorage
+# -- Compiling module flipBits
+# -- Compiling module fullAdder
+# -- Compiling module instructmem
+# -- Compiling module instructmem_testbench
+# -- Compiling module lsl2
+# -- Compiling module mult
+# -- Compiling module shifter
+# -- Compiling module shifter_testbench
+# -- Compiling module mult_testbench
+# -- Compiling module mux16_1
+# -- Compiling module mux2_1
+# -- Compiling module mux2_1_testbench
+# -- Compiling module mux2_1_5b
+# -- Compiling module mux2_1_64b
+# -- Compiling module mux32_1
+# -- Compiling module mux32_1_testbench
+# -- Compiling module mux4_1
+# -- Compiling module mux4_1_64b
+# -- Compiling module mux8_1
+# -- Compiling module mux8_1_64b
+# -- Compiling module orBitwise
+# -- Compiling module programCounter
+# -- Compiling module readreg
+# -- Compiling module regfile
+# -- Compiling module regstim
+# -- Compiling module signExtend
+# -- Compiling module xorBitwise
+# -- Compiling module zeroflag
+# 
+# Top level modules:
+# 	CPU_tb
+# 	alustim
+# 	datamem_testbench
+# 	instructmem_testbench
+# 	shifter_testbench
+# 	mult_testbench
+# 	mux2_1_testbench
+# 	mux32_1_testbench
+# 	regstim
+# End time: 14:15:40 on May 08,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# End time: 14:15:41 on May 08,2026, Elapsed time: 0:00:58
+# Errors: 0, Warnings: 4
+# vsim -voptargs=""+acc"" -t 1ps -lib work CPU_tb 
+# Start time: 14:15:41 on May 08,2026
+# Loading sv_std.std
+# Loading work.CPU_tb
+# Loading work.CPU
+# Loading work.mux2_1_5b
+# Loading work.mux2_1_64b
+# Loading work.regfile
+# Loading work.dec5_32
+# Loading work.dec2_4
+# Loading work.dec3_8
+# Loading work.readreg
+# Loading work.signExtend
+# Loading work.alu
+# Loading work.fullAdder
+# Loading work.flipBits
+# Loading work.andBitwise
+# Loading work.orBitwise
+# Loading work.xorBitwise
+# Loading work.mux8_1_64b
+# Loading work.mux4_1_64b
+# Loading work.zeroflag
+# Loading work.flagStorage
+# Loading work.datamem
+# Loading work.programCounter
+# Loading work.instructmem
+# Loading work.lsl2
+# Loading work.control
+# Loading work.en_D_FF
+# Loading work.mux2_1
+# Loading work.D_FF
+# Loading work.mux32_1
+# Loading work.mux16_1
+# Loading work.mux8_1
+# Loading work.mux4_1
+# ** Warning: Design size of 12959 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
+# This may because you are loading cell libraries which are not recommended with
+# the ModelSim - Intel FPGA Edition. Expect performance to be adversely affected.
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: SeanK  Hostname: SKLINKAM  ProcessID: 18944
+#           Attempting to use alternate WLF file "./wlftwr3yw6".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlftwr3yw6
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+# Running benchmark: benchmarks/test01_AddiB.arm
+# ** Note: $stop    : CPU.sv(119)
+#    Time: 252500 ns  Iteration: 1  Instance: /CPU_tb
+# Break in Module CPU_tb at CPU.sv line 119
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 14:16:23 on May 08,2026
+# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv control.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
+# -- Compiling module CPU
+# -- Compiling module CPU_tb
+# -- Compiling module D_FF
+# -- Compiling module alu
+# -- Compiling module alustim
+# -- Compiling module andBitwise
+# -- Compiling module control
+# -- Compiling module datamem
+# -- Compiling module datamem_testbench
+# -- Compiling module dec2_4
+# -- Compiling module dec3_8
+# -- Compiling module dec5_32
+# -- Compiling module en_D_FF
+# -- Compiling module flagStorage
+# -- Compiling module flipBits
+# -- Compiling module fullAdder
+# -- Compiling module instructmem
+# -- Compiling module instructmem_testbench
+# -- Compiling module lsl2
+# -- Compiling module mult
+# -- Compiling module shifter
+# -- Compiling module shifter_testbench
+# -- Compiling module mult_testbench
+# -- Compiling module mux16_1
+# -- Compiling module mux2_1
+# -- Compiling module mux2_1_testbench
+# -- Compiling module mux2_1_5b
+# -- Compiling module mux2_1_64b
+# -- Compiling module mux32_1
+# -- Compiling module mux32_1_testbench
+# -- Compiling module mux4_1
+# -- Compiling module mux4_1_64b
+# -- Compiling module mux8_1
+# -- Compiling module mux8_1_64b
+# -- Compiling module orBitwise
+# -- Compiling module programCounter
+# -- Compiling module readreg
+# -- Compiling module regfile
+# -- Compiling module regstim
+# -- Compiling module signExtend
+# -- Compiling module xorBitwise
+# -- Compiling module zeroflag
+# 
+# Top level modules:
+# 	CPU_tb
+# 	alustim
+# 	datamem_testbench
+# 	instructmem_testbench
+# 	shifter_testbench
+# 	mult_testbench
+# 	mux2_1_testbench
+# 	mux32_1_testbench
+# 	regstim
+# End time: 14:16:23 on May 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 14:16:24 on May 08,2026, Elapsed time: 0:00:43
+# Errors: 0, Warnings: 4
+# vsim -voptargs=""+acc"" -t 1ps -lib work CPU_tb 
+# Start time: 14:16:24 on May 08,2026
+# Loading sv_std.std
+# Loading work.CPU_tb
+# Loading work.CPU
+# Loading work.mux2_1_5b
+# Loading work.mux2_1_64b
+# Loading work.regfile
+# Loading work.dec5_32
+# Loading work.dec2_4
+# Loading work.dec3_8
+# Loading work.readreg
+# Loading work.signExtend
+# Loading work.alu
+# Loading work.fullAdder
+# Loading work.flipBits
+# Loading work.andBitwise
+# Loading work.orBitwise
+# Loading work.xorBitwise
+# Loading work.mux8_1_64b
+# Loading work.mux4_1_64b
+# Loading work.zeroflag
+# Loading work.flagStorage
+# Loading work.datamem
+# Loading work.programCounter
+# Loading work.instructmem
+# Loading work.lsl2
+# Loading work.control
+# Loading work.en_D_FF
+# Loading work.mux2_1
+# Loading work.D_FF
+# Loading work.mux32_1
+# Loading work.mux16_1
+# Loading work.mux8_1
+# Loading work.mux4_1
+# ** Warning: Design size of 12959 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
+# This may because you are loading cell libraries which are not recommended with
+# the ModelSim - Intel FPGA Edition. Expect performance to be adversely affected.
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: SeanK  Hostname: SKLINKAM  ProcessID: 18944
+#           Attempting to use alternate WLF file "./wlft3dawt9".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlft3dawt9
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+# Running benchmark: benchmarks/test02_AddsSubs.arm
+# ** Note: $stop    : CPU.sv(119)
+#    Time: 252500 ns  Iteration: 1  Instance: /CPU_tb
+# Break in Module CPU_tb at CPU.sv line 119
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 14:17:29 on May 08,2026
+# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv control.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
+# -- Compiling module CPU
+# -- Compiling module CPU_tb
+# -- Compiling module D_FF
+# -- Compiling module alu
+# -- Compiling module alustim
+# -- Compiling module andBitwise
+# -- Compiling module control
+# -- Compiling module datamem
+# -- Compiling module datamem_testbench
+# -- Compiling module dec2_4
+# -- Compiling module dec3_8
+# -- Compiling module dec5_32
+# -- Compiling module en_D_FF
+# -- Compiling module flagStorage
+# -- Compiling module flipBits
+# -- Compiling module fullAdder
+# -- Compiling module instructmem
+# -- Compiling module instructmem_testbench
+# -- Compiling module lsl2
+# -- Compiling module mult
+# -- Compiling module shifter
+# -- Compiling module shifter_testbench
+# -- Compiling module mult_testbench
+# -- Compiling module mux16_1
+# -- Compiling module mux2_1
+# -- Compiling module mux2_1_testbench
+# -- Compiling module mux2_1_5b
+# -- Compiling module mux2_1_64b
+# -- Compiling module mux32_1
+# -- Compiling module mux32_1_testbench
+# -- Compiling module mux4_1
+# -- Compiling module mux4_1_64b
+# -- Compiling module mux8_1
+# -- Compiling module mux8_1_64b
+# -- Compiling module orBitwise
+# -- Compiling module programCounter
+# -- Compiling module readreg
+# -- Compiling module regfile
+# -- Compiling module regstim
+# -- Compiling module signExtend
+# -- Compiling module xorBitwise
+# -- Compiling module zeroflag
+# 
+# Top level modules:
+# 	CPU_tb
+# 	alustim
+# 	datamem_testbench
+# 	instructmem_testbench
+# 	shifter_testbench
+# 	mult_testbench
+# 	mux2_1_testbench
+# 	mux32_1_testbench
+# 	regstim
+# End time: 14:17:30 on May 08,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# End time: 14:17:31 on May 08,2026, Elapsed time: 0:01:07
+# Errors: 0, Warnings: 4
+# vsim -voptargs=""+acc"" -t 1ps -lib work CPU_tb 
+# Start time: 14:17:31 on May 08,2026
+# Loading sv_std.std
+# Loading work.CPU_tb
+# Loading work.CPU
+# Loading work.mux2_1_5b
+# Loading work.mux2_1_64b
+# Loading work.regfile
+# Loading work.dec5_32
+# Loading work.dec2_4
+# Loading work.dec3_8
+# Loading work.readreg
+# Loading work.signExtend
+# Loading work.alu
+# Loading work.fullAdder
+# Loading work.flipBits
+# Loading work.andBitwise
+# Loading work.orBitwise
+# Loading work.xorBitwise
+# Loading work.mux8_1_64b
+# Loading work.mux4_1_64b
+# Loading work.zeroflag
+# Loading work.flagStorage
+# Loading work.datamem
+# Loading work.programCounter
+# Loading work.instructmem
+# Loading work.lsl2
+# Loading work.control
+# Loading work.en_D_FF
+# Loading work.mux2_1
+# Loading work.D_FF
+# Loading work.mux32_1
+# Loading work.mux16_1
+# Loading work.mux8_1
+# Loading work.mux4_1
+# ** Warning: Design size of 12959 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
+# This may because you are loading cell libraries which are not recommended with
+# the ModelSim - Intel FPGA Edition. Expect performance to be adversely affected.
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: SeanK  Hostname: SKLINKAM  ProcessID: 18944
+#           Attempting to use alternate WLF file "./wlftqf84k6".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlftqf84k6
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+# Running benchmark: benchmarks/test04_LdurStur.arm
+# ** Note: $stop    : CPU.sv(119)
+#    Time: 252500 ns  Iteration: 1  Instance: /CPU_tb
+# Break in Module CPU_tb at CPU.sv line 119
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 14:18:33 on May 08,2026
+# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv control.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
+# -- Compiling module CPU
+# -- Compiling module CPU_tb
+# -- Compiling module D_FF
+# -- Compiling module alu
+# -- Compiling module alustim
+# -- Compiling module andBitwise
+# -- Compiling module control
+# -- Compiling module datamem
+# -- Compiling module datamem_testbench
+# -- Compiling module dec2_4
+# -- Compiling module dec3_8
+# -- Compiling module dec5_32
+# -- Compiling module en_D_FF
+# -- Compiling module flagStorage
+# -- Compiling module flipBits
+# -- Compiling module fullAdder
+# -- Compiling module instructmem
+# -- Compiling module instructmem_testbench
+# -- Compiling module lsl2
+# -- Compiling module mult
+# -- Compiling module shifter
+# -- Compiling module shifter_testbench
+# -- Compiling module mult_testbench
+# -- Compiling module mux16_1
+# -- Compiling module mux2_1
+# -- Compiling module mux2_1_testbench
+# -- Compiling module mux2_1_5b
+# -- Compiling module mux2_1_64b
+# -- Compiling module mux32_1
+# -- Compiling module mux32_1_testbench
+# -- Compiling module mux4_1
+# -- Compiling module mux4_1_64b
+# -- Compiling module mux8_1
+# -- Compiling module mux8_1_64b
+# -- Compiling module orBitwise
+# -- Compiling module programCounter
+# -- Compiling module readreg
+# -- Compiling module regfile
+# -- Compiling module regstim
+# -- Compiling module signExtend
+# -- Compiling module xorBitwise
+# -- Compiling module zeroflag
+# 
+# Top level modules:
+# 	CPU_tb
+# 	alustim
+# 	datamem_testbench
+# 	instructmem_testbench
+# 	shifter_testbench
+# 	mult_testbench
+# 	mux2_1_testbench
+# 	mux32_1_testbench
+# 	regstim
+# End time: 14:18:33 on May 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 14:18:35 on May 08,2026, Elapsed time: 0:01:04
+# Errors: 0, Warnings: 4
+# vsim -voptargs=""+acc"" -t 1ps -lib work CPU_tb 
+# Start time: 14:18:35 on May 08,2026
+# Loading sv_std.std
+# Loading work.CPU_tb
+# Loading work.CPU
+# Loading work.mux2_1_5b
+# Loading work.mux2_1_64b
+# Loading work.regfile
+# Loading work.dec5_32
+# Loading work.dec2_4
+# Loading work.dec3_8
+# Loading work.readreg
+# Loading work.signExtend
+# Loading work.alu
+# Loading work.fullAdder
+# Loading work.flipBits
+# Loading work.andBitwise
+# Loading work.orBitwise
+# Loading work.xorBitwise
+# Loading work.mux8_1_64b
+# Loading work.mux4_1_64b
+# Loading work.zeroflag
+# Loading work.flagStorage
+# Loading work.datamem
+# Loading work.programCounter
+# Loading work.instructmem
+# Loading work.lsl2
+# Loading work.control
+# Loading work.en_D_FF
+# Loading work.mux2_1
+# Loading work.D_FF
+# Loading work.mux32_1
+# Loading work.mux16_1
+# Loading work.mux8_1
+# Loading work.mux4_1
+# ** Warning: Design size of 12959 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
+# This may because you are loading cell libraries which are not recommended with
+# the ModelSim - Intel FPGA Edition. Expect performance to be adversely affected.
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: SeanK  Hostname: SKLINKAM  ProcessID: 18944
+#           Attempting to use alternate WLF file "./wlftdf2b4i".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlftdf2b4i
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+# Running benchmark: benchmarks/test05_Blt.arm
+# ** Note: $stop    : CPU.sv(119)
+#    Time: 252500 ns  Iteration: 1  Instance: /CPU_tb
+# Break in Module CPU_tb at CPU.sv line 119
+add wave -position end sim:/CPU_tb/dut/datamemory/*
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf {C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/wave.do}
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 14:24:13 on May 08,2026
+# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv control.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
+# -- Compiling module CPU
+# -- Compiling module CPU_tb
+# -- Compiling module D_FF
+# -- Compiling module alu
+# -- Compiling module alustim
+# -- Compiling module andBitwise
+# -- Compiling module control
+# -- Compiling module datamem
+# -- Compiling module datamem_testbench
+# -- Compiling module dec2_4
+# -- Compiling module dec3_8
+# -- Compiling module dec5_32
+# -- Compiling module en_D_FF
+# -- Compiling module flagStorage
+# -- Compiling module flipBits
+# -- Compiling module fullAdder
+# -- Compiling module instructmem
+# -- Compiling module instructmem_testbench
+# -- Compiling module lsl2
+# -- Compiling module mult
+# -- Compiling module shifter
+# -- Compiling module shifter_testbench
+# -- Compiling module mult_testbench
+# -- Compiling module mux16_1
+# -- Compiling module mux2_1
+# -- Compiling module mux2_1_testbench
+# -- Compiling module mux2_1_5b
+# -- Compiling module mux2_1_64b
+# -- Compiling module mux32_1
+# -- Compiling module mux32_1_testbench
+# -- Compiling module mux4_1
+# -- Compiling module mux4_1_64b
+# -- Compiling module mux8_1
+# -- Compiling module mux8_1_64b
+# -- Compiling module orBitwise
+# -- Compiling module programCounter
+# -- Compiling module readreg
+# -- Compiling module regfile
+# -- Compiling module regstim
+# -- Compiling module signExtend
+# -- Compiling module xorBitwise
+# -- Compiling module zeroflag
+# 
+# Top level modules:
+# 	CPU_tb
+# 	alustim
+# 	datamem_testbench
+# 	instructmem_testbench
+# 	shifter_testbench
+# 	mult_testbench
+# 	mux2_1_testbench
+# 	mux32_1_testbench
+# 	regstim
+# End time: 14:24:13 on May 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 14:24:18 on May 08,2026, Elapsed time: 0:05:43
+# Errors: 0, Warnings: 4
+# vsim -voptargs=""+acc"" -t 1ps -lib work CPU_tb 
+# Start time: 14:24:18 on May 08,2026
+# Loading sv_std.std
+# Loading work.CPU_tb
+# Loading work.CPU
+# Loading work.mux2_1_5b
+# Loading work.mux2_1_64b
+# Loading work.regfile
+# Loading work.dec5_32
+# Loading work.dec2_4
+# Loading work.dec3_8
+# Loading work.readreg
+# Loading work.signExtend
+# Loading work.alu
+# Loading work.fullAdder
+# Loading work.flipBits
+# Loading work.andBitwise
+# Loading work.orBitwise
+# Loading work.xorBitwise
+# Loading work.mux8_1_64b
+# Loading work.mux4_1_64b
+# Loading work.zeroflag
+# Loading work.flagStorage
+# Loading work.datamem
+# Loading work.programCounter
+# Loading work.instructmem
+# Loading work.lsl2
+# Loading work.control
+# Loading work.en_D_FF
+# Loading work.mux2_1
+# Loading work.D_FF
+# Loading work.mux32_1
+# Loading work.mux16_1
+# Loading work.mux8_1
+# Loading work.mux4_1
+# ** Warning: Design size of 12959 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
+# This may because you are loading cell libraries which are not recommended with
+# the ModelSim - Intel FPGA Edition. Expect performance to be adversely affected.
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: SeanK  Hostname: SKLINKAM  ProcessID: 18944
+#           Attempting to use alternate WLF file "./wlft2w5wv3".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlft2w5wv3
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+# Running benchmark: benchmarks/test06_BlBr.arm
+# ** Error: Assertion error.
+#    Time: 57500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
 # ** Error: Assertion error.
 #    Time: 62500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
 # ** Error: Assertion error.
@@ -1080,20 +749,21 @@ do runlab.do
 #    Time: 247500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
 # ** Error: Assertion error.
 #    Time: 252500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
-# ** Note: $stop    : CPU.sv(264)
+# ** Note: $stop    : CPU.sv(119)
 #    Time: 252500 ns  Iteration: 1  Instance: /CPU_tb
-# Break in Module CPU_tb at CPU.sv line 264
+# Break in Module CPU_tb at CPU.sv line 119
 do runlab.do
 # ** Warning: (vlib-34) Library already exists at "work".
 # Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 13:31:39 on May 08,2026
-# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
+# Start time: 14:25:19 on May 08,2026
+# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv control.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
 # -- Compiling module CPU
 # -- Compiling module CPU_tb
 # -- Compiling module D_FF
 # -- Compiling module alu
 # -- Compiling module alustim
 # -- Compiling module andBitwise
+# -- Compiling module control
 # -- Compiling module datamem
 # -- Compiling module datamem_testbench
 # -- Compiling module dec2_4
@@ -1140,12 +810,12 @@ do runlab.do
 # 	mux2_1_testbench
 # 	mux32_1_testbench
 # 	regstim
-# End time: 13:31:39 on May 08,2026, Elapsed time: 0:00:00
+# End time: 14:25:19 on May 08,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
-# End time: 13:31:41 on May 08,2026, Elapsed time: 0:04:08
-# Errors: 39, Warnings: 4
+# End time: 14:25:26 on May 08,2026, Elapsed time: 0:01:08
+# Errors: 40, Warnings: 4
 # vsim -voptargs=""+acc"" -t 1ps -lib work CPU_tb 
-# Start time: 13:31:41 on May 08,2026
+# Start time: 14:25:26 on May 08,2026
 # Loading sv_std.std
 # Loading work.CPU_tb
 # Loading work.CPU
@@ -1171,6 +841,7 @@ do runlab.do
 # Loading work.programCounter
 # Loading work.instructmem
 # Loading work.lsl2
+# Loading work.control
 # Loading work.en_D_FF
 # Loading work.mux2_1
 # Loading work.D_FF
@@ -1178,32 +849,94 @@ do runlab.do
 # Loading work.mux16_1
 # Loading work.mux8_1
 # Loading work.mux4_1
-# ** Warning: Design size of 12958 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
+# ** Warning: Design size of 12959 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
 # This may because you are loading cell libraries which are not recommended with
 # the ModelSim - Intel FPGA Edition. Expect performance to be adversely affected.
 # ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
 #           File in use by: SeanK  Hostname: SKLINKAM  ProcessID: 18944
-#           Attempting to use alternate WLF file "./wlftf9ycjm".
+#           Attempting to use alternate WLF file "./wlft3ccqfn".
 # ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
-#           Using alternate file: ./wlftf9ycjm
+#           Using alternate file: ./wlft3ccqfn
 # .main_pane.wave.interior.cs.body.pw.wf
 # .main_pane.structure.interior.cs.body.struct
 # .main_pane.objects.interior.cs.body.tree
-# Running benchmark: benchmarks/test04_LdurStur.arm
-# ** Note: $stop    : CPU.sv(264)
-#    Time: 252500 ns  Iteration: 1  Instance: /CPU_tb
-# Break in Module CPU_tb at CPU.sv line 264
+# Running benchmark: benchmarks/test06_BlBr.arm
+# ** Error: Assertion error.
+#    Time: 57500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 62500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 67500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 72500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 77500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 82500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 87500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 92500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 97500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 102500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 107500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 112500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 117500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 122500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 127500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 132500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 137500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 142500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 147500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 152500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 157500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 162500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 167500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 172500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 177500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 182500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 187500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 192500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 197500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 202500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 207500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 212500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
 do runlab.do
 # ** Warning: (vlib-34) Library already exists at "work".
 # Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 13:38:49 on May 08,2026
-# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
+# Start time: 14:26:20 on May 08,2026
+# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv control.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
 # -- Compiling module CPU
 # -- Compiling module CPU_tb
 # -- Compiling module D_FF
 # -- Compiling module alu
 # -- Compiling module alustim
 # -- Compiling module andBitwise
+# -- Compiling module control
 # -- Compiling module datamem
 # -- Compiling module datamem_testbench
 # -- Compiling module dec2_4
@@ -1250,12 +983,12 @@ do runlab.do
 # 	mux2_1_testbench
 # 	mux32_1_testbench
 # 	regstim
-# End time: 13:38:49 on May 08,2026, Elapsed time: 0:00:00
+# End time: 14:26:20 on May 08,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
-# End time: 13:38:51 on May 08,2026, Elapsed time: 0:07:10
-# Errors: 0, Warnings: 4
+# End time: 14:26:23 on May 08,2026, Elapsed time: 0:00:57
+# Errors: 32, Warnings: 4
 # vsim -voptargs=""+acc"" -t 1ps -lib work CPU_tb 
-# Start time: 13:38:51 on May 08,2026
+# Start time: 14:26:23 on May 08,2026
 # Loading sv_std.std
 # Loading work.CPU_tb
 # Loading work.CPU
@@ -1281,6 +1014,7 @@ do runlab.do
 # Loading work.programCounter
 # Loading work.instructmem
 # Loading work.lsl2
+# Loading work.control
 # Loading work.en_D_FF
 # Loading work.mux2_1
 # Loading work.D_FF
@@ -1288,350 +1022,664 @@ do runlab.do
 # Loading work.mux16_1
 # Loading work.mux8_1
 # Loading work.mux4_1
-# ** Warning: Design size of 12958 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
+# ** Warning: Design size of 12959 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
 # This may because you are loading cell libraries which are not recommended with
 # the ModelSim - Intel FPGA Edition. Expect performance to be adversely affected.
 # ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
 #           File in use by: SeanK  Hostname: SKLINKAM  ProcessID: 18944
-#           Attempting to use alternate WLF file "./wlftxesa1w".
+#           Attempting to use alternate WLF file "./wlftstw99i".
 # ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
-#           Using alternate file: ./wlftxesa1w
+#           Using alternate file: ./wlftstw99i
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+# Running benchmark: benchmarks/test06_BlBr.arm
+# ** Error: Assertion error.
+#    Time: 57500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 62500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 67500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 72500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 77500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 82500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 87500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 92500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 97500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 102500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 107500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 112500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 117500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 122500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 127500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 132500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 137500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 142500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 147500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 152500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 157500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 162500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 167500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 172500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 177500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 182500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 187500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 192500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 197500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 202500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 207500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 212500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 217500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 222500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 227500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 232500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 237500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 242500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 247500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 252500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 257500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 262500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 267500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 272500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 277500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 282500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 287500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 292500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 297500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 302500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 307500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 312500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 317500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 322500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 327500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 332500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 337500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 342500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 347500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 352500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 357500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 362500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 367500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 372500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 377500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 382500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 387500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 392500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 397500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 402500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Note: $stop    : CPU.sv(119)
+#    Time: 402500 ns  Iteration: 1  Instance: /CPU_tb
+# Break in Module CPU_tb at CPU.sv line 119
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 14:27:17 on May 08,2026
+# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv control.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
+# -- Compiling module CPU
+# -- Compiling module CPU_tb
+# -- Compiling module D_FF
+# -- Compiling module alu
+# -- Compiling module alustim
+# -- Compiling module andBitwise
+# -- Compiling module control
+# -- Compiling module datamem
+# -- Compiling module datamem_testbench
+# -- Compiling module dec2_4
+# -- Compiling module dec3_8
+# -- Compiling module dec5_32
+# -- Compiling module en_D_FF
+# -- Compiling module flagStorage
+# -- Compiling module flipBits
+# -- Compiling module fullAdder
+# -- Compiling module instructmem
+# -- Compiling module instructmem_testbench
+# -- Compiling module lsl2
+# -- Compiling module mult
+# -- Compiling module shifter
+# -- Compiling module shifter_testbench
+# -- Compiling module mult_testbench
+# -- Compiling module mux16_1
+# -- Compiling module mux2_1
+# -- Compiling module mux2_1_testbench
+# -- Compiling module mux2_1_5b
+# -- Compiling module mux2_1_64b
+# -- Compiling module mux32_1
+# -- Compiling module mux32_1_testbench
+# -- Compiling module mux4_1
+# -- Compiling module mux4_1_64b
+# -- Compiling module mux8_1
+# -- Compiling module mux8_1_64b
+# -- Compiling module orBitwise
+# -- Compiling module programCounter
+# -- Compiling module readreg
+# -- Compiling module regfile
+# -- Compiling module regstim
+# -- Compiling module signExtend
+# -- Compiling module xorBitwise
+# -- Compiling module zeroflag
+# 
+# Top level modules:
+# 	CPU_tb
+# 	alustim
+# 	datamem_testbench
+# 	instructmem_testbench
+# 	shifter_testbench
+# 	mult_testbench
+# 	mux2_1_testbench
+# 	mux32_1_testbench
+# 	regstim
+# End time: 14:27:17 on May 08,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# End time: 14:27:20 on May 08,2026, Elapsed time: 0:00:57
+# Errors: 70, Warnings: 4
+# vsim -voptargs=""+acc"" -t 1ps -lib work CPU_tb 
+# Start time: 14:27:20 on May 08,2026
+# Loading sv_std.std
+# Loading work.CPU_tb
+# Loading work.CPU
+# Loading work.mux2_1_5b
+# Loading work.mux2_1_64b
+# Loading work.regfile
+# Loading work.dec5_32
+# Loading work.dec2_4
+# Loading work.dec3_8
+# Loading work.readreg
+# Loading work.signExtend
+# Loading work.alu
+# Loading work.fullAdder
+# Loading work.flipBits
+# Loading work.andBitwise
+# Loading work.orBitwise
+# Loading work.xorBitwise
+# Loading work.mux8_1_64b
+# Loading work.mux4_1_64b
+# Loading work.zeroflag
+# Loading work.flagStorage
+# Loading work.datamem
+# Loading work.programCounter
+# Loading work.instructmem
+# Loading work.lsl2
+# Loading work.control
+# Loading work.en_D_FF
+# Loading work.mux2_1
+# Loading work.D_FF
+# Loading work.mux32_1
+# Loading work.mux16_1
+# Loading work.mux8_1
+# Loading work.mux4_1
+# ** Warning: Design size of 12959 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
+# This may because you are loading cell libraries which are not recommended with
+# the ModelSim - Intel FPGA Edition. Expect performance to be adversely affected.
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: SeanK  Hostname: SKLINKAM  ProcessID: 18944
+#           Attempting to use alternate WLF file "./wlftem3m35".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlftem3m35
+# .main_pane.wave.interior.cs.body.pw.wf
+# .main_pane.structure.interior.cs.body.struct
+# .main_pane.objects.interior.cs.body.tree
+# Running benchmark: benchmarks/test06_BlBr.arm
+# ** Error: Assertion error.
+#    Time: 57500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 62500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 67500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 72500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 77500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 82500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 87500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 92500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 97500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 102500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 107500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 112500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 117500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 122500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 127500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 132500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 137500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 142500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 147500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 152500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 157500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 162500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 167500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 172500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 177500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 182500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 187500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 192500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 197500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 202500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 207500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 212500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 217500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 222500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 227500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 232500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 237500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 242500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 247500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 252500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 257500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 262500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 267500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 272500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 277500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 282500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 287500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 292500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 297500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 302500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 307500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 312500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 317500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 322500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 327500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 332500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 337500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 342500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 347500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 352500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 357500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 362500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 367500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 372500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 377500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 382500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 387500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 392500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 397500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 402500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 407500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 412500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 417500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 422500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 427500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 432500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 437500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 442500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 447500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 452500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 457500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 462500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 467500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 472500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 477500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 482500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 487500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 492500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 497500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 502500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 507500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 512500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 517500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 522500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 527500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 532500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 537500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 542500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 547500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 552500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 557500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 562500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 567500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 572500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 577500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 582500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 587500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 592500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 597500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 602500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 607500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 612500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 617500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 622500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 627500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 632500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 637500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 642500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 647500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 652500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 657500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 662500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 667500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 672500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 677500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 682500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 687500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 692500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 697500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 702500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 707500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 712500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 717500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 722500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 727500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 732500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 737500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 742500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 747500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Error: Assertion error.
+#    Time: 752500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+# ** Note: $stop    : CPU.sv(119)
+#    Time: 752500 ns  Iteration: 1  Instance: /CPU_tb
+# Break in Module CPU_tb at CPU.sv line 119
+do runlab.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+# Start time: 14:33:36 on May 08,2026
+# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv control.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
+# -- Compiling module CPU
+# -- Compiling module CPU_tb
+# -- Compiling module D_FF
+# -- Compiling module alu
+# -- Compiling module alustim
+# -- Compiling module andBitwise
+# -- Compiling module control
+# -- Compiling module datamem
+# -- Compiling module datamem_testbench
+# -- Compiling module dec2_4
+# -- Compiling module dec3_8
+# -- Compiling module dec5_32
+# -- Compiling module en_D_FF
+# -- Compiling module flagStorage
+# -- Compiling module flipBits
+# -- Compiling module fullAdder
+# -- Compiling module instructmem
+# -- Compiling module instructmem_testbench
+# -- Compiling module lsl2
+# -- Compiling module mult
+# -- Compiling module shifter
+# -- Compiling module shifter_testbench
+# -- Compiling module mult_testbench
+# -- Compiling module mux16_1
+# -- Compiling module mux2_1
+# -- Compiling module mux2_1_testbench
+# -- Compiling module mux2_1_5b
+# -- Compiling module mux2_1_64b
+# -- Compiling module mux32_1
+# -- Compiling module mux32_1_testbench
+# -- Compiling module mux4_1
+# -- Compiling module mux4_1_64b
+# -- Compiling module mux8_1
+# -- Compiling module mux8_1_64b
+# -- Compiling module orBitwise
+# -- Compiling module programCounter
+# -- Compiling module readreg
+# -- Compiling module regfile
+# -- Compiling module regstim
+# -- Compiling module signExtend
+# -- Compiling module xorBitwise
+# -- Compiling module zeroflag
+# 
+# Top level modules:
+# 	CPU_tb
+# 	alustim
+# 	datamem_testbench
+# 	instructmem_testbench
+# 	shifter_testbench
+# 	mult_testbench
+# 	mux2_1_testbench
+# 	mux32_1_testbench
+# 	regstim
+# End time: 14:33:37 on May 08,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# End time: 14:33:44 on May 08,2026, Elapsed time: 0:06:24
+# Errors: 140, Warnings: 4
+# vsim -voptargs=""+acc"" -t 1ps -lib work CPU_tb 
+# Start time: 14:33:44 on May 08,2026
+# Loading sv_std.std
+# Loading work.CPU_tb
+# Loading work.CPU
+# Loading work.mux2_1_5b
+# Loading work.mux2_1_64b
+# Loading work.regfile
+# Loading work.dec5_32
+# Loading work.dec2_4
+# Loading work.dec3_8
+# Loading work.readreg
+# Loading work.signExtend
+# Loading work.alu
+# Loading work.fullAdder
+# Loading work.flipBits
+# Loading work.andBitwise
+# Loading work.orBitwise
+# Loading work.xorBitwise
+# Loading work.mux8_1_64b
+# Loading work.mux4_1_64b
+# Loading work.zeroflag
+# Loading work.flagStorage
+# Loading work.datamem
+# Loading work.programCounter
+# Loading work.instructmem
+# Loading work.lsl2
+# Loading work.control
+# Loading work.en_D_FF
+# Loading work.mux2_1
+# Loading work.D_FF
+# Loading work.mux32_1
+# Loading work.mux16_1
+# Loading work.mux8_1
+# Loading work.mux4_1
+# ** Warning: Design size of 12959 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
+# This may because you are loading cell libraries which are not recommended with
+# the ModelSim - Intel FPGA Edition. Expect performance to be adversely affected.
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: SeanK  Hostname: SKLINKAM  ProcessID: 18944
+#           Attempting to use alternate WLF file "./wlftnccyat".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlftnccyat
 # .main_pane.wave.interior.cs.body.pw.wf
 # .main_pane.structure.interior.cs.body.struct
 # .main_pane.objects.interior.cs.body.tree
 # Running benchmark: benchmarks/test05_Blt.arm
-# ** Note: $stop    : CPU.sv(264)
+# ** Note: $stop    : CPU.sv(119)
 #    Time: 252500 ns  Iteration: 1  Instance: /CPU_tb
-# Break in Module CPU_tb at CPU.sv line 264
-do runlab.do
-# ** Warning: (vlib-34) Library already exists at "work".
-# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 13:52:21 on May 08,2026
-# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
-# -- Compiling module CPU
-# -- Compiling module CPU_tb
-# -- Compiling module D_FF
-# -- Compiling module alu
-# -- Compiling module alustim
-# -- Compiling module andBitwise
-# -- Compiling module datamem
-# -- Compiling module datamem_testbench
-# -- Compiling module dec2_4
-# -- Compiling module dec3_8
-# -- Compiling module dec5_32
-# -- Compiling module en_D_FF
-# -- Compiling module flagStorage
-# -- Compiling module flipBits
-# -- Compiling module fullAdder
-# -- Compiling module instructmem
-# -- Compiling module instructmem_testbench
-# -- Compiling module lsl2
-# -- Compiling module mult
-# -- Compiling module shifter
-# -- Compiling module shifter_testbench
-# -- Compiling module mult_testbench
-# -- Compiling module mux16_1
-# -- Compiling module mux2_1
-# -- Compiling module mux2_1_testbench
-# -- Compiling module mux2_1_5b
-# -- Compiling module mux2_1_64b
-# -- Compiling module mux32_1
-# -- Compiling module mux32_1_testbench
-# -- Compiling module mux4_1
-# -- Compiling module mux4_1_64b
-# -- Compiling module mux8_1
-# -- Compiling module mux8_1_64b
-# -- Compiling module orBitwise
-# -- Compiling module programCounter
-# -- Compiling module readreg
-# -- Compiling module regfile
-# -- Compiling module regstim
-# -- Compiling module signExtend
-# -- Compiling module xorBitwise
-# -- Compiling module zeroflag
-# 
-# Top level modules:
-# 	CPU_tb
-# 	alustim
-# 	datamem_testbench
-# 	instructmem_testbench
-# 	shifter_testbench
-# 	mult_testbench
-# 	mux2_1_testbench
-# 	mux32_1_testbench
-# 	regstim
-# End time: 13:52:21 on May 08,2026, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# End time: 13:52:33 on May 08,2026, Elapsed time: 0:13:42
-# Errors: 0, Warnings: 4
-# vsim -voptargs=""+acc"" -t 1ps -lib work CPU_tb 
-# Start time: 13:52:33 on May 08,2026
-# Loading sv_std.std
-# Loading work.CPU_tb
-# Loading work.CPU
-# Loading work.mux2_1_5b
-# Loading work.mux2_1_64b
-# Loading work.regfile
-# Loading work.dec5_32
-# Loading work.dec2_4
-# Loading work.dec3_8
-# Loading work.readreg
-# Loading work.signExtend
-# Loading work.alu
-# Loading work.fullAdder
-# Loading work.flipBits
-# Loading work.andBitwise
-# Loading work.orBitwise
-# Loading work.xorBitwise
-# Loading work.mux8_1_64b
-# Loading work.mux4_1_64b
-# Loading work.zeroflag
-# Loading work.flagStorage
-# Loading work.datamem
-# Loading work.programCounter
-# Loading work.instructmem
-# Loading work.lsl2
-# Loading work.en_D_FF
-# Loading work.mux2_1
-# Loading work.D_FF
-# Loading work.mux32_1
-# Loading work.mux16_1
-# Loading work.mux8_1
-# Loading work.mux4_1
-# ** Warning: Design size of 12958 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
-# This may because you are loading cell libraries which are not recommended with
-# the ModelSim - Intel FPGA Edition. Expect performance to be adversely affected.
-# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
-#           File in use by: SeanK  Hostname: SKLINKAM  ProcessID: 18944
-#           Attempting to use alternate WLF file "./wlft1dfee9".
-# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
-#           Using alternate file: ./wlft1dfee9
-# .main_pane.wave.interior.cs.body.pw.wf
-# .main_pane.structure.interior.cs.body.struct
-# .main_pane.objects.interior.cs.body.tree
-# Running benchmark: benchmarks/test05_Blt.arm
-# ** Note: $stop    : CPU.sv(264)
-#    Time: 252500 ns  Iteration: 1  Instance: /CPU_tb
-# Break in Module CPU_tb at CPU.sv line 264
-do runlab.do
-# ** Warning: (vlib-34) Library already exists at "work".
-# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 13:57:32 on May 08,2026
-# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
-# -- Compiling module CPU
-# -- Compiling module CPU_tb
-# -- Compiling module D_FF
-# -- Compiling module alu
-# -- Compiling module alustim
-# -- Compiling module andBitwise
-# -- Compiling module datamem
-# -- Compiling module datamem_testbench
-# -- Compiling module dec2_4
-# -- Compiling module dec3_8
-# -- Compiling module dec5_32
-# -- Compiling module en_D_FF
-# -- Compiling module flagStorage
-# -- Compiling module flipBits
-# -- Compiling module fullAdder
-# -- Compiling module instructmem
-# -- Compiling module instructmem_testbench
-# -- Compiling module lsl2
-# -- Compiling module mult
-# -- Compiling module shifter
-# -- Compiling module shifter_testbench
-# -- Compiling module mult_testbench
-# -- Compiling module mux16_1
-# -- Compiling module mux2_1
-# -- Compiling module mux2_1_testbench
-# -- Compiling module mux2_1_5b
-# -- Compiling module mux2_1_64b
-# -- Compiling module mux32_1
-# -- Compiling module mux32_1_testbench
-# -- Compiling module mux4_1
-# -- Compiling module mux4_1_64b
-# -- Compiling module mux8_1
-# -- Compiling module mux8_1_64b
-# -- Compiling module orBitwise
-# -- Compiling module programCounter
-# -- Compiling module readreg
-# -- Compiling module regfile
-# -- Compiling module regstim
-# -- Compiling module signExtend
-# -- Compiling module xorBitwise
-# -- Compiling module zeroflag
-# 
-# Top level modules:
-# 	CPU_tb
-# 	alustim
-# 	datamem_testbench
-# 	instructmem_testbench
-# 	shifter_testbench
-# 	mult_testbench
-# 	mux2_1_testbench
-# 	mux32_1_testbench
-# 	regstim
-# End time: 13:57:32 on May 08,2026, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# End time: 13:57:36 on May 08,2026, Elapsed time: 0:05:03
-# Errors: 0, Warnings: 4
-# vsim -voptargs=""+acc"" -t 1ps -lib work CPU_tb 
-# Start time: 13:57:36 on May 08,2026
-# Loading sv_std.std
-# Loading work.CPU_tb
-# Loading work.CPU
-# Loading work.mux2_1_5b
-# Loading work.mux2_1_64b
-# Loading work.regfile
-# Loading work.dec5_32
-# Loading work.dec2_4
-# Loading work.dec3_8
-# Loading work.readreg
-# Loading work.signExtend
-# Loading work.alu
-# Loading work.fullAdder
-# Loading work.flipBits
-# Loading work.andBitwise
-# Loading work.orBitwise
-# Loading work.xorBitwise
-# Loading work.mux8_1_64b
-# Loading work.mux4_1_64b
-# Loading work.zeroflag
-# Loading work.flagStorage
-# Loading work.datamem
-# Loading work.programCounter
-# Loading work.instructmem
-# Loading work.lsl2
-# Loading work.en_D_FF
-# Loading work.mux2_1
-# Loading work.D_FF
-# Loading work.mux32_1
-# Loading work.mux16_1
-# Loading work.mux8_1
-# Loading work.mux4_1
-# ** Warning: Design size of 12958 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
-# This may because you are loading cell libraries which are not recommended with
-# the ModelSim - Intel FPGA Edition. Expect performance to be adversely affected.
-# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
-#           File in use by: SeanK  Hostname: SKLINKAM  ProcessID: 18944
-#           Attempting to use alternate WLF file "./wlftvfjzsj".
-# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
-#           Using alternate file: ./wlftvfjzsj
-# .main_pane.wave.interior.cs.body.pw.wf
-# .main_pane.structure.interior.cs.body.struct
-# .main_pane.objects.interior.cs.body.tree
-# Running benchmark: benchmarks/test05_Blt.arm
-# ** Note: $stop    : CPU.sv(264)
-#    Time: 252500 ns  Iteration: 1  Instance: /CPU_tb
-# Break in Module CPU_tb at CPU.sv line 264
-do runlab.do
-# ** Warning: (vlib-34) Library already exists at "work".
-# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 13:59:46 on May 08,2026
-# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
-# -- Compiling module CPU
-# -- Compiling module CPU_tb
-# -- Compiling module D_FF
-# -- Compiling module alu
-# -- Compiling module alustim
-# -- Compiling module andBitwise
-# -- Compiling module datamem
-# -- Compiling module datamem_testbench
-# -- Compiling module dec2_4
-# -- Compiling module dec3_8
-# -- Compiling module dec5_32
-# -- Compiling module en_D_FF
-# -- Compiling module flagStorage
-# -- Compiling module flipBits
-# -- Compiling module fullAdder
-# -- Compiling module instructmem
-# -- Compiling module instructmem_testbench
-# -- Compiling module lsl2
-# -- Compiling module mult
-# -- Compiling module shifter
-# -- Compiling module shifter_testbench
-# -- Compiling module mult_testbench
-# -- Compiling module mux16_1
-# -- Compiling module mux2_1
-# -- Compiling module mux2_1_testbench
-# -- Compiling module mux2_1_5b
-# -- Compiling module mux2_1_64b
-# -- Compiling module mux32_1
-# -- Compiling module mux32_1_testbench
-# -- Compiling module mux4_1
-# -- Compiling module mux4_1_64b
-# -- Compiling module mux8_1
-# -- Compiling module mux8_1_64b
-# -- Compiling module orBitwise
-# -- Compiling module programCounter
-# -- Compiling module readreg
-# -- Compiling module regfile
-# -- Compiling module regstim
-# -- Compiling module signExtend
-# -- Compiling module xorBitwise
-# -- Compiling module zeroflag
-# 
-# Top level modules:
-# 	CPU_tb
-# 	alustim
-# 	datamem_testbench
-# 	instructmem_testbench
-# 	shifter_testbench
-# 	mult_testbench
-# 	mux2_1_testbench
-# 	mux32_1_testbench
-# 	regstim
-# End time: 13:59:46 on May 08,2026, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# End time: 13:59:48 on May 08,2026, Elapsed time: 0:02:12
-# Errors: 0, Warnings: 4
-# vsim -voptargs=""+acc"" -t 1ps -lib work CPU_tb 
-# Start time: 13:59:48 on May 08,2026
-# Loading sv_std.std
-# Loading work.CPU_tb
-# Loading work.CPU
-# Loading work.mux2_1_5b
-# Loading work.mux2_1_64b
-# Loading work.regfile
-# Loading work.dec5_32
-# Loading work.dec2_4
-# Loading work.dec3_8
-# Loading work.readreg
-# Loading work.signExtend
-# Loading work.alu
-# Loading work.fullAdder
-# Loading work.flipBits
-# Loading work.andBitwise
-# Loading work.orBitwise
-# Loading work.xorBitwise
-# Loading work.mux8_1_64b
-# Loading work.mux4_1_64b
-# Loading work.zeroflag
-# Loading work.flagStorage
-# Loading work.datamem
-# Loading work.programCounter
-# Loading work.instructmem
-# Loading work.lsl2
-# Loading work.en_D_FF
-# Loading work.mux2_1
-# Loading work.D_FF
-# Loading work.mux32_1
-# Loading work.mux16_1
-# Loading work.mux8_1
-# Loading work.mux4_1
-# ** Warning: Design size of 12958 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
-# This may because you are loading cell libraries which are not recommended with
-# the ModelSim - Intel FPGA Edition. Expect performance to be adversely affected.
-# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
-#           File in use by: SeanK  Hostname: SKLINKAM  ProcessID: 18944
-#           Attempting to use alternate WLF file "./wlfte9mvh3".
-# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
-#           Using alternate file: ./wlfte9mvh3
-# .main_pane.wave.interior.cs.body.pw.wf
-# .main_pane.structure.interior.cs.body.struct
-# .main_pane.objects.interior.cs.body.tree
-# Running benchmark: benchmarks/test03_CbzB.arm
-# ** Note: $stop    : CPU.sv(264)
-#    Time: 252500 ns  Iteration: 1  Instance: /CPU_tb
-# Break in Module CPU_tb at CPU.sv line 264
-# End time: 14:02:55 on May 08,2026, Elapsed time: 0:03:07
+# Break in Module CPU_tb at CPU.sv line 119
+# End time: 14:35:51 on May 08,2026, Elapsed time: 0:02:07
 # Errors: 0, Warnings: 4

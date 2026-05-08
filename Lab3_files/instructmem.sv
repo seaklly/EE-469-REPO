@@ -5,9 +5,10 @@
 // To change the file that is loaded, edit the filename here:
 //`define BENCHMARK "benchmarks/test01_AddiB.arm" // WORKS!
 //`define BENCHMARK "benchmarks/test02_AddsSubs.arm" // WORKS!
-`define BENCHMARK "benchmarks/test03_CbzB.arm"
+//`define BENCHMARK "benchmarks/test03_CbzB.arm" // WORKS!
 //`define BENCHMARK "benchmarks/test04_LdurStur.arm" // WORKS!
-//`define BENCHMARK "benchmarks/test05_Blt.arm" // WORKS!
+`define BENCHMARK "benchmarks/test05_Blt.arm" // WORKS!
+//`define BENCHMARK "benchmarks/test06_BlBr.arm" // ERROR!
 
 `timescale 1ns/10ps
 
