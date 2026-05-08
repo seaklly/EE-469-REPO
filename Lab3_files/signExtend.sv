@@ -1,5 +1,5 @@
 //can pass in size by calling signExtend #(size)(.in(), .out());
-module signExtend #(parameter size)(in, out);
+module signExtend #(parameter size=1)(in, out);
 	input logic[(size-1):0] in;
 	logic signBit;
 	output logic[63:0] out;

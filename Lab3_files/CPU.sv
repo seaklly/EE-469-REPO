@@ -134,7 +134,7 @@ module CPU(clk, reset);
 				BrTaken = 0; 
 				ALUop = 3'b010; 
 				IType = 0; 
-				SType = 0; 
+				SType = 1; 
 				Jump = 0; 
 				Link = 0; 
 				MemRead = 0;// ADDS
@@ -162,9 +162,12 @@ module CPU(clk, reset);
 				Jump = 0; // B.cond / B.LT
 			end
 			11'b11010110000: begin
+				UncondBr = 0;
+				BrTaken = 1;
 				RegWrite = 0; 
 				MemToReg = 0; 
-				MemWrite = 0; 
+				MemWrite = 0;
+				Link = 0;
 				SType = 0; 
 				Jump = 1; // BR branch to register
 			end
@@ -174,7 +177,7 @@ module CPU(clk, reset);
 				ALUSrc= 0; 
 				RegWrite = 0; 
 				MemWrite = 0; 
-				BrTaken = ALUZero; 
+				BrTaken = (Da == 0); 
 				ALUop = 3'b000; 
 				SType = 0; 
 				Jump = 0; 
@@ -232,6 +235,8 @@ module CPU(clk, reset);
 				Jump = 0; 
 				Link = 1; 
 				MemRead = 0; // BL Branch w Link
+			end
+			default: begin
 			end
 		endcase
 	end
