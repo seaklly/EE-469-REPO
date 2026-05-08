@@ -1,5 +1,5 @@
 Analysis & Synthesis report for DE1_SoC
-Wed May 06 23:48:20 2026
+Thu May 07 17:59:42 2026
 Quartus Prime Version 17.0.0 Build 595 04/25/2017 SJ Lite Edition
 
 
@@ -38,7 +38,7 @@ agreement for further details.
 +---------------------------------------------------------------------------+
 ; Analysis & Synthesis Summary                                              ;
 +-----------------------------+---------------------------------------------+
-; Analysis & Synthesis Status ; Failed - Wed May 06 23:48:20 2026           ;
+; Analysis & Synthesis Status ; Failed - Thu May 07 17:59:42 2026           ;
 ; Quartus Prime Version       ; 17.0.0 Build 595 04/25/2017 SJ Lite Edition ;
 ; Revision Name               ; DE1_SoC                                     ;
 ; Top-level Entity Name       ; CPU                                         ;
@@ -162,7 +162,7 @@ agreement for further details.
 Info: *******************************************************************
 Info: Running Quartus Prime Analysis & Synthesis
     Info: Version 17.0.0 Build 595 04/25/2017 SJ Lite Edition
-    Info: Processing started: Wed May 06 23:47:52 2026
+    Info: Processing started: Thu May 07 17:59:28 2026
 Info: Command: quartus_map --read_settings_files=on --write_settings_files=off DE1_SoC -c DE1_SoC
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
 Info (20030): Parallel compilation is enabled and will use 10 of the 10 processors detected
@@ -176,9 +176,10 @@ Info (12021): Found 4 design units, including 4 entities, in source file math.sv
     Info (12023): Found entity 4: mult_testbench File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/math.sv Line: 71
 Info (12021): Found 2 design units, including 2 entities, in source file datamem.sv
     Info (12023): Found entity 1: datamem File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/datamem.sv Line: 12
-    Info (12023): Found entity 2: datamem_testbench File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/datamem.sv Line: 70
-Info (12021): Found 1 design units, including 1 entities, in source file cpu.sv
-    Info (12023): Found entity 1: CPU File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 1
+    Info (12023): Found entity 2: datamem_testbench File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/datamem.sv Line: 71
+Info (12021): Found 2 design units, including 2 entities, in source file cpu.sv
+    Info (12023): Found entity 1: CPU File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 3
+    Info (12023): Found entity 2: CPU_tb File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 240
 Info (12021): Found 1 design units, including 1 entities, in source file signextend.sv
     Info (12023): Found entity 1: signExtend File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/signExtend.sv Line: 2
 Info (12021): Found 1 design units, including 1 entities, in source file programcounter.sv
@@ -194,16 +195,14 @@ Info (12021): Found 1 design units, including 1 entities, in source file flagsto
 Info (12021): Found 1 design units, including 1 entities, in source file lsl2.sv
     Info (12023): Found entity 1: lsl2 File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/lsl2.sv Line: 1
 Info (12021): Found 1 design units, including 1 entities, in source file mux2_1_5b.sv
-    Info (12023): Found entity 1: mux2_1_64b File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/mux2_1_5b.sv Line: 4
-Warning (10236): Verilog HDL Implicit Net warning at CPU.sv(43): created implicit net for "Red2Loc" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 43
-Warning (10236): Verilog HDL Implicit Net warning at CPU.sv(73): created implicit net for "intruction" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 73
+    Info (12023): Found entity 1: mux2_1_5b File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/mux2_1_5b.sv Line: 4
 Info (12127): Elaborating entity "CPU" for the top level hierarchy
-Warning (10858): Verilog HDL warning at CPU.sv(4): object instruction used but never assigned File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 4
-Warning (10036): Verilog HDL or VHDL warning at CPU.sv(9): object "Reg2Loc" assigned a value but never read File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 9
-Warning (10270): Verilog HDL Case Statement warning at CPU.sv(110): incomplete case statement has no default case item File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 110
-Warning (10030): Net "instruction" at CPU.sv(4) has no driver or initial value, using a default initial value '0' File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 4
-Info (12128): Elaborating entity "mux2_1_64b" for hierarchy "mux2_1_64b:muxlink1" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 45
-Info (12128): Elaborating entity "regfile" for hierarchy "regfile:registerfile" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 50
+Warning (10270): Verilog HDL Case Statement warning at CPU.sv(112): incomplete case statement has no default case item File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 112
+Info (12128): Elaborating entity "mux2_1_5b" for hierarchy "mux2_1_5b:mux1" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 45
+Warning (12125): Using design file mux2_1_64b.sv, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info (12023): Found entity 1: mux2_1_64b File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/mux2_1_64b.sv Line: 4
+Info (12128): Elaborating entity "mux2_1_64b" for hierarchy "mux2_1_64b:muxlink1" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 47
+Info (12128): Elaborating entity "regfile" for hierarchy "regfile:registerfile" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 52
 Warning (12125): Using design file dec5_32.sv, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
     Info (12023): Found entity 1: dec5_32 File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/dec5_32.sv Line: 2
 Info (12128): Elaborating entity "dec5_32" for hierarchy "regfile:registerfile|dec5_32:decode" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/regfile.sv Line: 14
@@ -241,9 +240,9 @@ Info (12128): Elaborating entity "mux8_1" for hierarchy "regfile:registerfile|mu
 Warning (12125): Using design file mux4_1.sv, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
     Info (12023): Found entity 1: mux4_1 File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/mux4_1.sv Line: 2
 Info (12128): Elaborating entity "mux4_1" for hierarchy "regfile:registerfile|mux32_1:J[0].one|mux16_1:m0|mux8_1:m0|mux4_1:m0" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/mux8_1.sv Line: 9
-Info (12128): Elaborating entity "signExtend" for hierarchy "signExtend:SE1" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 54
-Warning (10036): Verilog HDL or VHDL warning at signExtend.sv(4): object "signBit" assigned a value but never read File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/signExtend.sv Line: 4
-Info (12128): Elaborating entity "alu" for hierarchy "alu:alu1" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 60
+Info (12128): Elaborating entity "signExtend" for hierarchy "signExtend:SE1" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 56
+Info (12128): Elaborating entity "signExtend" for hierarchy "signExtend:SE2" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 57
+Info (12128): Elaborating entity "alu" for hierarchy "alu:alu1" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 62
 Info (12128): Elaborating entity "fullAdder" for hierarchy "alu:alu1|fullAdder:addFirst" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/alu.sv Line: 12
 Warning (12125): Using design file flipbits.sv, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
     Info (12023): Found entity 1: flipBits File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/flipbits.sv Line: 3
@@ -267,21 +266,22 @@ Warning (12125): Using design file zeroflag.sv, which is not specified as a desi
     Info (12023): Found entity 1: zeroflag File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/zeroflag.sv Line: 2
 Info (12128): Elaborating entity "zeroflag" for hierarchy "alu:alu1|zeroflag:zerof" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/alu.sv Line: 56
 Warning (10739): Verilog HDL warning at zeroflag.sv(7): actual bit length 32 differs from formal bit length 1 File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/zeroflag.sv Line: 7
-Info (12128): Elaborating entity "flagStorage" for hierarchy "flagStorage:flagstore" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 63
-Info (12128): Elaborating entity "datamem" for hierarchy "datamem:datamemory" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 66
+Info (12128): Elaborating entity "flagStorage" for hierarchy "flagStorage:flagstore" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 65
+Info (12128): Elaborating entity "datamem" for hierarchy "datamem:datamemory" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 68
 Warning (10175): Verilog HDL warning at datamem.sv(23): ignoring unsupported system task File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/datamem.sv Line: 23
 Info (10264): Verilog HDL Case Statement information at datamem.sv(43): all case item expressions in this case statement are onehot File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/datamem.sv Line: 43
-Error (10232): Verilog HDL error at datamem.sv(58): index 71 cannot fall outside the declared range [63:0] for vector "read_data" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/datamem.sv Line: 58
-Error (10232): Verilog HDL error at datamem.sv(58): index 64 cannot fall outside the declared range [63:0] for vector "read_data" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/datamem.sv Line: 58
-Warning (10240): Verilog HDL Always Construct warning at datamem.sv(55): inferring latch(es) for variable "i", which holds its previous value in one or more paths through the always construct File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/datamem.sv Line: 55
-Error (10166): SystemVerilog RTL Coding error at datamem.sv(55): always_comb construct does not infer purely combinational logic. File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/datamem.sv Line: 55
-Error (12152): Can't elaborate user hierarchy "datamem:datamemory" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 66
+Info (12128): Elaborating entity "programCounter" for hierarchy "programCounter:prgmcntr" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 73
+Info (12128): Elaborating entity "instructmem" for hierarchy "instructmem:instrmem" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 75
+Warning (10175): Verilog HDL warning at instructmem.sv(24): ignoring unsupported system task File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/instructmem.sv Line: 24
+Error (10170): Verilog HDL syntax error at test02_AddsSubs.arm(39) near text: _. Check for and fix any syntax errors that appear immediately before or at the specified keyword. The Intel FPGA Knowledge Database contains many articles with specific details on how to resolve this error. Visit the Knowledge Database at https://www.altera.com/support/support-resources/knowledge-base/search.html and search for this specific error message number. File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/benchmarks/test02_AddsSubs.arm Line: 39
+Info (10648): Verilog HDL Display System Task info at instructmem.sv(43): Running benchmark:  File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/instructmem.sv Line: 43
+Error (12152): Can't elaborate user hierarchy "instructmem:instrmem" File: C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/CPU.sv Line: 75
 Info (144001): Generated suppressed messages file C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab3_files/DE1_SoC.map.smsg
-Error: Quartus Prime Analysis & Synthesis was unsuccessful. 4 errors, 31 warnings
-    Error: Peak virtual memory: 4870 megabytes
-    Error: Processing ended: Wed May 06 23:48:22 2026
-    Error: Elapsed time: 00:00:30
-    Error: Total CPU time (on all processors): 00:00:58
+Error: Quartus Prime Analysis & Synthesis was unsuccessful. 2 errors, 26 warnings
+    Error: Peak virtual memory: 5015 megabytes
+    Error: Processing ended: Thu May 07 17:59:43 2026
+    Error: Elapsed time: 00:00:15
+    Error: Total CPU time (on all processors): 00:00:28
 
 
 +------------------------------------------+

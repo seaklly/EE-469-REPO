@@ -53,8 +53,9 @@ module datamem (
 	integer i;
 	always_comb begin
 		read_data = 'x;
+		i = 0;
 		if (read_enable == 1)
-			for(i=0; i<xfer_size; i++)
+			for(i=0; i<4'b1000; i++)
 				read_data[8*i+7 -: 8] = mem[aligned_address + i]; // 8*i+7 -: 8 means "start at 8*i+7, for 8 bits total"
 	end
 	
@@ -62,7 +63,7 @@ module datamem (
 	integer j;
 	always_ff @(posedge clk) begin
 		if (write_enable)
-			for(j=0; j<xfer_size; j++)
+			for(j=0; j<4'b1000; j++)
 				mem[aligned_address + j] <= write_data[8*j+7 -: 8]; 
 	end
 endmodule
@@ -79,7 +80,7 @@ module datamem_testbench ();
 	logic		[3:0]		xfer_size;
 	logic		[63:0]	read_data;
 	
-	datamem dut (.address, .write_enable, .write_data, .clk, .xfer_size, .read_data);
+	datamem dut (.address, .write_enable, .write_data, .clk, .xfer_size, .read_data, .read_enable);
 	
 	initial begin // Set up the clock
 		clk <= 0;
@@ -116,7 +117,7 @@ module datamem_testbench ();
 				for(j=0; j<rand_size; j++)
 					test_data[rand_addr+j] = rand_data[8*j+7 -: 8];
 			end else begin			// Verify reads.
-				for (j=0; j<rand_size; j++)
+			for (j=0; j<rand_size; j++)
 					assert(test_data[rand_addr+j] === read_data[8*j+7 -: 8]);	// === will return true when comparing X's.
 			end
 		end

@@ -7,6 +7,6 @@ module programCounter(pc_out, pc_in, reset, clk);
 	output logic [63:0] pc_out;
 	
 	// Writing program counter with a register
-	readreg pc(.enable(1), .reset(reset), .clock(clk), .WriteData(pc_in), .out(pc_out));
+	readreg pc(.enable(1'b1), .reset(reset), .clock(clk), .WriteData(pc_in), .out(pc_out));
 	
 endmodule

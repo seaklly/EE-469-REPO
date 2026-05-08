@@ -1,7 +1,7 @@
 `timescale 1ps/1ps
 
 // 2:1 MUX
-module mux2_1_64b(out, i0, i1, sel);
+module mux2_1_5b(out, i0, i1, sel);
 	output logic [4:0] out;
 	input logic [4:0] i0, i1; 
 	input logic sel;
