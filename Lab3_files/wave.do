@@ -22,8 +22,10 @@ add wave -noupdate -radix unsigned /CPU_tb/dut/Rm
 add wave -noupdate -radix unsigned /CPU_tb/dut/Rd
 add wave -noupdate -radix unsigned -childformat {{{/CPU_tb/dut/storedFlags[3]} -radix decimal} {{/CPU_tb/dut/storedFlags[2]} -radix decimal} {{/CPU_tb/dut/storedFlags[1]} -radix decimal} {{/CPU_tb/dut/storedFlags[0]} -radix decimal}} -subitemconfig {{/CPU_tb/dut/storedFlags[3]} {-height 15 -radix decimal} {/CPU_tb/dut/storedFlags[2]} {-height 15 -radix decimal} {/CPU_tb/dut/storedFlags[1]} {-height 15 -radix decimal} {/CPU_tb/dut/storedFlags[0]} {-height 15 -radix decimal}} /CPU_tb/dut/storedFlags
 add wave -noupdate -radix unsigned /CPU_tb/dut/ALUZero
-add wave -noupdate -radix unsigned /CPU_tb/dut/ALUSrc
+add wave -noupdate -radix unsigned /CPU_tb/dut/ALUNegative
 add wave -noupdate -radix unsigned /CPU_tb/dut/ALUOverflow
+add wave -noupdate -radix unsigned /CPU_tb/dut/ALUCarryOut
+add wave -noupdate -radix unsigned /CPU_tb/dut/ALUSrc
 add wave -noupdate -radix unsigned -childformat {{{/CPU_tb/dut/ALUop[2]} -radix decimal} {{/CPU_tb/dut/ALUop[1]} -radix decimal} {{/CPU_tb/dut/ALUop[0]} -radix decimal}} -subitemconfig {{/CPU_tb/dut/ALUop[2]} {-height 15 -radix decimal} {/CPU_tb/dut/ALUop[1]} {-height 15 -radix decimal} {/CPU_tb/dut/ALUop[0]} {-height 15 -radix decimal}} /CPU_tb/dut/ALUop
 add wave -noupdate -radix unsigned -childformat {{{/CPU_tb/dut/imm9[8]} -radix decimal} {{/CPU_tb/dut/imm9[7]} -radix decimal} {{/CPU_tb/dut/imm9[6]} -radix decimal} {{/CPU_tb/dut/imm9[5]} -radix decimal} {{/CPU_tb/dut/imm9[4]} -radix decimal} {{/CPU_tb/dut/imm9[3]} -radix decimal} {{/CPU_tb/dut/imm9[2]} -radix decimal} {{/CPU_tb/dut/imm9[1]} -radix decimal} {{/CPU_tb/dut/imm9[0]} -radix decimal}} -subitemconfig {{/CPU_tb/dut/imm9[8]} {-height 15 -radix decimal} {/CPU_tb/dut/imm9[7]} {-height 15 -radix decimal} {/CPU_tb/dut/imm9[6]} {-height 15 -radix decimal} {/CPU_tb/dut/imm9[5]} {-height 15 -radix decimal} {/CPU_tb/dut/imm9[4]} {-height 15 -radix decimal} {/CPU_tb/dut/imm9[3]} {-height 15 -radix decimal} {/CPU_tb/dut/imm9[2]} {-height 15 -radix decimal} {/CPU_tb/dut/imm9[1]} {-height 15 -radix decimal} {/CPU_tb/dut/imm9[0]} {-height 15 -radix decimal}} /CPU_tb/dut/imm9
 add wave -noupdate -radix unsigned /CPU_tb/dut/imm12
@@ -31,25 +33,36 @@ add wave -noupdate -radix unsigned /CPU_tb/dut/imm19
 add wave -noupdate -radix unsigned /CPU_tb/dut/imm26
 add wave -noupdate -radix unsigned /CPU_tb/dut/Da
 add wave -noupdate -radix unsigned /CPU_tb/dut/Db
-add wave -noupdate -radix unsigned /CPU_tb/dut/ALUout
-add wave -noupdate -radix unsigned /CPU_tb/dut/Muxout
-add wave -noupdate -radix unsigned /CPU_tb/dut/LinkMuxOut2
-add wave -noupdate -radix unsigned /CPU_tb/dut/LinkMuxOut1
+add wave -noupdate -radix decimal /CPU_tb/dut/ALUout
+add wave -noupdate -radix decimal /CPU_tb/dut/Muxout
+add wave -noupdate -radix decimal /CPU_tb/dut/LinkMuxOut2
+add wave -noupdate -radix decimal /CPU_tb/dut/LinkMuxOut1
 add wave -noupdate -radix unsigned /CPU_tb/dut/immOUT
 add wave -noupdate -radix unsigned /CPU_tb/dut/imm26SE
 add wave -noupdate -radix unsigned /CPU_tb/dut/imm19SE
 add wave -noupdate -radix unsigned /CPU_tb/dut/imm12SE
 add wave -noupdate -radix unsigned /CPU_tb/dut/imm9SE
 add wave -noupdate -radix unsigned /CPU_tb/dut/Dout
-add wave -noupdate -radix unsigned /CPU_tb/dut/ALUNegative
 add wave -noupdate -radix unsigned /CPU_tb/dut/ALUin2
-add wave -noupdate -radix unsigned /CPU_tb/dut/ALUCarryOut
 add wave -noupdate -radix unsigned /CPU_tb/dut/AddrTarget
 add wave -noupdate -radix unsigned /CPU_tb/dut/Addrout
 add wave -noupdate -radix unsigned /CPU_tb/dut/Addr4
 add wave -noupdate -radix unsigned /CPU_tb/dut/Ab
+add wave -noupdate -divider {reg file}
+add wave -noupdate -radix unsigned /CPU_tb/dut/registerfile/WriteRegister
+add wave -noupdate -radix unsigned /CPU_tb/dut/registerfile/WriteData
+add wave -noupdate -radix unsigned /CPU_tb/dut/registerfile/shifted
+add wave -noupdate -radix unsigned /CPU_tb/dut/registerfile/reset
+add wave -noupdate -radix unsigned /CPU_tb/dut/registerfile/RegWrite
+add wave -noupdate -radix unsigned -childformat {{{/CPU_tb/dut/registerfile/regout[31]} -radix unsigned} {{/CPU_tb/dut/registerfile/regout[30]} -radix unsigned} {{/CPU_tb/dut/registerfile/regout[29]} -radix unsigned} {{/CPU_tb/dut/registerfile/regout[28]} -radix unsigned} {{/CPU_tb/dut/registerfile/regout[27]} -radix unsigned} {{/CPU_tb/dut/registerfile/regout[26]} -radix unsigned} {{/CPU_tb/dut/registerfile/regout[25]} -radix unsigned} {{/CPU_tb/dut/registerfile/regout[24]} -radix unsigned} {{/CPU_tb/dut/registerfile/regout[23]} -radix unsigned} {{/CPU_tb/dut/registerfile/regout[22]} -radix unsigned} {{/CPU_tb/dut/registerfile/regout[21]} -radix unsigned} {{/CPU_tb/dut/registerfile/regout[20]} -radix unsigned} {{/CPU_tb/dut/registerfile/regout[19]} -radix unsigned} {{/CPU_tb/dut/registerfile/regout[18]} -radix unsigned} {{/CPU_tb/dut/registerfile/regout[17]} -radix unsigned} {{/CPU_tb/dut/registerfile/regout[16]} -radix unsigned} {{/CPU_tb/dut/registerfile/regout[15]} -radix unsigned} {{/CPU_tb/dut/registerfile/regout[14]} -radix unsigned} {{/CPU_tb/dut/registerfile/regout[13]} -radix unsigned} {{/CPU_tb/dut/registerfile/regout[12]} -radix unsigned} {{/CPU_tb/dut/registerfile/regout[11]} -radix unsigned} {{/CPU_tb/dut/registerfile/regout[10]} -radix unsigned} {{/CPU_tb/dut/registerfile/regout[9]} -radix unsigned} {{/CPU_tb/dut/registerfile/regout[8]} -radix unsigned} {{/CPU_tb/dut/registerfile/regout[7]} -radix unsigned} {{/CPU_tb/dut/registerfile/regout[6]} -radix unsigned} {{/CPU_tb/dut/registerfile/regout[5]} -radix unsigned} {{/CPU_tb/dut/registerfile/regout[4]} -radix unsigned} {{/CPU_tb/dut/registerfile/regout[3]} -radix unsigned} {{/CPU_tb/dut/registerfile/regout[2]} -radix unsigned} {{/CPU_tb/dut/registerfile/regout[1]} -radix unsigned} {{/CPU_tb/dut/registerfile/regout[0]} -radix unsigned}} -expand -subitemconfig {{/CPU_tb/dut/registerfile/regout[31]} {-height 15 -radix unsigned} {/CPU_tb/dut/registerfile/regout[30]} {-height 15 -radix unsigned} {/CPU_tb/dut/registerfile/regout[29]} {-height 15 -radix unsigned} {/CPU_tb/dut/registerfile/regout[28]} {-height 15 -radix unsigned} {/CPU_tb/dut/registerfile/regout[27]} {-height 15 -radix unsigned} {/CPU_tb/dut/registerfile/regout[26]} {-height 15 -radix unsigned} {/CPU_tb/dut/registerfile/regout[25]} {-height 15 -radix unsigned} {/CPU_tb/dut/registerfile/regout[24]} {-height 15 -radix unsigned} {/CPU_tb/dut/registerfile/regout[23]} {-height 15 -radix unsigned} {/CPU_tb/dut/registerfile/regout[22]} {-height 15 -radix unsigned} {/CPU_tb/dut/registerfile/regout[21]} {-height 15 -radix unsigned} {/CPU_tb/dut/registerfile/regout[20]} {-height 15 -radix unsigned} {/CPU_tb/dut/registerfile/regout[19]} {-height 15 -radix unsigned} {/CPU_tb/dut/registerfile/regout[18]} {-height 15 -radix unsigned} {/CPU_tb/dut/registerfile/regout[17]} {-height 15 -radix unsigned} {/CPU_tb/dut/registerfile/regout[16]} {-height 15 -radix unsigned} {/CPU_tb/dut/registerfile/regout[15]} {-height 15 -radix unsigned} {/CPU_tb/dut/registerfile/regout[14]} {-height 15 -radix unsigned} {/CPU_tb/dut/registerfile/regout[13]} {-height 15 -radix unsigned} {/CPU_tb/dut/registerfile/regout[12]} {-height 15 -radix unsigned} {/CPU_tb/dut/registerfile/regout[11]} {-height 15 -radix unsigned} {/CPU_tb/dut/registerfile/regout[10]} {-height 15 -radix unsigned} {/CPU_tb/dut/registerfile/regout[9]} {-height 15 -radix unsigned} {/CPU_tb/dut/registerfile/regout[8]} {-height 15 -radix unsigned} {/CPU_tb/dut/registerfile/regout[7]} {-height 15 -radix unsigned} {/CPU_tb/dut/registerfile/regout[6]} {-height 15 -radix unsigned} {/CPU_tb/dut/registerfile/regout[5]} {-height 15 -radix unsigned} {/CPU_tb/dut/registerfile/regout[4]} {-height 15 -radix unsigned} {/CPU_tb/dut/registerfile/regout[3]} {-height 15 -radix unsigned} {/CPU_tb/dut/registerfile/regout[2]} {-height 15 -radix unsigned} {/CPU_tb/dut/registerfile/regout[1]} {-height 15 -radix unsigned} {/CPU_tb/dut/registerfile/regout[0]} {-height 15 -radix unsigned}} /CPU_tb/dut/registerfile/regout
+add wave -noupdate /CPU_tb/dut/registerfile/ReadRegister2
+add wave -noupdate /CPU_tb/dut/registerfile/ReadRegister1
+add wave -noupdate /CPU_tb/dut/registerfile/ReadData2
+add wave -noupdate /CPU_tb/dut/registerfile/ReadData1
+add wave -noupdate /CPU_tb/dut/registerfile/decout
+add wave -noupdate /CPU_tb/dut/registerfile/clk
 TreeUpdate [SetDefaultTree]
-WaveRestoreCursors {{Cursor 1} {2438 ps} 0}
+WaveRestoreCursors {{Cursor 1} {45764053 ps} 0}
 quietly wave cursor active 1
 configure wave -namecolwidth 156
 configure wave -valuecolwidth 210
@@ -65,4 +78,4 @@ configure wave -griddelta 40
 configure wave -timeline 0
 configure wave -timelineunits ps
 update
-WaveRestoreZoom {0 ps} {210377 ps}
+WaveRestoreZoom {0 ps} {107196800 ps}

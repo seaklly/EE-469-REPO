@@ -154,7 +154,7 @@ module CPU(clk, reset);
 				Reg2Loc = 0; 
 				MemToReg = 0; 
 				UncondBr = 0; 
-				BrTaken = (storedFlags[1] != storedFlags[3]); 
+				BrTaken = (storedFlags[1] != storedFlags[2]); 
 				RegWrite = 0; 
 				MemWrite = 0; 
 				Link = 0; 
@@ -177,7 +177,7 @@ module CPU(clk, reset);
 				ALUSrc= 0; 
 				RegWrite = 0; 
 				MemWrite = 0; 
-				BrTaken = (Da == 0); 
+				BrTaken = (ALUout == 0); 
 				ALUop = 3'b000; 
 				SType = 0; 
 				Jump = 0; 
@@ -248,7 +248,7 @@ module CPU_tb();
 	logic clk;
 	logic reset;
 	
-	parameter ClockDelay = 5000;
+	parameter ClockDelay = 5000000;
 	
 	CPU dut (.clk(clk), .reset(reset));
 	

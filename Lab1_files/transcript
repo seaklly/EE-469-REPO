@@ -1,8 +1,11 @@
 # Reading pref.tcl
+# Loading project lab 3
+# reading C:/intelFPGA/20.1/modelsim_ase/win32aloem/../modelsim.ini
+# Loading project lab 1
 do runlab.do
 # ** Warning: (vlib-34) Library already exists at "work".
 # Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 12:02:49 on Apr 13,2026
+# Start time: 12:58:11 on May 08,2026
 # vlog -reportprogress 300 ./mux2_1.sv ./mux4_1.sv ./mux8_1.sv ./mux16_1.sv ./mux32_1.sv ./dec2_4.sv ./dec3_8.sv ./dec5_32.sv ./D_FF.sv ./en_D_FF.sv ./readreg.sv ./regfile.sv ./regstim.sv 
 # -- Compiling module mux2_1
 # -- Compiling module mux2_1_testbench
@@ -26,10 +29,10 @@ do runlab.do
 # 	mux2_1_testbench
 # 	mux32_1_testbench
 # 	regstim
-# End time: 12:02:50 on Apr 13,2026, Elapsed time: 0:00:01
+# End time: 12:58:11 on May 08,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 2
 # vsim -voptargs=""+acc"" -t 1ps -lib work regstim 
-# Start time: 12:02:50 on Apr 13,2026
+# Start time: 12:58:11 on May 08,2026
 # Loading sv_std.std
 # Loading work.regstim
 # Loading work.regfile
@@ -56,5 +59,5 @@ do runlab.do
 # ** Note: $stop    : ./regstim.sv(69)
 #    Time: 477500 ns  Iteration: 1  Instance: /regstim
 # Break in Module regstim at ./regstim.sv line 69
-# End time: 12:03:21 on Apr 13,2026, Elapsed time: 0:00:31
-# Errors: 0, Warnings: 1
+# End time: 13:01:00 on May 08,2026, Elapsed time: 0:02:49
+# Errors: 0, Warnings: 4

@@ -22,8 +22,10 @@ module regfile(ReadData1, ReadData2, WriteData, ReadRegister1,
 	end
 	endgenerate
 	// hardcode reg 31 to zero
+	
+	//assign regout[31] = 64'b0;
 
-	readreg zero(.enable(decout[31]), .reset(reset), .clock(clk), .WriteData(64'b0), .out(regout[31]));
+	readreg zero(.enable(1'b1), .reset(reset), .clock(clk), .WriteData(64'b0), .out(regout[31]));
 	
 	// shifted regout
 	logic [63:0][31:0]shifted;
