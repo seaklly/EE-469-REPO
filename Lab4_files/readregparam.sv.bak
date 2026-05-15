@@ -1,0 +1,3 @@
+module readregparam #(parameter size=1)(in, out);
+
+endmodule

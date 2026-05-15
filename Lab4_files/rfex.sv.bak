@@ -1,0 +1,8 @@
+module rfex();
+	input logic[63:0] instruction;
+	input logic enable, reset, clock;
+	output logic[63:0] instrout;
+	
+	readreg instr(enable, reset, clock, instruction, instrout);
+	
+endmodule
