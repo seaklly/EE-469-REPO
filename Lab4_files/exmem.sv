@@ -1,12 +1,23 @@
-module exmem(wbin, memin, aluin, fwdmuxin, Rd, enable, reset, clock, wbout, memout, aluout, muxout, Dout);
-	input logic[63:0] wbin, memin, aluin, fwdmuxin, Rd;
+module exmem(WB_in, WB_out, MEM_in, MEM_out, Rd_in, Rd_out, ALUresult_in, ALUresult_out, Db_in, Db_out, pcplus4_in, pcplus4_out, enable, reset, clock);
+	input logic[63:0] ALUresult_in, Db_in;
+	input logic [4:0] Rd_in;
+	input logic [2:0] WB_in;
+	input logic [1:0] MEM_in;
 	input logic enable, reset, clock;
-	output logic[63:0] wbout, memout, aluout, muxout, Dout;
 	
-	readreg wb(enable, reset, clock, wbin, wbout);
-	readreg mem(enable, reset, clock, memin, memout);
-	readreg alu(enable, reset, clock, aluin, aluout);
-	readreg musx(enable, reset, clock, fwdmuxin, muxout);
-	readregparam #(.size(5)) rd(enable, reset, clock, Rd, Dout);
+	output logic[63:0] ALUresult_out, Db_out;
+	output logic [4:0] Rd_out;
+	output logic [2:0] WB_out;
+	output logic [1:0] MEM_out;
+	
+	readreg db(enable, reset, clock, Db_in, Db_out);
+	
+	readreg alu(enable, reset, clock, ALUresult_in, ALUresult_out);
+
+	readregparam #(.size(5)) rd(enable, reset, clock, Rd_in, Rd_out);
+
+	readregparam #(.size(3)) wb(enable, reset, clock, WB_in, WB_out);
+	
+	readregparam #(.size(2)) mem(enable, reset, clock, MEM_in, MEM_out);
 	
 endmodule

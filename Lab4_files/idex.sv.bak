@@ -1,4 +1,4 @@
-module rfex(muxin, Da, Db, Rn, Rm, Rd, enable, reset, clock, wbout, memout, exout, Aout, Bout, Nout, Mout, Dout);
+module idex(muxin, Da, Db, Rn, Rm, Rd, enable, reset, clock, wbout, memout, exout, Aout, Bout, Nout, Mout, Dout);
 	input logic[63:0] muxin, Da, Db, Rn, Rm, Rd;
 	input logic enable, reset, clock;
 	output logic[63:0] wbout, memout, exout, Aout, Bout, Nout, Mout, Dout;
