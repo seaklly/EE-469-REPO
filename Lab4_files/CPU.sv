@@ -1,5 +1,7 @@
 `timescale 1ps/1ps
 
+// PIPELINED CPU <3 PROGRAMMED BY SEAN-KELLY KLINKAM & SAMANTHA WOMACK
+
 module CPU(clk, reset);
 	
 	// INSTRUCTION
@@ -97,7 +99,6 @@ module CPU(clk, reset);
 	control controlunit(.instruction(IFID_instruction), .Reg2Loc(Reg2Loc), .MemToReg(MemToReg), .ALUSrc(ALUSrc), .RegWrite(RegWrite), .MemWrite(MemWrite), 
 	.MemRead(MemRead), .BrTaken(BrTaken), .UncondBr(UncondBr), .ALUop(ALUop), .IType(IType), .SType(SType), .Jump(Jump), .Link(Link), .storedFlags(storedFlags), .ALUout(ALUouts));
 
-	
 	
 	// PIPELINING AND PIPELINE REGISTERS
 	// WB [MemToReg , Link , RegWrite]
