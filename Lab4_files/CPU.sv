@@ -6,6 +6,7 @@ module CPU(clk, reset);
 	
 	// INSTRUCTION
 	logic [31:0] instruction;
+	logic [31:0] IFID_instruction;
 	
 	input logic clk, reset;
 	
@@ -43,6 +44,21 @@ module CPU(clk, reset);
 	// STORED flags (these update after s type instruction)
 	logic [3:0] storedFlags; // ORDER: [carryout, overflow, negative, zero]
 	
+	
+	// PIPELINING AND PIPELINE REGISTERS
+	// WB [MemToReg , Link , RegWrite]
+	// MEM [MemWrite , MemRead]
+	// EX [Stype, ALUop , ALUSrc, Itype]
+	logic [63:0] IDEX_Da, IDEX_Db, IDEX_imm9SE, IDEX_imm12SE, EXMEM_ALUresult, EXMEM_Db, MEMWB_ALUresult, MEMWB_Dout, IFID_pcplus4,
+	IDEX_pcplus4, EXMEM_pcplus4, MEMWB_pcplus4, IFID_pc, ForwardMuxAout, ForwardMuxBout;
+	logic [4:0] IDEX_Rd, IDEX_Rm, IDEX_Rn, EXMEM_Rd, MEMWB_Rd;
+	logic [2:0] IDEX_WB, EXMEM_WB, MEMWB_WB;
+	logic [5:0] IDEX_EX;
+	logic [1:0] IDEX_MEM, EXMEM_MEM;
+	
+	// FORWARDING
+	logic[1:0] ForwardA, ForwardB;
+	
 	// MAIN MODULES
 	mux2_1_5b mux1(.out(Ab), .i0(Rd), .i1(Rm), .sel(Reg2Loc)); // MUX 1
 	
@@ -58,7 +74,7 @@ module CPU(clk, reset);
 	signExtend #(.size(9)) SE1 (.in(imm9), .out(imm9SE)); // Sign Extender 1
 	signExtend #(.size(12)) SE2 (.in(imm12), .out(imm12SE)); // Sign Extender 2
 	
-	mux2_1_64b muxI(.out(immOUT), .i0(IDEX_imm9SE), .i1(IDEXimm12SE), .sel(IDEX_EX[0])); // MUX I (forgot ab this one lol)
+	mux2_1_64b muxI(.out(immOUT), .i0(IDEX_imm9SE), .i1(IDEX_imm12SE), .sel(IDEX_EX[0])); // MUX I (forgot ab this one lol)
 	
 	alu alu1(.A(ForwardMuxAout), .B(ForwardMuxBout), .cntrl(IDEX_EX[4:2]), .result(ALUout), .negative(ALUNegative), .zero(ALUZero), 
 	.overflow(ALUOverflow), .carry_out(ALUCarryOut)); // ALU
@@ -97,20 +113,11 @@ module CPU(clk, reset);
 	// Changes control signals based on opcode
 	
 	control controlunit(.instruction(IFID_instruction), .Reg2Loc(Reg2Loc), .MemToReg(MemToReg), .ALUSrc(ALUSrc), .RegWrite(RegWrite), .MemWrite(MemWrite), 
-	.MemRead(MemRead), .BrTaken(BrTaken), .UncondBr(UncondBr), .ALUop(ALUop), .IType(IType), .SType(SType), .Jump(Jump), .Link(Link), .storedFlags(storedFlags), .ALUout(ALUouts));
+	.MemRead(MemRead), .BrTaken(BrTaken), .UncondBr(UncondBr), .ALUop(ALUop), .IType(IType), .SType(SType), .Jump(Jump), .Link(Link), .storedFlags(storedFlags), .ALUout(ALUout));
 
 	
-	// PIPELINING AND PIPELINE REGISTERS
-	// WB [MemToReg , Link , RegWrite]
-	// MEM [MemWrite , MemRead]
-	// EX [Stype, ALUop , ALUSrc, Itype]
-	logic [31:0] IFID_instruction;
-	logic [63:0] IDEX_Da, IDEX_Db, IDEX_imm9SE, IDEX_imm12SE, EXMEM_ALUresult, EXMEM_Db, MEMWB_ALUresult, MEMWB_Dout, IFID_pcplus4,
-	IDEX_pcplus4, EXMEM_pcplus4, MEMWB_pcplus4, IFID_pc, ForwardMuxAout, ForwardMuxBout;
-	logic [4:0] IDEX_Rd, IDEX_Rm, IDEX_Rn, EXMEM_Rd, MEMWB_Rd;
-	logic [5:0] IDEX_EX;
-	logic [2:0] IDEX_WB, EXMEM_WB, MEMWB_WB;
-	logic [1:0] IDEX_MEM, EXMEM_MEM;
+	
+	
 	
 	// IFID
 	ifid ifid(.instructionin(instruction), .pcplus4in(pcPlus4), .pcin(pc), .instructionout(IFID_instruction), 
@@ -120,12 +127,12 @@ module CPU(clk, reset);
 	idex idex(.WB_in({MemToReg, Link, RegWrite}), .WB_out(IDEX_WB), .MEM_in({MemWrite, MemRead}), .MEM_out(IDEX_MEM), 
 	.EX_in({SType, ALUop, ALUSrc, IType}), .EX_out(IDEX_EX), .Da_in(Da), .Da_out(IDEX_Da), .Db_in(Db), .Db_out(IDEX_Db), 
 	.imm9SE_in(imm9SE), .imm9SE_out(IDEX_imm9SE), .imm12SE_out(IDEX_imm12SE), .imm12SE_in(imm12SE), .Rd_in(Rd), .Rd_out(IDEX_Rd),
-	.Rm_in(Rm), .Rm_out(IDEX_Rm), .Rn_in(Rn), .Rn_out(IDEX_Rn), .pcplus4_in(IFID_pcplus4), .pcplus4out(IDEX_pcplus4), 
+	.Rm_in(Rm), .Rm_out(IDEX_Rm), .Rn_in(Rn), .Rn_out(IDEX_Rn), .pcplus4_in(IFID_pcplus4), .pcplus4_out(IDEX_pcplus4), 
 	.enable(1'b1), .reset(1'b0), .clock(clk));
 	
 	// EXMEM
 	exmem exmem(.WB_in(IDEX_WB), .WB_out(EXMEM_WB), .MEM_in(IDEX_MEM), .MEM_out(EXMEM_MEM), .Rd_in(IDEX_Rd), .Rd_out(EXMEM_Rd), 
-	.ALUresult_in(ALUout), .ALUresult_out(EXMEM_ALUresult), .Db_in(IDEX_Db), .Db_out(EXMEM_Db), .pcplus4_in(EXMEM_pcplus4), .pcplus4out(EXMEM_pcplus4), 
+	.ALUresult_in(ALUout), .ALUresult_out(EXMEM_ALUresult), .Db_in(IDEX_Db), .Db_out(EXMEM_Db), .pcplus4_in(EXMEM_pcplus4), .pcplus4_out(EXMEM_pcplus4), 
 	.enable(1'b1), .reset(1'b0), .clock(clk));
 	
 	// MEMWB
@@ -133,8 +140,6 @@ module CPU(clk, reset);
 	.ALUresult_out(MEMWB_ALUresult), .D_in(Dout), .D_out(MEMWB_Dout), .pcplus4_in(EXMEM_pcplus4), .pcplus4_out(MEMWB_pcplus4), 
 	.enable(1'b1), .reset(1'b0), .clock(clk));
 	
-	// FORWARDING
-	logic[1:0] ForwardA, ForwardB;
 	
 	forwardingunit fwdunt(.IDEXRnIn(IDEX_Rn), .IDEXRmIn(IDEX_Rm), .EXMEMRd(EXMEM_Rd), .MEMWBRd(MEMWB_Rd), .ForwardA(ForwardA), .ForwardB(ForwardB));
 	
