@@ -41,7 +41,10 @@ module forwardingunit(IDEXRnIn, IDEXRmIn, EXMEMRd, MEMWBRd, ForwardA, ForwardB);
             ExRmMatch: ForwardA = 10;
 				MemRnMatch: ForwardB = 01;
             MemRmMatch: ForwardB = 10;
-				none: ForwardA = 00, ForwardB = 00;
+				none: begin 
+					ForwardA = 00;
+					ForwardB = 00;
+				end
         endcase
     end
 

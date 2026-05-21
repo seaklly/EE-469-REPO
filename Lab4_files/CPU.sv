@@ -106,7 +106,8 @@ module CPU(clk, reset);
 	logic [31:0] IFID_instruction;
 	logic [63:0] IDEX_Da, IDEX_Db, IDEX_imm9SE, IDEX_imm12SE, EXMEM_ALUresult, EXMEM_Db, MEMWB_ALUresult, MEMWB_Dout, IFID_pcplus4,
 	IDEX_pcplus4, EXMEM_pcplus4, MEMWB_pcplus4, IFID_pc, ForwardMuxAout, ForwardMuxBout;
-	logic [4:0] IDEX_Rd, IDEX_Rm, IDEX_Rn, EXMEM_Rd, MEMWB_Rd, IDEX_EX;
+	logic [4:0] IDEX_Rd, IDEX_Rm, IDEX_Rn, EXMEM_Rd, MEMWB_Rd;
+	logic [5:0] IDEX_EX;
 	logic [2:0] IDEX_WB, EXMEM_WB, MEMWB_WB;
 	logic [1:0] IDEX_MEM, EXMEM_MEM;
 	
