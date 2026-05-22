@@ -1,52 +1,17 @@
-module forwardingunit(IDEXRnIn, IDEXRmIn, EXMEMRd, MEMWBRd, ForwardA, ForwardB);
-    input logic[4:0] IDEXRnIn, IDEXRmIn, EXMEMRd, MEMWBRd;
-    output logic[1:0] ForwardA, ForwardB;
+module forwardingunit(IDEXRn, IDEXRm, EXMEMRd, MEMWBRd, MEMWBRegWrite, EXMEMRegWrite, ForwardA, ForwardB, IType);
+    input logic[4:0] IDEXRn, IDEXRm, EXMEMRd, MEMWBRd;
+    output logic [1:0] ForwardA, ForwardB;
+	 input logic MEMWBRegWrite, EXMEMRegWrite, IType;
 
-
-    enum { ExRnMatch, ExRmMatch, MemRnMatch, MemRmMatch, none } ps, ns;
-
-    always_comb begin
-        case (ps)
-            ExRnMatch: if (IDEXRnIn == EXMEMRd) ns = ExRnMatch;
-								else if (IDEXRmIn == EXMEMRd) ns = ExRmMatch;
-								else if (IDEXRnIn == MEMWBRd) ns = MemRnMatch;
-								else if (IDEXRmIn == MEMWBRd) ns = MemRmMatch;
-								else ns = none;
-            ExRmMatch: if (IDEXRnIn == EXMEMRd) ns = ExRnMatch;
-								else if (IDEXRmIn == EXMEMRd) ns = ExRmMatch;
-								else if (IDEXRnIn == MEMWBRd) ns = MemRnMatch;
-								else if (IDEXRmIn == MEMWBRd) ns = MemRmMatch;
-								else ns = none;
-				MemRnMatch: if (IDEXRnIn == EXMEMRd) ns = ExRnMatch;
-								else if (IDEXRmIn == EXMEMRd) ns = ExRmMatch;
-								else if (IDEXRnIn == MEMWBRd) ns = MemRnMatch;
-								else if (IDEXRmIn == MEMWBRd) ns = MemRmMatch;
-								else ns = none;
-            MemRmMatch: if (IDEXRnIn == EXMEMRd) ns = ExRnMatch;
-								else if (IDEXRmIn == EXMEMRd) ns = ExRmMatch;
-								else if (IDEXRnIn == MEMWBRd) ns = MemRnMatch;
-								else if (IDEXRmIn == MEMWBRd) ns = MemRmMatch;
-								else ns = none;
-				none: if (IDEXRnIn == EXMEMRd) ns = ExRnMatch;
-						else if (IDEXRmIn == EXMEMRd) ns = ExRmMatch;
-						else if (IDEXRnIn == MEMWBRd) ns = MemRnMatch;
-						else if (IDEXRmIn == MEMWBRd) ns = MemRmMatch;
-						else ns = none;
-        endcase
-    end
-
-    always_comb begin
-        case (ps)
-				ExRnMatch: ForwardA = 01;
-            ExRmMatch: ForwardA = 10;
-				MemRnMatch: ForwardB = 01;
-            MemRmMatch: ForwardB = 10;
-				none: begin 
-					ForwardA = 00;
-					ForwardB = 00;
-				end
-        endcase
-    end
-
+	always_comb begin
+		if  ((EXMEMRegWrite) && (EXMEMRd != 5'b11111) && (EXMEMRd == IDEXRn)) ForwardA = 2'b10;
+		else if ((MEMWBRegWrite) && (MEMWBRd != 5'b11111) && (MEMWBRd == IDEXRn)) ForwardA = 2'b01;
+		else ForwardA = 2'b00;
+		
+		if  ((EXMEMRegWrite) && (EXMEMRd != 5'b11111) && (EXMEMRd == IDEXRm) && !(IType)) ForwardB = 2'b10;
+		else if ((MEMWBRegWrite) && (MEMWBRd != 5'b11111) && (MEMWBRd == IDEXRm) && !(IType)) ForwardB = 2'b01;
+		else ForwardB = 2'b00;
+	end
+	 
 
 endmodule

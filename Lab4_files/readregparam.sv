@@ -1,7 +1,7 @@
 module readregparam #(parameter size=1)(enable, reset, clock, WriteData, out);
 	input logic enable, reset, clock;
 	input logic[(size-1):0] WriteData;
-	output logic[63:0] out;
+	output logic[size-1:0] out;
 	
 	generate 
 	genvar i;

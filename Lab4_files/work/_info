@@ -11,7 +11,7 @@ cModel Technology
 dC:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab2_files
 valu
 Z0 DXx6 sv_std 3 std 0 22 AD7iAPLo6nTIKk<N0eo=D3
-Z1 !s110 1779400800
+Z1 !s110 1779415218
 !i10b 1
 !s100 j@PRQ:NPL7IZ5ck^XZDB>2
 IVo6RFEgDMh?NMR@X@TP6a3
@@ -27,7 +27,7 @@ Z5 OV;L;10.5b;63
 r1
 !s85 0
 31
-Z6 !s108 1779400799.000000
+Z6 !s108 1779415218.000000
 Z7 !s107 zeroflag.sv|xorBitwise.sv|signExtend.sv|regstim.sv|regfile.sv|readregparam.sv|readreg.sv|programCounter.sv|orBitwise.sv|mux8_1_64b.sv|mux8_1.sv|mux4_1_64b.sv|mux4_1.sv|mux32_1.sv|mux2_1_64b.sv|mux2_1_5b.sv|mux2_1.sv|mux16_1.sv|memwb.sv|math.sv|lsl2.sv|instructmem.sv|ifid.sv|idex.sv|hdu.sv|fullAdder.sv|forwardingunit.sv|flipBits.sv|flagStorage.sv|exmem.sv|en_D_FF.sv|dec5_32.sv|dec3_8.sv|dec2_4.sv|datamem.sv|control.sv|andBitwise.sv|alustim.sv|alu.sv|D_FF.sv|CPU.sv|
 Z8 !s90 -reportprogress|300|CPU.sv|D_FF.sv|alu.sv|alustim.sv|andBitwise.sv|control.sv|datamem.sv|dec2_4.sv|dec3_8.sv|dec5_32.sv|en_D_FF.sv|exmem.sv|flagStorage.sv|flipBits.sv|forwardingunit.sv|fullAdder.sv|hdu.sv|idex.sv|ifid.sv|instructmem.sv|lsl2.sv|math.sv|memwb.sv|mux16_1.sv|mux2_1.sv|mux2_1_5b.sv|mux2_1_64b.sv|mux32_1.sv|mux4_1.sv|mux4_1_64b.sv|mux8_1.sv|mux8_1_64b.sv|orBitwise.sv|programCounter.sv|readreg.sv|readregparam.sv|regfile.sv|regstim.sv|signExtend.sv|xorBitwise.sv|zeroflag.sv|
 !i113 1
@@ -106,13 +106,13 @@ vCPU
 R0
 R1
 !i10b 1
-!s100 P0Q<l3cUg8YXE3OAbj5eF2
-Imo4=S<LXINYn3P]c^a8OT2
+!s100 IoIEkBgfVeJNmZ_ZRJGR41
+I=Z=kD5I8]V92j<;e7XO>b1
 R2
 Z11 !s105 CPU_sv_unit
 S1
 R3
-Z12 w1779400783
+Z12 w1779414920
 Z13 8CPU.sv
 Z14 FCPU.sv
 L0 5
@@ -130,8 +130,8 @@ vCPU_tb
 R0
 R1
 !i10b 1
-!s100 Tdhf=A0h2=CMi[@;`l2Gz0
-Ig^41SXRd:?B[=d]>`?joN3
+!s100 MSegF87cW=IO54lBVmBGS3
+I`G2U;hH9;U0nLkT0EKD;;1
 R2
 R11
 S1
@@ -139,7 +139,7 @@ R3
 R12
 R13
 R14
-L0 152
+L0 153
 R5
 r1
 !s85 0
@@ -388,13 +388,13 @@ vforwardingunit
 R0
 R1
 !i10b 1
-!s100 KlWA>7K`9?lPk;fi9c`o`0
-I:_aEZij4c]YaGELFMJHaC0
+!s100 OMomLC?`nmm=C4GRmJ[_W0
+I10Wm>@7DMk5Ph^f>9J^Il3
 R2
 !s105 forwardingunit_sv_unit
 S1
 R3
-R20
+w1779415212
 8forwardingunit.sv
 Fforwardingunit.sv
 L0 1
@@ -755,17 +755,17 @@ R8
 R9
 vmux32_1
 R0
-R1
+Z32 !s110 1779415219
 !i10b 1
 !s100 QA>D_M<Ro@iEXH4::<zCC2
 IHHLTd5E;BO:Y^c^98MPOf1
 R2
-Z32 !s105 mux32_1_sv_unit
+Z33 !s105 mux32_1_sv_unit
 S1
 R3
 R25
-Z33 8mux32_1.sv
-Z34 Fmux32_1.sv
+Z34 8mux32_1.sv
+Z35 Fmux32_1.sv
 L0 3
 R5
 r1
@@ -778,17 +778,17 @@ R8
 R9
 vmux32_1_testbench
 R0
-R1
+R32
 !i10b 1
 !s100 eSMYJ:WQPeSFgM=o^AlWk1
 IVF[V[Cg=F;fJ>aX`Y>J7o3
 R2
-R32
+R33
 S1
 R3
 R25
-R33
 R34
+R35
 L0 16
 R5
 r1
@@ -801,7 +801,7 @@ R8
 R9
 vmux4_1
 R0
-R1
+R32
 !i10b 1
 !s100 jG;D]_:VMl_Cj:@WSOUb@3
 IYWoa7E@IZ2mMniXM;n[2b3
@@ -824,7 +824,7 @@ R8
 R9
 vmux4_1_64b
 R0
-R1
+R32
 !i10b 1
 !s100 Ua[2NPd<YfmFo9_Gj8^So2
 IZMOKPWGi`Y[B8aCCINN2X0
@@ -847,7 +847,7 @@ R8
 R9
 vmux8_1
 R0
-R1
+R32
 !i10b 1
 !s100 0f;0jP;CKSfkJDf<o1eNV3
 IS`=750OnZm4>iaOlVE9T50
@@ -870,7 +870,7 @@ R8
 R9
 vmux8_1_64b
 R0
-R1
+R32
 !i10b 1
 !s100 3R<Y9?i?JI3Y7=1neU7=a1
 If449<0IMFzC>XG;Zg;o;A1
@@ -893,7 +893,7 @@ R8
 R9
 vorBitwise
 R0
-R1
+R32
 !i10b 1
 !s100 nc?@cIN4A><WWh9`clf383
 IoRNOo`<cg`JNd`XlGBXW<1
@@ -917,7 +917,7 @@ R9
 nor@bitwise
 vprogramCounter
 R0
-R1
+R32
 !i10b 1
 !s100 1<Oe[m4DmY5MlDL5R?fgn1
 I^E<@XIz07]m85ec?fl>SP1
@@ -941,7 +941,7 @@ R9
 nprogram@counter
 vreadreg
 R0
-R1
+R32
 !i10b 1
 !s100 ?^lo24:Z77Jf]`@Z0<Bc^0
 IFVh`TQ4Ak<L>1]=[>Dhc51
@@ -964,15 +964,15 @@ R8
 R9
 vreadregparam
 R0
-R1
+R32
 !i10b 1
-!s100 3kV`CA5fMV9:e2mef_f462
-IVJW=SD@>eLU=Scnf4lkeQ3
+!s100 iZ]G`=]Bga5m805mOa:J@3
+IGng8z9B?@6bn2G@I?VciK0
 R2
 !s105 readregparam_sv_unit
 S1
 R3
-w1778875820
+w1779406719
 8readregparam.sv
 Freadregparam.sv
 L0 1
@@ -987,7 +987,7 @@ R8
 R9
 vregfile
 R0
-R1
+R32
 !i10b 1
 !s100 c^4J:>l0VYh`eDZjiRe@a1
 IGNj7SHJbiS3Co4ikL>YH=0
@@ -1010,7 +1010,7 @@ R8
 R9
 vregstim
 R0
-R1
+R32
 !i10b 1
 !s100 m[l>7zYA6o2D5_K6lagTW3
 I18UjD8d;;>2=f7hE>W`812
@@ -1079,7 +1079,7 @@ R8
 R9
 vsignExtend
 R0
-R1
+R32
 !i10b 1
 !s100 >lf7>zDEk`z]F<T6c2Sbl0
 I3AEaTk9H9c@zlod[9>1e80
@@ -1103,7 +1103,7 @@ R9
 nsign@extend
 vxorBitwise
 R0
-R1
+R32
 !i10b 1
 !s100 Fda=mzSQ=4BziY1jDHXD31
 I7TT7g4M>Gi0dWD_=_E2hW3
@@ -1111,7 +1111,7 @@ R2
 !s105 xorBitwise_sv_unit
 S1
 R3
-Z35 w1778524522
+Z36 w1778524522
 8xorBitwise.sv
 FxorBitwise.sv
 L0 2
@@ -1127,7 +1127,7 @@ R9
 nxor@bitwise
 vzeroflag
 R0
-R1
+R32
 !i10b 1
 !s100 G>Z7Oe^CggDb1N>AoTIGm2
 IHi7P6LVRQnc=ggk1JJ_6Y3
@@ -1135,7 +1135,7 @@ R2
 !s105 zeroflag_sv_unit
 S1
 R3
-R35
+R36
 8zeroflag.sv
 Fzeroflag.sv
 L0 2

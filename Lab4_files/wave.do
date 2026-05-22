@@ -3,6 +3,7 @@ quietly WaveActivateNextPane {} 0
 add wave -noupdate -radix unsigned /CPU_tb/dut/reset
 add wave -noupdate -radix unsigned /CPU_tb/dut/clk
 add wave -noupdate -radix binary /CPU_tb/dut/instruction
+add wave -noupdate /CPU_tb/dut/IFID_instruction
 add wave -noupdate -radix unsigned /CPU_tb/dut/pc
 add wave -noupdate -radix unsigned /CPU_tb/dut/pcPlus4
 add wave -noupdate -radix unsigned /CPU_tb/dut/nextpc
@@ -72,8 +73,44 @@ add wave -noupdate /CPU_tb/dut/datamemory/read_data
 add wave -noupdate /CPU_tb/dut/datamemory/aligned_address
 add wave -noupdate /CPU_tb/dut/datamemory/i
 add wave -noupdate /CPU_tb/dut/datamemory/j
+add wave -noupdate -divider FORWARDING
+add wave -noupdate -radix decimal /CPU_tb/dut/ForwardMuxAout
+add wave -noupdate -radix decimal /CPU_tb/dut/ForwardMuxBout
+add wave -noupdate /CPU_tb/dut/ForwardA
+add wave -noupdate /CPU_tb/dut/ForwardB
+add wave -noupdate -radix decimal /CPU_tb/dut/Muxout
+add wave -noupdate -radix decimal /CPU_tb/dut/EXMEM_ALUresult
+add wave -noupdate -divider memwb
+add wave -noupdate /CPU_tb/dut/MEMWB_WB
+add wave -noupdate /CPU_tb/dut/MEMWB_Rd
+add wave -noupdate /CPU_tb/dut/MEMWB_pcplus4
+add wave -noupdate /CPU_tb/dut/MEMWB_Dout
+add wave -noupdate -radix unsigned /CPU_tb/dut/MEMWB_ALUresult
+add wave -noupdate -divider exmem
+add wave -noupdate /CPU_tb/dut/EXMEM_WB
+add wave -noupdate /CPU_tb/dut/EXMEM_Rd
+add wave -noupdate /CPU_tb/dut/EXMEM_pcplus4
+add wave -noupdate /CPU_tb/dut/EXMEM_MEM
+add wave -noupdate /CPU_tb/dut/EXMEM_Db
+add wave -noupdate -radix unsigned /CPU_tb/dut/EXMEM_ALUresult
+add wave -noupdate -divider idex
+add wave -noupdate /CPU_tb/dut/IDEX_WB
+add wave -noupdate /CPU_tb/dut/IDEX_Rn
+add wave -noupdate /CPU_tb/dut/IDEX_Rm
+add wave -noupdate /CPU_tb/dut/IDEX_Rd
+add wave -noupdate /CPU_tb/dut/IDEX_pcplus4
+add wave -noupdate /CPU_tb/dut/IDEX_MEM
+add wave -noupdate /CPU_tb/dut/IDEX_imm12SE
+add wave -noupdate /CPU_tb/dut/IDEX_imm9SE
+add wave -noupdate /CPU_tb/dut/IDEX_EX
+add wave -noupdate /CPU_tb/dut/IDEX_Db
+add wave -noupdate -radix unsigned /CPU_tb/dut/IDEX_Da
+add wave -noupdate -divider ifid
+add wave -noupdate /CPU_tb/dut/IFID_pcplus4
+add wave -noupdate /CPU_tb/dut/IFID_pc
+add wave -noupdate /CPU_tb/dut/IFID_instruction
 TreeUpdate [SetDefaultTree]
-WaveRestoreCursors {{Cursor 1} {67833982 ps} 0}
+WaveRestoreCursors {{Cursor 1} {20957389 ps} 0}
 quietly wave cursor active 1
 configure wave -namecolwidth 156
 configure wave -valuecolwidth 210

@@ -1,5 +1,5 @@
 Analysis & Synthesis report for DE1_SoC
-Thu May 21 14:51:38 2026
+Thu May 21 19:04:55 2026
 Quartus Prime Version 17.0.0 Build 595 04/25/2017 SJ Lite Edition
 
 
@@ -38,7 +38,7 @@ agreement for further details.
 +---------------------------------------------------------------------------+
 ; Analysis & Synthesis Summary                                              ;
 +-----------------------------+---------------------------------------------+
-; Analysis & Synthesis Status ; Failed - Thu May 21 14:51:38 2026           ;
+; Analysis & Synthesis Status ; Failed - Thu May 21 19:04:55 2026           ;
 ; Quartus Prime Version       ; 17.0.0 Build 595 04/25/2017 SJ Lite Edition ;
 ; Revision Name               ; DE1_SoC                                     ;
 ; Top-level Entity Name       ; CPU                                         ;
@@ -162,7 +162,7 @@ agreement for further details.
 Info: *******************************************************************
 Info: Running Quartus Prime Analysis & Synthesis
     Info: Version 17.0.0 Build 595 04/25/2017 SJ Lite Edition
-    Info: Processing started: Thu May 21 14:51:31 2026
+    Info: Processing started: Thu May 21 19:04:47 2026
 Info: Command: quartus_map --read_settings_files=on --write_settings_files=off DE1_SoC -c DE1_SoC
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
 Info (20030): Parallel compilation is enabled and will use 16 of the 20 processors detected
@@ -179,7 +179,7 @@ Info (12021): Found 2 design units, including 2 entities, in source file datamem
     Info (12023): Found entity 2: datamem_testbench File: U:/ee469/EE-469-REPO/Lab4_files/datamem.sv Line: 71
 Info (12021): Found 2 design units, including 2 entities, in source file cpu.sv
     Info (12023): Found entity 1: CPU File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 5
-    Info (12023): Found entity 2: CPU_tb File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 152
+    Info (12023): Found entity 2: CPU_tb File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 153
 Info (12021): Found 1 design units, including 1 entities, in source file signextend.sv
     Info (12023): Found entity 1: signExtend File: U:/ee469/EE-469-REPO/Lab4_files/signExtend.sv Line: 2
 Info (12021): Found 1 design units, including 1 entities, in source file programcounter.sv
@@ -212,9 +212,6 @@ Info (12021): Found 1 design units, including 1 entities, in source file ifid.sv
     Info (12023): Found entity 1: ifid File: U:/ee469/EE-469-REPO/Lab4_files/ifid.sv Line: 1
 Info (12021): Found 1 design units, including 1 entities, in source file idex.sv
     Info (12023): Found entity 1: idex File: U:/ee469/EE-469-REPO/Lab4_files/idex.sv Line: 1
-Warning (10236): Verilog HDL Implicit Net warning at CPU.sv(77): created implicit net for "IDEXimm12SE" File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 77
-Warning (10236): Verilog HDL Implicit Net warning at CPU.sv(116): created implicit net for "ALUouts" File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 116
-Warning (10236): Verilog HDL Implicit Net warning at CPU.sv(124): created implicit net for "clock" File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 124
 Info (12127): Elaborating entity "CPU" for the top level hierarchy
 Info (12128): Elaborating entity "mux2_1_5b" for hierarchy "mux2_1_5b:mux1" File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 63
 Warning (12125): Using design file mux2_1_64b.sv, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
@@ -293,11 +290,11 @@ Error (10170): Verilog HDL syntax error at test01_AddiB.arm(25) near text: _. Ch
 Info (10648): Verilog HDL Display System Task info at instructmem.sv(48): Running benchmark:  File: U:/ee469/EE-469-REPO/Lab4_files/instructmem.sv Line: 48
 Error (12152): Can't elaborate user hierarchy "instructmem:instrmem" File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 93
 Info (144001): Generated suppressed messages file U:/ee469/EE-469-REPO/Lab4_files/DE1_SoC.map.smsg
-Error: Quartus Prime Analysis & Synthesis was unsuccessful. 2 errors, 26 warnings
-    Error: Peak virtual memory: 4910 megabytes
-    Error: Processing ended: Thu May 21 14:51:39 2026
-    Error: Elapsed time: 00:00:08
-    Error: Total CPU time (on all processors): 00:00:13
+Error: Quartus Prime Analysis & Synthesis was unsuccessful. 2 errors, 23 warnings
+    Error: Peak virtual memory: 4906 megabytes
+    Error: Processing ended: Thu May 21 19:04:56 2026
+    Error: Elapsed time: 00:00:09
+    Error: Total CPU time (on all processors): 00:00:12
 
 
 +------------------------------------------+

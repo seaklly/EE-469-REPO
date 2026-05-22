@@ -120,28 +120,29 @@ module CPU(clk, reset);
 	
 	
 	// IFID
-	ifid ifid(.instructionin(instruction), .pcplus4in(pcPlus4), .pcin(pc), .instructionout(IFID_instruction), 
-	.pcplus4out(IFID_pcplus4), .pcout(IFID_pc), .enable(1'b1), .reset(1'b0), .clock(clock));
+	ifid ifidreg(.instructionin(instruction), .pcplus4in(pcPlus4), .pcin(pc), .instructionout(IFID_instruction), 
+	.pcplus4out(IFID_pcplus4), .pcout(IFID_pc), .enable(1'b1), .reset(1'b0), .clock(clk));
 	
 	// IDEX
-	idex idex(.WB_in({MemToReg, Link, RegWrite}), .WB_out(IDEX_WB), .MEM_in({MemWrite, MemRead}), .MEM_out(IDEX_MEM), 
+	idex idexreg(.WB_in({MemToReg, Link, RegWrite}), .WB_out(IDEX_WB), .MEM_in({MemWrite, MemRead}), .MEM_out(IDEX_MEM), 
 	.EX_in({SType, ALUop, ALUSrc, IType}), .EX_out(IDEX_EX), .Da_in(Da), .Da_out(IDEX_Da), .Db_in(Db), .Db_out(IDEX_Db), 
 	.imm9SE_in(imm9SE), .imm9SE_out(IDEX_imm9SE), .imm12SE_out(IDEX_imm12SE), .imm12SE_in(imm12SE), .Rd_in(Rd), .Rd_out(IDEX_Rd),
 	.Rm_in(Rm), .Rm_out(IDEX_Rm), .Rn_in(Rn), .Rn_out(IDEX_Rn), .pcplus4_in(IFID_pcplus4), .pcplus4_out(IDEX_pcplus4), 
 	.enable(1'b1), .reset(1'b0), .clock(clk));
 	
 	// EXMEM
-	exmem exmem(.WB_in(IDEX_WB), .WB_out(EXMEM_WB), .MEM_in(IDEX_MEM), .MEM_out(EXMEM_MEM), .Rd_in(IDEX_Rd), .Rd_out(EXMEM_Rd), 
-	.ALUresult_in(ALUout), .ALUresult_out(EXMEM_ALUresult), .Db_in(IDEX_Db), .Db_out(EXMEM_Db), .pcplus4_in(EXMEM_pcplus4), .pcplus4_out(EXMEM_pcplus4), 
+	exmem exmemreg(.WB_in(IDEX_WB), .WB_out(EXMEM_WB), .MEM_in(IDEX_MEM), .MEM_out(EXMEM_MEM), .Rd_in(IDEX_Rd), .Rd_out(EXMEM_Rd), 
+	.ALUresult_in(ALUout), .ALUresult_out(EXMEM_ALUresult), .Db_in(IDEX_Db), .Db_out(EXMEM_Db), .pcplus4_in(IDEX_pcplus4), .pcplus4_out(EXMEM_pcplus4), 
 	.enable(1'b1), .reset(1'b0), .clock(clk));
 	
 	// MEMWB
-	memwb memwb(.WB_in(EXMEM_WB), .WB_out(MEMWB_WB), .Rd_in(EXMEM_Rd), .Rd_out(MEMWB_Rd), .ALUresult_in(EXMEM_ALUresult), 
+	memwb memwbreg(.WB_in(EXMEM_WB), .WB_out(MEMWB_WB), .Rd_in(EXMEM_Rd), .Rd_out(MEMWB_Rd), .ALUresult_in(EXMEM_ALUresult), 
 	.ALUresult_out(MEMWB_ALUresult), .D_in(Dout), .D_out(MEMWB_Dout), .pcplus4_in(EXMEM_pcplus4), .pcplus4_out(MEMWB_pcplus4), 
 	.enable(1'b1), .reset(1'b0), .clock(clk));
 	
-	
-	forwardingunit fwdunt(.IDEXRnIn(IDEX_Rn), .IDEXRmIn(IDEX_Rm), .EXMEMRd(EXMEM_Rd), .MEMWBRd(MEMWB_Rd), .ForwardA(ForwardA), .ForwardB(ForwardB));
+	// FORWARDING UNIT
+	forwardingunit fwdunt(.IDEXRn(IDEX_Rn), .IDEXRm(IDEX_Rm), .EXMEMRd(EXMEM_Rd), .MEMWBRd(MEMWB_Rd), 
+	.MEMWBRegWrite(MEMWB_WB[0]), .EXMEMRegWrite(EXMEM_WB[0]), .ForwardA(ForwardA), .ForwardB(ForwardB), .IType(IDEX_EX[0]));
 	
 	// FORWARD MUXES
 	mux4_1_64b A(.out(ForwardMuxAout), .i00(IDEX_Da), .i01(Muxout), .i10(EXMEM_ALUresult), .i11(64'b0), .sel0(ForwardA[0]), .sel1(ForwardA[1]));
