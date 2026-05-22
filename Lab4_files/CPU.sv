@@ -113,7 +113,8 @@ module CPU(clk, reset);
 	// Changes control signals based on opcode
 	
 	control controlunit(.instruction(IFID_instruction), .Reg2Loc(Reg2Loc), .MemToReg(MemToReg), .ALUSrc(ALUSrc), .RegWrite(RegWrite), .MemWrite(MemWrite), 
-	.MemRead(MemRead), .BrTaken(BrTaken), .UncondBr(UncondBr), .ALUop(ALUop), .IType(IType), .SType(SType), .Jump(Jump), .Link(Link), .storedFlags(storedFlags), .ALUout(ALUout));
+	.MemRead(MemRead), .BrTaken(BrTaken), .UncondBr(UncondBr), .ALUop(ALUop), .IType(IType), .SType(SType), .Jump(Jump), .Link(Link), .storedFlags(storedFlags), .ALUout(ALUout), 
+	.aluNeg(ALUNegative), .aluOverflow(ALUOverflow), .aluZero(ALUZero), .Db(Db));
 
 	
 	

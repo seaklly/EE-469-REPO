@@ -10,11 +10,12 @@ Info (10281): Verilog HDL Declaration information at regfile.sv(51): object "l" 
 Info (10281): Verilog HDL Declaration information at flagStorage.sv(8): object "i" differs only in case from object "I" in the same scope File: U:/ee469/EE-469-REPO/Lab4_files/flagStorage.sv Line: 8
 Info (10281): Verilog HDL Declaration information at mux2_1_5b.sv(13): object "i" differs only in case from object "I" in the same scope File: U:/ee469/EE-469-REPO/Lab4_files/mux2_1_5b.sv Line: 13
 Info (10281): Verilog HDL Declaration information at readregparam.sv(7): object "i" differs only in case from object "I" in the same scope File: U:/ee469/EE-469-REPO/Lab4_files/readregparam.sv Line: 7
+Info (10281): Verilog HDL Declaration information at readreg_negedge.sv(9): object "i" differs only in case from object "I" in the same scope File: U:/ee469/EE-469-REPO/Lab4_files/readreg_negedge.sv Line: 9
 Info (10281): Verilog HDL Declaration information at mux2_1_64b.sv(13): object "i" differs only in case from object "I" in the same scope File: U:/ee469/EE-469-REPO/Lab4_files/mux2_1_64b.sv Line: 13
-Info (10281): Verilog HDL Declaration information at readreg.sv(9): object "i" differs only in case from object "I" in the same scope File: U:/ee469/EE-469-REPO/Lab4_files/readreg.sv Line: 9
 Info (10281): Verilog HDL Declaration information at flipbits.sv(7): object "i" differs only in case from object "I" in the same scope File: U:/ee469/EE-469-REPO/Lab4_files/flipbits.sv Line: 7
 Info (10281): Verilog HDL Declaration information at flipbits.sv(17): object "j" differs only in case from object "J" in the same scope File: U:/ee469/EE-469-REPO/Lab4_files/flipbits.sv Line: 17
 Info (10281): Verilog HDL Declaration information at andbitwise.sv(6): object "i" differs only in case from object "I" in the same scope File: U:/ee469/EE-469-REPO/Lab4_files/andbitwise.sv Line: 6
 Info (10281): Verilog HDL Declaration information at orbitwise.sv(6): object "i" differs only in case from object "I" in the same scope File: U:/ee469/EE-469-REPO/Lab4_files/orbitwise.sv Line: 6
 Info (10281): Verilog HDL Declaration information at xorbitwise.sv(6): object "i" differs only in case from object "I" in the same scope File: U:/ee469/EE-469-REPO/Lab4_files/xorbitwise.sv Line: 6
 Info (10281): Verilog HDL Declaration information at zeroflag.sv(9): object "i" differs only in case from object "I" in the same scope File: U:/ee469/EE-469-REPO/Lab4_files/zeroflag.sv Line: 9
+Info (10281): Verilog HDL Declaration information at readreg.sv(9): object "i" differs only in case from object "I" in the same scope File: U:/ee469/EE-469-REPO/Lab4_files/readreg.sv Line: 9
