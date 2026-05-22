@@ -1,10 +1,14 @@
 # Reading pref.tcl
 # Loading project lab 3
+# reading C:/intelFPGA/20.1/modelsim_ase/win32aloem/../modelsim.ini
+# Loading project lab4
+# reading C:/intelFPGA/20.1/modelsim_ase/win32aloem/../modelsim.ini
+# Loading project lab4
 do runlab.do
 # ** Warning: (vlib-34) Library already exists at "work".
 # Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 16:00:22 on May 08,2026
-# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv control.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
+# Start time: 20:27:36 on May 21,2026
+# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv control.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv exmem.sv flagStorage.sv flipBits.sv forwardingunit.sv fullAdder.sv hdu.sv idex.sv ifid.sv instructmem.sv lsl2.sv math.sv memwb.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv readregparam.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
 # -- Compiling module CPU
 # -- Compiling module CPU_tb
 # -- Compiling module D_FF
@@ -18,9 +22,14 @@ do runlab.do
 # -- Compiling module dec3_8
 # -- Compiling module dec5_32
 # -- Compiling module en_D_FF
+# -- Compiling module exmem
 # -- Compiling module flagStorage
 # -- Compiling module flipBits
+# -- Compiling module forwardingunit
 # -- Compiling module fullAdder
+# -- Compiling module hdu
+# -- Compiling module idex
+# -- Compiling module ifid
 # -- Compiling module instructmem
 # -- Compiling module instructmem_testbench
 # -- Compiling module lsl2
@@ -28,6 +37,7 @@ do runlab.do
 # -- Compiling module shifter
 # -- Compiling module shifter_testbench
 # -- Compiling module mult_testbench
+# -- Compiling module memwb
 # -- Compiling module mux16_1
 # -- Compiling module mux2_1
 # -- Compiling module mux2_1_testbench
@@ -42,6 +52,7 @@ do runlab.do
 # -- Compiling module orBitwise
 # -- Compiling module programCounter
 # -- Compiling module readreg
+# -- Compiling module readregparam
 # -- Compiling module regfile
 # -- Compiling module regstim
 # -- Compiling module signExtend
@@ -52,16 +63,17 @@ do runlab.do
 # 	CPU_tb
 # 	alustim
 # 	datamem_testbench
+# 	hdu
 # 	instructmem_testbench
 # 	shifter_testbench
 # 	mult_testbench
 # 	mux2_1_testbench
 # 	mux32_1_testbench
 # 	regstim
-# End time: 16:00:22 on May 08,2026, Elapsed time: 0:00:00
+# End time: 20:27:36 on May 21,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # vsim -voptargs=""+acc"" -t 1ps -lib work CPU_tb 
-# Start time: 16:00:23 on May 08,2026
+# Start time: 20:27:37 on May 21,2026
 # Loading sv_std.std
 # Loading work.CPU_tb
 # Loading work.CPU
@@ -88,6 +100,12 @@ do runlab.do
 # Loading work.instructmem
 # Loading work.lsl2
 # Loading work.control
+# Loading work.ifid
+# Loading work.readregparam
+# Loading work.idex
+# Loading work.exmem
+# Loading work.memwb
+# Loading work.forwardingunit
 # Loading work.en_D_FF
 # Loading work.mux2_1
 # Loading work.D_FF
@@ -95,1222 +113,1400 @@ do runlab.do
 # Loading work.mux16_1
 # Loading work.mux8_1
 # Loading work.mux4_1
-# ** Warning: Design size of 12959 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
+# ** Warning: Design size of 15721 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
 # This may because you are loading cell libraries which are not recommended with
 # the ModelSim - Intel FPGA Edition. Expect performance to be adversely affected.
-# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
-#           File in use by: SeanK  Hostname: SKLINKAM  ProcessID: 18944
-#           Attempting to use alternate WLF file "./wlfti8m6ts".
-# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
-#           Using alternate file: ./wlfti8m6ts
-# .main_pane.wave.interior.cs.body.pw.wf
-# .main_pane.structure.interior.cs.body.struct
-# .main_pane.objects.interior.cs.body.tree
-# Running benchmark: benchmarks/test05_Blt.arm
-# ** Note: $stop    : CPU.sv(119)
-#    Time: 252500 ns  Iteration: 1  Instance: /CPU_tb
-# Break in Module CPU_tb at CPU.sv line 119
-do runlab.do
-# ** Warning: (vlib-34) Library already exists at "work".
-# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 16:01:02 on May 08,2026
-# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv control.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
-# -- Compiling module CPU
-# -- Compiling module CPU_tb
-# -- Compiling module D_FF
-# -- Compiling module alu
-# -- Compiling module alustim
-# -- Compiling module andBitwise
-# -- Compiling module control
-# -- Compiling module datamem
-# -- Compiling module datamem_testbench
-# -- Compiling module dec2_4
-# -- Compiling module dec3_8
-# -- Compiling module dec5_32
-# -- Compiling module en_D_FF
-# -- Compiling module flagStorage
-# -- Compiling module flipBits
-# -- Compiling module fullAdder
-# -- Compiling module instructmem
-# -- Compiling module instructmem_testbench
-# -- Compiling module lsl2
-# -- Compiling module mult
-# -- Compiling module shifter
-# -- Compiling module shifter_testbench
-# -- Compiling module mult_testbench
-# -- Compiling module mux16_1
-# -- Compiling module mux2_1
-# -- Compiling module mux2_1_testbench
-# -- Compiling module mux2_1_5b
-# -- Compiling module mux2_1_64b
-# -- Compiling module mux32_1
-# -- Compiling module mux32_1_testbench
-# -- Compiling module mux4_1
-# -- Compiling module mux4_1_64b
-# -- Compiling module mux8_1
-# -- Compiling module mux8_1_64b
-# -- Compiling module orBitwise
-# -- Compiling module programCounter
-# -- Compiling module readreg
-# -- Compiling module regfile
-# -- Compiling module regstim
-# -- Compiling module signExtend
-# -- Compiling module xorBitwise
-# -- Compiling module zeroflag
-# 
-# Top level modules:
-# 	CPU_tb
-# 	alustim
-# 	datamem_testbench
-# 	instructmem_testbench
-# 	shifter_testbench
-# 	mult_testbench
-# 	mux2_1_testbench
-# 	mux32_1_testbench
-# 	regstim
-# End time: 16:01:02 on May 08,2026, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# End time: 16:01:05 on May 08,2026, Elapsed time: 0:00:42
+# ** War# End time: 20:33:45 on May 21,2026, Elapsed time: 0:10:01
 # Errors: 0, Warnings: 4
-# vsim -voptargs=""+acc"" -t 1ps -lib work CPU_tb 
-# Start time: 16:01:05 on May 08,2026
-# Loading sv_std.std
-# Loading work.CPU_tb
-# Loading work.CPU
-# Loading work.mux2_1_5b
-# Loading work.mux2_1_64b
-# Loading work.regfile
-# Loading work.dec5_32
-# Loading work.dec2_4
-# Loading work.dec3_8
-# Loading work.readreg
-# Loading work.signExtend
-# Loading work.alu
-# Loading work.fullAdder
-# Loading work.flipBits
-# Loading work.andBitwise
-# Loading work.orBitwise
-# Loading work.xorBitwise
-# Loading work.mux8_1_64b
-# Loading work.mux4_1_64b
-# Loading work.zeroflag
-# Loading work.flagStorage
-# Loading work.datamem
-# Loading work.programCounter
-# Loading work.instructmem
-# Loading work.lsl2
-# Loading work.control
-# Loading work.en_D_FF
-# Loading work.mux2_1
-# Loading work.D_FF
-# Loading work.mux32_1
-# Loading work.mux16_1
-# Loading work.mux8_1
-# Loading work.mux4_1
-# ** Warning: Design size of 12959 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
-# This may because you are loading cell libraries which are not recommended with
-# the ModelSim - Intel FPGA Edition. Expect performance to be adversely affected.
-# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
-#           File in use by: SeanK  Hostname: SKLINKAM  ProcessID: 18944
-#           Attempting to use alternate WLF file "./wlft83b2j5".
+ SeanK  Hostname: SKLINKAM  ProcessID: 18944
+#           Attempting to use alternate WLF file "./wlftfvfe8a".
 # ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
-#           Using alternate file: ./wlft83b2j5
+#           Using alternate file: ./wlftfvfe8a
 # .main_pane.wave.interior.cs.body.pw.wf
 # .main_pane.structure.interior.cs.body.struct
 # .main_pane.objects.interior.cs.body.tree
-# Running benchmark: benchmarks/test06_BlBr.arm
+# Running benchmark: benchmarks/test02_AddsSubs.arm
 # ** Error: Assertion error.
-#    Time: 57500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 62500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 62500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 67500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 67500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 72500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 72500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 77500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 77500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 82500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 82500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 87500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 87500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 92500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 92500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 97500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 97500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 102500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 102500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 107500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 107500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 112500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 112500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 117500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 117500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 122500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 122500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 127500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 127500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 132500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 132500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 137500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 137500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 142500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 142500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 147500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 147500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 152500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 152500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 157500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 157500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 162500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 162500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 167500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 167500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 172500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 172500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 177500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 177500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 182500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 182500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 187500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 187500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 192500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 192500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 197500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 197500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 202500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 202500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 207500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 207500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 212500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 212500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 217500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 217500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 222500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 222500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 227500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 227500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 232500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 232500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 237500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 237500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 242500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 242500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 247500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 247500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
+#    Time: 252500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
 # ** Error: Assertion error.
-#    Time: 252500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 33
-# ** Note: $stop    : CPU.sv(119)
-#    Time: 252500 ns  Iteration: 1  Instance: /CPU_tb
-# Break in Module CPU_tb at CPU.sv line 119
-do runlab.do
-# ** Warning: (vlib-34) Library already exists at "work".
-# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 16:17:18 on May 08,2026
-# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv control.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
-# -- Compiling module CPU
-# -- Compiling module CPU_tb
-# -- Compiling module D_FF
-# -- Compiling module alu
-# -- Compiling module alustim
-# -- Compiling module andBitwise
-# -- Compiling module control
-# -- Compiling module datamem
-# -- Compiling module datamem_testbench
-# -- Compiling module dec2_4
-# -- Compiling module dec3_8
-# -- Compiling module dec5_32
-# -- Compiling module en_D_FF
-# -- Compiling module flagStorage
-# -- Compiling module flipBits
-# -- Compiling module fullAdder
-# -- Compiling module instructmem
-# -- Compiling module instructmem_testbench
-# -- Compiling module lsl2
-# -- Compiling module mult
-# -- Compiling module shifter
-# -- Compiling module shifter_testbench
-# -- Compiling module mult_testbench
-# -- Compiling module mux16_1
-# -- Compiling module mux2_1
-# -- Compiling module mux2_1_testbench
-# -- Compiling module mux2_1_5b
-# -- Compiling module mux2_1_64b
-# -- Compiling module mux32_1
-# -- Compiling module mux32_1_testbench
-# -- Compiling module mux4_1
-# -- Compiling module mux4_1_64b
-# -- Compiling module mux8_1
-# -- Compiling module mux8_1_64b
-# -- Compiling module orBitwise
-# -- Compiling module programCounter
-# -- Compiling module readreg
-# -- Compiling module regfile
-# -- Compiling module regstim
-# -- Compiling module signExtend
-# -- Compiling module xorBitwise
-# -- Compiling module zeroflag
-# 
-# Top level modules:
-# 	CPU_tb
-# 	alustim
-# 	datamem_testbench
-# 	instructmem_testbench
-# 	shifter_testbench
-# 	mult_testbench
-# 	mux2_1_testbench
-# 	mux32_1_testbench
-# 	regstim
-# End time: 16:17:18 on May 08,2026, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# End time: 16:17:26 on May 08,2026, Elapsed time: 0:16:21
-# Errors: 40, Warnings: 4
-# vsim -voptargs=""+acc"" -t 1ps -lib work CPU_tb 
-# Start time: 16:17:26 on May 08,2026
-# Loading sv_std.std
-# Loading work.CPU_tb
-# Loading work.CPU
-# Loading work.mux2_1_5b
-# Loading work.mux2_1_64b
-# Loading work.regfile
-# Loading work.dec5_32
-# Loading work.dec2_4
-# Loading work.dec3_8
-# Loading work.readreg
-# Loading work.signExtend
-# Loading work.alu
-# Loading work.fullAdder
-# Loading work.flipBits
-# Loading work.andBitwise
-# Loading work.orBitwise
-# Loading work.xorBitwise
-# Loading work.mux8_1_64b
-# Loading work.mux4_1_64b
-# Loading work.zeroflag
-# Loading work.flagStorage
-# Loading work.datamem
-# Loading work.programCounter
-# Loading work.instructmem
-# Loading work.lsl2
-# Loading work.control
-# Loading work.en_D_FF
-# Loading work.mux2_1
-# Loading work.D_FF
-# Loading work.mux32_1
-# Loading work.mux16_1
-# Loading work.mux8_1
-# Loading work.mux4_1
-# ** Warning: Design size of 12959 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
-# This may because you are loading cell libraries which are not recommended with
-# the ModelSim - Intel FPGA Edition. Expect performance to be adversely affected.
-# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
-#           File in use by: SeanK  Hostname: SKLINKAM  ProcessID: 18944
-#           Attempting to use alternate WLF file "./wlft0yz3bh".
-# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
-#           Using alternate file: ./wlft0yz3bh
-# .main_pane.wave.interior.cs.body.pw.wf
-# .main_pane.structure.interior.cs.body.struct
-# .main_pane.objects.interior.cs.body.tree
-# Running benchmark: benchmarks/test06_BlBr.arm
-# ** Note: $stop    : CPU.sv(119)
-#    Time: 252500 ns  Iteration: 1  Instance: /CPU_tb
-# Break in Module CPU_tb at CPU.sv line 119
-do runlab.do
-# ** Warning: (vlib-34) Library already exists at "work".
-# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 16:20:36 on May 08,2026
-# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv control.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
-# -- Compiling module CPU
-# -- Compiling module CPU_tb
-# -- Compiling module D_FF
-# -- Compiling module alu
-# -- Compiling module alustim
-# -- Compiling module andBitwise
-# -- Compiling module control
-# -- Compiling module datamem
-# -- Compiling module datamem_testbench
-# -- Compiling module dec2_4
-# -- Compiling module dec3_8
-# -- Compiling module dec5_32
-# -- Compiling module en_D_FF
-# -- Compiling module flagStorage
-# -- Compiling module flipBits
-# -- Compiling module fullAdder
-# -- Compiling module instructmem
-# -- Compiling module instructmem_testbench
-# -- Compiling module lsl2
-# -- Compiling module mult
-# -- Compiling module shifter
-# -- Compiling module shifter_testbench
-# -- Compiling module mult_testbench
-# -- Compiling module mux16_1
-# -- Compiling module mux2_1
-# -- Compiling module mux2_1_testbench
-# -- Compiling module mux2_1_5b
-# -- Compiling module mux2_1_64b
-# -- Compiling module mux32_1
-# -- Compiling module mux32_1_testbench
-# -- Compiling module mux4_1
-# -- Compiling module mux4_1_64b
-# -- Compiling module mux8_1
-# -- Compiling module mux8_1_64b
-# -- Compiling module orBitwise
-# -- Compiling module programCounter
-# -- Compiling module readreg
-# -- Compiling module regfile
-# -- Compiling module regstim
-# -- Compiling module signExtend
-# -- Compiling module xorBitwise
-# -- Compiling module zeroflag
-# 
-# Top level modules:
-# 	CPU_tb
-# 	alustim
-# 	datamem_testbench
-# 	instructmem_testbench
-# 	shifter_testbench
-# 	mult_testbench
-# 	mux2_1_testbench
-# 	mux32_1_testbench
-# 	regstim
-# End time: 16:20:37 on May 08,2026, Elapsed time: 0:00:01
-# Errors: 0, Warnings: 0
-# End time: 16:20:40 on May 08,2026, Elapsed time: 0:03:14
-# Errors: 0, Warnings: 4
-# vsim -voptargs=""+acc"" -t 1ps -lib work CPU_tb 
-# Start time: 16:20:40 on May 08,2026
-# Loading sv_std.std
-# Loading work.CPU_tb
-# Loading work.CPU
-# Loading work.mux2_1_5b
-# Loading work.mux2_1_64b
-# Loading work.regfile
-# Loading work.dec5_32
-# Loading work.dec2_4
-# Loading work.dec3_8
-# Loading work.readreg
-# Loading work.signExtend
-# Loading work.alu
-# Loading work.fullAdder
-# Loading work.flipBits
-# Loading work.andBitwise
-# Loading work.orBitwise
-# Loading work.xorBitwise
-# Loading work.mux8_1_64b
-# Loading work.mux4_1_64b
-# Loading work.zeroflag
-# Loading work.flagStorage
-# Loading work.datamem
-# Loading work.programCounter
-# Loading work.instructmem
-# Loading work.lsl2
-# Loading work.control
-# Loading work.en_D_FF
-# Loading work.mux2_1
-# Loading work.D_FF
-# Loading work.mux32_1
-# Loading work.mux16_1
-# Loading work.mux8_1
-# Loading work.mux4_1
-# ** Warning: Design size of 12959 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
-# This may because you are loading cell libraries which are not recommended with
-# the ModelSim - Intel FPGA Edition. Expect performance to be adversely affected.
-# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
-#           File in use by: SeanK  Hostname: SKLINKAM  ProcessID: 18944
-#           Attempting to use alternate WLF file "./wlft345iib".
-# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
-#           Using alternate file: ./wlft345iib
-# .main_pane.wave.interior.cs.body.pw.wf
-# .main_pane.structure.interior.cs.body.struct
-# .main_pane.objects.interior.cs.body.tree
-# Running benchmark: benchmarks/test10_forwarding.arm
-# ** Note: $stop    : CPU.sv(119)
-#    Time: 252500 ns  Iteration: 1  Instance: /CPU_tb
-# Break in Module CPU_tb at CPU.sv line 119
-do runlab.do
-# ** Warning: (vlib-34) Library already exists at "work".
-# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 16:24:06 on May 08,2026
-# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv control.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
-# -- Compiling module CPU
-# -- Compiling module CPU_tb
-# -- Compiling module D_FF
-# -- Compiling module alu
-# -- Compiling module alustim
-# -- Compiling module andBitwise
-# -- Compiling module control
-# -- Compiling module datamem
-# -- Compiling module datamem_testbench
-# -- Compiling module dec2_4
-# -- Compiling module dec3_8
-# -- Compiling module dec5_32
-# -- Compiling module en_D_FF
-# -- Compiling module flagStorage
-# -- Compiling module flipBits
-# -- Compiling module fullAdder
-# -- Compiling module instructmem
-# ** Error: instructmem.sv(46): (vlog-2163) Macro `BENCHMARK is undefined.
-# ** Error: instructmem.sv(47): (vlog-2163) Macro `BENCHMARK is undefined.
-# -- Compiling module instructmem_testbench
-# -- Compiling module lsl2
-# -- Compiling module mult
-# -- Compiling module shifter
-# -- Compiling module shifter_testbench
-# -- Compiling module mult_testbench
-# -- Compiling module mux16_1
-# -- Compiling module mux2_1
-# -- Compiling module mux2_1_testbench
-# -- Compiling module mux2_1_5b
-# -- Compiling module mux2_1_64b
-# -- Compiling module mux32_1
-# -- Compiling module mux32_1_testbench
-# -- Compiling module mux4_1
-# -- Compiling module mux4_1_64b
-# -- Compiling module mux8_1
-# -- Compiling module mux8_1_64b
-# -- Compiling module orBitwise
-# -- Compiling module programCounter
-# -- Compiling module readreg
-# -- Compiling module regfile
-# -- Compiling module regstim
-# -- Compiling module signExtend
-# -- Compiling module xorBitwise
-# -- Compiling module zeroflag
-# End time: 16:24:07 on May 08,2026, Elapsed time: 0:00:01
-# Errors: 2, Warnings: 0
-# ** Error: C:/intelFPGA/20.1/modelsim_ase/win32aloem/vlog failed.
-# Error in macro ./runlab.do line 7
-# C:/intelFPGA/20.1/modelsim_ase/win32aloem/vlog failed.
-#     while executing
-# "vlog *.sv"
-do runlab.do
-# ** Warning: (vlib-34) Library already exists at "work".
-# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 16:24:34 on May 08,2026
-# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv control.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
-# -- Compiling module CPU
-# -- Compiling module CPU_tb
-# -- Compiling module D_FF
-# -- Compiling module alu
-# -- Compiling module alustim
-# -- Compiling module andBitwise
-# -- Compiling module control
-# -- Compiling module datamem
-# -- Compiling module datamem_testbench
-# -- Compiling module dec2_4
-# -- Compiling module dec3_8
-# -- Compiling module dec5_32
-# -- Compiling module en_D_FF
-# -- Compiling module flagStorage
-# -- Compiling module flipBits
-# -- Compiling module fullAdder
-# -- Compiling module instructmem
-# -- Compiling module instructmem_testbench
-# -- Compiling module lsl2
-# -- Compiling module mult
-# -- Compiling module shifter
-# -- Compiling module shifter_testbench
-# -- Compiling module mult_testbench
-# -- Compiling module mux16_1
-# -- Compiling module mux2_1
-# -- Compiling module mux2_1_testbench
-# -- Compiling module mux2_1_5b
-# -- Compiling module mux2_1_64b
-# -- Compiling module mux32_1
-# -- Compiling module mux32_1_testbench
-# -- Compiling module mux4_1
-# -- Compiling module mux4_1_64b
-# -- Compiling module mux8_1
-# -- Compiling module mux8_1_64b
-# -- Compiling module orBitwise
-# -- Compiling module programCounter
-# -- Compiling module readreg
-# -- Compiling module regfile
-# -- Compiling module regstim
-# -- Compiling module signExtend
-# -- Compiling module xorBitwise
-# -- Compiling module zeroflag
-# 
-# Top level modules:
-# 	CPU_tb
-# 	alustim
-# 	datamem_testbench
-# 	instructmem_testbench
-# 	shifter_testbench
-# 	mult_testbench
-# 	mux2_1_testbench
-# 	mux32_1_testbench
-# 	regstim
-# End time: 16:24:34 on May 08,2026, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# End time: 16:24:37 on May 08,2026, Elapsed time: 0:03:57
-# Errors: 1, Warnings: 4
-# vsim -voptargs=""+acc"" -t 1ps -lib work CPU_tb 
-# Start time: 16:24:37 on May 08,2026
-# Loading sv_std.std
-# Loading work.CPU_tb
-# Loading work.CPU
-# Loading work.mux2_1_5b
-# Loading work.mux2_1_64b
-# Loading work.regfile
-# Loading work.dec5_32
-# Loading work.dec2_4
-# Loading work.dec3_8
-# Loading work.readreg
-# Loading work.signExtend
-# Loading work.alu
-# Loading work.fullAdder
-# Loading work.flipBits
-# Loading work.andBitwise
-# Loading work.orBitwise
-# Loading work.xorBitwise
-# Loading work.mux8_1_64b
-# Loading work.mux4_1_64b
-# Loading work.zeroflag
-# Loading work.flagStorage
-# Loading work.datamem
-# Loading work.programCounter
-# Loading work.instructmem
-# Loading work.lsl2
-# Loading work.control
-# Loading work.en_D_FF
-# Loading work.mux2_1
-# Loading work.D_FF
-# Loading work.mux32_1
-# Loading work.mux16_1
-# Loading work.mux8_1
-# Loading work.mux4_1
-# ** Warning: Design size of 12959 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
-# This may because you are loading cell libraries which are not recommended with
-# the ModelSim - Intel FPGA Edition. Expect performance to be adversely affected.
-# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
-#           File in use by: SeanK  Hostname: SKLINKAM  ProcessID: 18944
-#           Attempting to use alternate WLF file "./wlft1n0256".
-# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
-#           Using alternate file: ./wlft1n0256
-# .main_pane.wave.interior.cs.body.pw.wf
-# .main_pane.structure.interior.cs.body.struct
-# .main_pane.objects.interior.cs.body.tree
-# Running benchmark: benchmarks/test11_Sort.arm
-# ** Note: $stop    : CPU.sv(119)
-#    Time: 252500 ns  Iteration: 1  Instance: /CPU_tb
-# Break in Module CPU_tb at CPU.sv line 119
-do runlab.do
-# ** Warning: (vlib-34) Library already exists at "work".
-# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 16:26:31 on May 08,2026
-# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv control.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
-# -- Compiling module CPU
-# -- Compiling module CPU_tb
-# -- Compiling module D_FF
-# -- Compiling module alu
-# -- Compiling module alustim
-# -- Compiling module andBitwise
-# -- Compiling module control
-# -- Compiling module datamem
-# -- Compiling module datamem_testbench
-# -- Compiling module dec2_4
-# -- Compiling module dec3_8
-# -- Compiling module dec5_32
-# -- Compiling module en_D_FF
-# -- Compiling module flagStorage
-# -- Compiling module flipBits
-# -- Compiling module fullAdder
-# -- Compiling module instructmem
-# -- Compiling module instructmem_testbench
-# -- Compiling module lsl2
-# -- Compiling module mult
-# -- Compiling module shifter
-# -- Compiling module shifter_testbench
-# -- Compiling module mult_testbench
-# -- Compiling module mux16_1
-# -- Compiling module mux2_1
-# -- Compiling module mux2_1_testbench
-# -- Compiling module mux2_1_5b
-# -- Compiling module mux2_1_64b
-# -- Compiling module mux32_1
-# -- Compiling module mux32_1_testbench
-# -- Compiling module mux4_1
-# -- Compiling module mux4_1_64b
-# -- Compiling module mux8_1
-# -- Compiling module mux8_1_64b
-# -- Compiling module orBitwise
-# -- Compiling module programCounter
-# -- Compiling module readreg
-# -- Compiling module regfile
-# -- Compiling module regstim
-# -- Compiling module signExtend
-# -- Compiling module xorBitwise
-# -- Compiling module zeroflag
-# 
-# Top level modules:
-# 	CPU_tb
-# 	alustim
-# 	datamem_testbench
-# 	instructmem_testbench
-# 	shifter_testbench
-# 	mult_testbench
-# 	mux2_1_testbench
-# 	mux32_1_testbench
-# 	regstim
-# End time: 16:26:31 on May 08,2026, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# End time: 16:26:36 on May 08,2026, Elapsed time: 0:01:59
-# Errors: 0, Warnings: 4
-# vsim -voptargs=""+acc"" -t 1ps -lib work CPU_tb 
-# Start time: 16:26:36 on May 08,2026
-# Loading sv_std.std
-# Loading work.CPU_tb
-# Loading work.CPU
-# Loading work.mux2_1_5b
-# Loading work.mux2_1_64b
-# Loading work.regfile
-# Loading work.dec5_32
-# Loading work.dec2_4
-# Loading work.dec3_8
-# Loading work.readreg
-# Loading work.signExtend
-# Loading work.alu
-# Loading work.fullAdder
-# Loading work.flipBits
-# Loading work.andBitwise
-# Loading work.orBitwise
-# Loading work.xorBitwise
-# Loading work.mux8_1_64b
-# Loading work.mux4_1_64b
-# Loading work.zeroflag
-# Loading work.flagStorage
-# Loading work.datamem
-# Loading work.programCounter
-# Loading work.instructmem
-# Loading work.lsl2
-# Loading work.control
-# Loading work.en_D_FF
-# Loading work.mux2_1
-# Loading work.D_FF
-# Loading work.mux32_1
-# Loading work.mux16_1
-# Loading work.mux8_1
-# Loading work.mux4_1
-# ** Warning: Design size of 12959 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
-# This may because you are loading cell libraries which are not recommended with
-# the ModelSim - Intel FPGA Edition. Expect performance to be adversely affected.
-# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
-#           File in use by: SeanK  Hostname: SKLINKAM  ProcessID: 18944
-#           Attempting to use alternate WLF file "./wlft44s66y".
-# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
-#           Using alternate file: ./wlft44s66y
-# .main_pane.wave.interior.cs.body.pw.wf
-# .main_pane.structure.interior.cs.body.struct
-# .main_pane.objects.interior.cs.body.tree
-# Running benchmark: benchmarks/test11_Sort.arm
-# ** Note: $stop    : CPU.sv(119)
-#    Time: 752500 ns  Iteration: 1  Instance: /CPU_tb
-# Break in Module CPU_tb at CPU.sv line 119
-do runlab.do
-# ** Warning: (vlib-34) Library already exists at "work".
-# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 16:29:37 on May 08,2026
-# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv control.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
-# -- Compiling module CPU
-# -- Compiling module CPU_tb
-# -- Compiling module D_FF
-# -- Compiling module alu
-# -- Compiling module alustim
-# -- Compiling module andBitwise
-# -- Compiling module control
-# -- Compiling module datamem
-# -- Compiling module datamem_testbench
-# -- Compiling module dec2_4
-# -- Compiling module dec3_8
-# -- Compiling module dec5_32
-# -- Compiling module en_D_FF
-# -- Compiling module flagStorage
-# -- Compiling module flipBits
-# -- Compiling module fullAdder
-# -- Compiling module instructmem
-# -- Compiling module instructmem_testbench
-# -- Compiling module lsl2
-# -- Compiling module mult
-# -- Compiling module shifter
-# -- Compiling module shifter_testbench
-# -- Compiling module mult_testbench
-# -- Compiling module mux16_1
-# -- Compiling module mux2_1
-# -- Compiling module mux2_1_testbench
-# -- Compiling module mux2_1_5b
-# -- Compiling module mux2_1_64b
-# -- Compiling module mux32_1
-# -- Compiling module mux32_1_testbench
-# -- Compiling module mux4_1
-# -- Compiling module mux4_1_64b
-# -- Compiling module mux8_1
-# -- Compiling module mux8_1_64b
-# -- Compiling module orBitwise
-# -- Compiling module programCounter
-# -- Compiling module readreg
-# -- Compiling module regfile
-# -- Compiling module regstim
-# -- Compiling module signExtend
-# -- Compiling module xorBitwise
-# -- Compiling module zeroflag
-# 
-# Top level modules:
-# 	CPU_tb
-# 	alustim
-# 	datamem_testbench
-# 	instructmem_testbench
-# 	shifter_testbench
-# 	mult_testbench
-# 	mux2_1_testbench
-# 	mux32_1_testbench
-# 	regstim
-# End time: 16:29:37 on May 08,2026, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# End time: 16:29:41 on May 08,2026, Elapsed time: 0:03:05
-# Errors: 0, Warnings: 4
-# vsim -voptargs=""+acc"" -t 1ps -lib work CPU_tb 
-# Start time: 16:29:41 on May 08,2026
-# Loading sv_std.std
-# Loading work.CPU_tb
-# Loading work.CPU
-# Loading work.mux2_1_5b
-# Loading work.mux2_1_64b
-# Loading work.regfile
-# Loading work.dec5_32
-# Loading work.dec2_4
-# Loading work.dec3_8
-# Loading work.readreg
-# Loading work.signExtend
-# Loading work.alu
-# Loading work.fullAdder
-# Loading work.flipBits
-# Loading work.andBitwise
-# Loading work.orBitwise
-# Loading work.xorBitwise
-# Loading work.mux8_1_64b
-# Loading work.mux4_1_64b
-# Loading work.zeroflag
-# Loading work.flagStorage
-# Loading work.datamem
-# Loading work.programCounter
-# Loading work.instructmem
-# Loading work.lsl2
-# Loading work.control
-# Loading work.en_D_FF
-# Loading work.mux2_1
-# Loading work.D_FF
-# Loading work.mux32_1
-# Loading work.mux16_1
-# Loading work.mux8_1
-# Loading work.mux4_1
-# ** Warning: Design size of 12959 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
-# This may because you are loading cell libraries which are not recommended with
-# the ModelSim - Intel FPGA Edition. Expect performance to be adversely affected.
-# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
-#           File in use by: SeanK  Hostname: SKLINKAM  ProcessID: 18944
-#           Attempting to use alternate WLF file "./wlftn7x9m6".
-# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
-#           Using alternate file: ./wlftn7x9m6
-# .main_pane.wave.interior.cs.body.pw.wf
-# .main_pane.structure.interior.cs.body.struct
-# .main_pane.objects.interior.cs.body.tree
-# Running benchmark: benchmarks/test11_Sort.arm
-# ** Note: $stop    : CPU.sv(119)
-#    Time: 2502500 ns  Iteration: 1  Instance: /CPU_tb
-# Break in Module CPU_tb at CPU.sv line 119
-do runlabdo
-# Cannot open macro file: runlabdo
-do runlab.do
-# ** Warning: (vlib-34) Library already exists at "work".
-# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 16:33:19 on May 08,2026
-# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv control.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
-# -- Compiling module CPU
-# -- Compiling module CPU_tb
-# -- Compiling module D_FF
-# -- Compiling module alu
-# -- Compiling module alustim
-# -- Compiling module andBitwise
-# -- Compiling module control
-# -- Compiling module datamem
-# -- Compiling module datamem_testbench
-# -- Compiling module dec2_4
-# -- Compiling module dec3_8
-# -- Compiling module dec5_32
-# -- Compiling module en_D_FF
-# -- Compiling module flagStorage
-# -- Compiling module flipBits
-# -- Compiling module fullAdder
-# -- Compiling module instructmem
-# ** Error: instructmem.sv(47): (vlog-2163) Macro `BENCHMARK is undefined.
-# ** Error: instructmem.sv(48): (vlog-2163) Macro `BENCHMARK is undefined.
-# -- Compiling module instructmem_testbench
-# -- Compiling module lsl2
-# -- Compiling module mult
-# -- Compiling module shifter
-# -- Compiling module shifter_testbench
-# -- Compiling module mult_testbench
-# -- Compiling module mux16_1
-# -- Compiling module mux2_1
-# -- Compiling module mux2_1_testbench
-# -- Compiling module mux2_1_5b
-# -- Compiling module mux2_1_64b
-# -- Compiling module mux32_1
-# -- Compiling module mux32_1_testbench
-# -- Compiling module mux4_1
-# -- Compiling module mux4_1_64b
-# -- Compiling module mux8_1
-# -- Compiling module mux8_1_64b
-# -- Compiling module orBitwise
-# -- Compiling module programCounter
-# -- Compiling module readreg
-# -- Compiling module regfile
-# -- Compiling module regstim
-# -- Compiling module signExtend
-# -- Compiling module xorBitwise
-# -- Compiling module zeroflag
-# End time: 16:33:19 on May 08,2026, Elapsed time: 0:00:00
-# Errors: 2, Warnings: 0
-# ** Error: C:/intelFPGA/20.1/modelsim_ase/win32aloem/vlog failed.
-# Error in macro ./runlab.do line 7
-# C:/intelFPGA/20.1/modelsim_ase/win32aloem/vlog failed.
-#     while executing
-# "vlog *.sv"
-do runlab.do
-# ** Warning: (vlib-34) Library already exists at "work".
-# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 16:33:44 on May 08,2026
-# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv control.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
-# -- Compiling module CPU
-# -- Compiling module CPU_tb
-# -- Compiling module D_FF
-# -- Compiling module alu
-# -- Compiling module alustim
-# -- Compiling module andBitwise
-# -- Compiling module control
-# -- Compiling module datamem
-# -- Compiling module datamem_testbench
-# -- Compiling module dec2_4
-# -- Compiling module dec3_8
-# -- Compiling module dec5_32
-# -- Compiling module en_D_FF
-# -- Compiling module flagStorage
-# -- Compiling module flipBits
-# -- Compiling module fullAdder
-# -- Compiling module instructmem
-# -- Compiling module instructmem_testbench
-# -- Compiling module lsl2
-# -- Compiling module mult
-# -- Compiling module shifter
-# -- Compiling module shifter_testbench
-# -- Compiling module mult_testbench
-# -- Compiling module mux16_1
-# -- Compiling module mux2_1
-# -- Compiling module mux2_1_testbench
-# -- Compiling module mux2_1_5b
-# -- Compiling module mux2_1_64b
-# -- Compiling module mux32_1
-# -- Compiling module mux32_1_testbench
-# -- Compiling module mux4_1
-# -- Compiling module mux4_1_64b
-# -- Compiling module mux8_1
-# -- Compiling module mux8_1_64b
-# -- Compiling module orBitwise
-# -- Compiling module programCounter
-# -- Compiling module readreg
-# -- Compiling module regfile
-# -- Compiling module regstim
-# -- Compiling module signExtend
-# -- Compiling module xorBitwise
-# -- Compiling module zeroflag
-# 
-# Top level modules:
-# 	CPU_tb
-# 	alustim
-# 	datamem_testbench
-# 	instructmem_testbench
-# 	shifter_testbench
-# 	mult_testbench
-# 	mux2_1_testbench
-# 	mux32_1_testbench
-# 	regstim
-# End time: 16:33:44 on May 08,2026, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# End time: 16:33:48 on May 08,2026, Elapsed time: 0:04:07
-# Errors: 1, Warnings: 4
-# vsim -voptargs=""+acc"" -t 1ps -lib work CPU_tb 
-# Start time: 16:33:48 on May 08,2026
-# Loading sv_std.std
-# Loading work.CPU_tb
-# Loading work.CPU
-# Loading work.mux2_1_5b
-# Loading work.mux2_1_64b
-# Loading work.regfile
-# Loading work.dec5_32
-# Loading work.dec2_4
-# Loading work.dec3_8
-# Loading work.readreg
-# Loading work.signExtend
-# Loading work.alu
-# Loading work.fullAdder
-# Loading work.flipBits
-# Loading work.andBitwise
-# Loading work.orBitwise
-# Loading work.xorBitwise
-# Loading work.mux8_1_64b
-# Loading work.mux4_1_64b
-# Loading work.zeroflag
-# Loading work.flagStorage
-# Loading work.datamem
-# Loading work.programCounter
-# Loading work.instructmem
-# Loading work.lsl2
-# Loading work.control
-# Loading work.en_D_FF
-# Loading work.mux2_1
-# Loading work.D_FF
-# Loading work.mux32_1
-# Loading work.mux16_1
-# Loading work.mux8_1
-# Loading work.mux4_1
-# ** Warning: Design size of 12959 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
-# This may because you are loading cell libraries which are not recommended with
-# the ModelSim - Intel FPGA Edition. Expect performance to be adversely affected.
-# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
-#           File in use by: SeanK  Hostname: SKLINKAM  ProcessID: 18944
-#           Attempting to use alternate WLF file "./wlftxs98fd".
-# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
-#           Using alternate file: ./wlftxs98fd
-# .main_pane.wave.interior.cs.body.pw.wf
-# .main_pane.structure.interior.cs.body.struct
-# .main_pane.objects.interior.cs.body.tree
-# Running benchmark: benchmarks/test12_Fibonacci.arm
-# ** Note: $stop    : CPU.sv(119)
-#    Time: 502500 ns  Iteration: 1  Instance: /CPU_tb
-# Break in Module CPU_tb at CPU.sv line 119
-do runlab.do
-# ** Warning: (vlib-34) Library already exists at "work".
-# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 16:35:49 on May 08,2026
-# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv control.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
-# -- Compiling module CPU
-# -- Compiling module CPU_tb
-# -- Compiling module D_FF
-# -- Compiling module alu
-# -- Compiling module alustim
-# -- Compiling module andBitwise
-# -- Compiling module control
-# -- Compiling module datamem
-# -- Compiling module datamem_testbench
-# -- Compiling module dec2_4
-# -- Compiling module dec3_8
-# -- Compiling module dec5_32
-# -- Compiling module en_D_FF
-# -- Compiling module flagStorage
-# -- Compiling module flipBits
-# -- Compiling module fullAdder
-# -- Compiling module instructmem
-# -- Compiling module instructmem_testbench
-# -- Compiling module lsl2
-# -- Compiling module mult
-# -- Compiling module shifter
-# -- Compiling module shifter_testbench
-# -- Compiling module mult_testbench
-# -- Compiling module mux16_1
-# -- Compiling module mux2_1
-# -- Compiling module mux2_1_testbench
-# -- Compiling module mux2_1_5b
-# -- Compiling module mux2_1_64b
-# -- Compiling module mux32_1
-# -- Compiling module mux32_1_testbench
-# -- Compiling module mux4_1
-# -- Compiling module mux4_1_64b
-# -- Compiling module mux8_1
-# -- Compiling module mux8_1_64b
-# -- Compiling module orBitwise
-# -- Compiling module programCounter
-# -- Compiling module readreg
-# -- Compiling module regfile
-# -- Compiling module regstim
-# -- Compiling module signExtend
-# -- Compiling module xorBitwise
-# -- Compiling module zeroflag
-# 
-# Top level modules:
-# 	CPU_tb
-# 	alustim
-# 	datamem_testbench
-# 	instructmem_testbench
-# 	shifter_testbench
-# 	mult_testbench
-# 	mux2_1_testbench
-# 	mux32_1_testbench
-# 	regstim
-# End time: 16:35:49 on May 08,2026, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# End time: 16:35:53 on May 08,2026, Elapsed time: 0:02:05
-# Errors: 0, Warnings: 4
-# vsim -voptargs=""+acc"" -t 1ps -lib work CPU_tb 
-# Start time: 16:35:53 on May 08,2026
-# Loading sv_std.std
-# Loading work.CPU_tb
-# Loading work.CPU
-# Loading work.mux2_1_5b
-# Loading work.mux2_1_64b
-# Loading work.regfile
-# Loading work.dec5_32
-# Loading work.dec2_4
-# Loading work.dec3_8
-# Loading work.readreg
-# Loading work.signExtend
-# Loading work.alu
-# Loading work.fullAdder
-# Loading work.flipBits
-# Loading work.andBitwise
-# Loading work.orBitwise
-# Loading work.xorBitwise
-# Loading work.mux8_1_64b
-# Loading work.mux4_1_64b
-# Loading work.zeroflag
-# Loading work.flagStorage
-# Loading work.datamem
-# Loading work.programCounter
-# Loading work.instructmem
-# Loading work.lsl2
-# Loading work.control
-# Loading work.en_D_FF
-# Loading work.mux2_1
-# Loading work.D_FF
-# Loading work.mux32_1
-# Loading work.mux16_1
-# Loading work.mux8_1
-# Loading work.mux4_1
-# ** Warning: Design size of 12959 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
-# This may because you are loading cell libraries which are not recommended with
-# the ModelSim - Intel FPGA Edition. Expect performance to be adversely affected.
-# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
-#           File in use by: SeanK  Hostname: SKLINKAM  ProcessID: 18944
-#           Attempting to use alternate WLF file "./wlft7y5vr5".
-# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
-#           Using alternate file: ./wlft7y5vr5
-# .main_pane.wave.interior.cs.body.pw.wf
-# .main_pane.structure.interior.cs.body.struct
-# .main_pane.objects.interior.cs.body.tree
-# Running benchmark: benchmarks/test12_Fibonacci.arm
-# ** Note: $stop    : CPU.sv(119)
-#    Time: 1002500 ns  Iteration: 1  Instance: /CPU_tb
-# Break in Module CPU_tb at CPU.sv line 119
-do runlab.do
-# ** Warning: (vlib-34) Library already exists at "work".
-# Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
-# Start time: 16:38:46 on May 08,2026
-# vlog -reportprogress 300 CPU.sv D_FF.sv alu.sv alustim.sv andBitwise.sv control.sv datamem.sv dec2_4.sv dec3_8.sv dec5_32.sv en_D_FF.sv flagStorage.sv flipBits.sv fullAdder.sv instructmem.sv lsl2.sv math.sv mux16_1.sv mux2_1.sv mux2_1_5b.sv mux2_1_64b.sv mux32_1.sv mux4_1.sv mux4_1_64b.sv mux8_1.sv mux8_1_64b.sv orBitwise.sv programCounter.sv readreg.sv regfile.sv regstim.sv signExtend.sv xorBitwise.sv zeroflag.sv 
-# -- Compiling module CPU
-# -- Compiling module CPU_tb
-# -- Compiling module D_FF
-# -- Compiling module alu
-# -- Compiling module alustim
-# -- Compiling module andBitwise
-# -- Compiling module control
-# -- Compiling module datamem
-# -- Compiling module datamem_testbench
-# -- Compiling module dec2_4
-# -- Compiling module dec3_8
-# -- Compiling module dec5_32
-# -- Compiling module en_D_FF
-# -- Compiling module flagStorage
-# -- Compiling module flipBits
-# -- Compiling module fullAdder
-# -- Compiling module instructmem
-# -- Compiling module instructmem_testbench
-# -- Compiling module lsl2
-# -- Compiling module mult
-# -- Compiling module shifter
-# -- Compiling module shifter_testbench
-# -- Compiling module mult_testbench
-# -- Compiling module mux16_1
-# -- Compiling module mux2_1
-# -- Compiling module mux2_1_testbench
-# -- Compiling module mux2_1_5b
-# -- Compiling module mux2_1_64b
-# -- Compiling module mux32_1
-# -- Compiling module mux32_1_testbench
-# -- Compiling module mux4_1
-# -- Compiling module mux4_1_64b
-# -- Compiling module mux8_1
-# -- Compiling module mux8_1_64b
-# -- Compiling module orBitwise
-# -- Compiling module programCounter
-# -- Compiling module readreg
-# -- Compiling module regfile
-# -- Compiling module regstim
-# -- Compiling module signExtend
-# -- Compiling module xorBitwise
-# -- Compiling module zeroflag
-# 
-# Top level modules:
-# 	CPU_tb
-# 	alustim
-# 	datamem_testbench
-# 	instructmem_testbench
-# 	shifter_testbench
-# 	mult_testbench
-# 	mux2_1_testbench
-# 	mux32_1_testbench
-# 	regstim
-# End time: 16:38:46 on May 08,2026, Elapsed time: 0:00:00
-# Errors: 0, Warnings: 0
-# End time: 16:38:57 on May 08,2026, Elapsed time: 0:03:04
-# Errors: 0, Warnings: 4
-# vsim -voptargs=""+acc"" -t 1ps -lib work CPU_tb 
-# Start time: 16:38:57 on May 08,2026
-# Loading sv_std.std
-# Loading work.CPU_tb
-# Loading work.CPU
-# Loading work.mux2_1_5b
-# Loading work.mux2_1_64b
-# Loading work.regfile
-# Loading work.dec5_32
-# Loading work.dec2_4
-# Loading work.dec3_8
-# Loading work.readreg
-# Loading work.signExtend
-# Loading work.alu
-# Loading work.fullAdder
-# Loading work.flipBits
-# Loading work.andBitwise
-# Loading work.orBitwise
-# Loading work.xorBitwise
-# Loading work.mux8_1_64b
-# Loading work.mux4_1_64b
-# Loading work.zeroflag
-# Loading work.flagStorage
-# Loading work.datamem
-# Loading work.programCounter
-# Loading work.instructmem
-# Loading work.lsl2
-# Loading work.control
-# Loading work.en_D_FF
-# Loading work.mux2_1
-# Loading work.D_FF
-# Loading work.mux32_1
-# Loading work.mux16_1
-# Loading work.mux8_1
-# Loading work.mux4_1
-# ** Warning: Design size of 12959 instances exceeds ModelSim - Intel FPGA Starter Edition recommended capacity.
-# This may because you are loading cell libraries which are not recommended with
-# the ModelSim - Intel FPGA Edition. Expect performance to be adversely affected.
-# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
-#           File in use by: SeanK  Hostname: SKLINKAM  ProcessID: 18944
-#           Attempting to use alternate WLF file "./wlftggnkxz".
-# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
-#           Using alternate file: ./wlftggnkxz
-# .main_pane.wave.interior.cs.body.pw.wf
-# .main_pane.structure.interior.cs.body.struct
-# .main_pane.objects.interior.cs.body.tree
-# Running benchmark: benchmarks/test12_Fibonacci.arm
-# ** Note: $stop    : CPU.sv(119)
+#    Time: 257500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 262500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 267500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 272500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 277500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 282500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 287500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 292500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 297500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 302500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 307500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 312500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 317500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 322500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 327500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 332500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 337500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 342500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 347500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 352500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 357500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 362500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 367500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 372500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 377500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 382500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 387500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 392500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 397500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 402500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 407500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 412500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 417500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 422500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 427500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 432500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 437500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 442500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 447500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 452500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 457500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 462500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 467500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 472500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 477500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 482500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 487500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 492500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 497500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 502500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 507500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 512500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 517500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 522500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 527500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 532500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 537500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 542500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 547500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 552500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 557500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 562500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 567500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 572500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 577500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 582500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 587500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 592500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 597500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 602500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 607500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 612500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 617500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 622500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 627500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 632500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 637500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 642500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 647500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 652500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 657500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 662500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 667500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 672500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 677500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 682500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 687500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 692500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 697500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 702500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 707500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 712500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 717500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 722500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 727500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 732500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 737500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 742500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 747500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 752500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 757500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 762500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 767500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 772500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 777500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 782500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 787500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 792500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 797500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 802500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 807500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 812500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 817500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 822500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 827500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 832500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 837500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 842500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 847500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 852500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 857500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 862500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 867500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 872500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 877500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 882500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 887500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 892500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 897500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 902500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 907500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 912500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 917500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 922500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 927500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 932500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 937500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 942500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 947500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 952500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 957500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 962500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 967500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 972500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 977500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 982500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 987500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 992500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 997500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1002500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1007500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1012500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1017500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1022500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1027500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1032500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1037500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1042500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1047500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1052500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1057500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1062500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1067500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1072500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1077500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1082500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1087500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1092500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1097500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1102500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1107500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1112500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1117500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1122500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1127500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1132500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1137500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1142500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1147500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1152500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1157500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1162500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1167500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1172500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1177500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1182500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1187500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1192500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1197500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1202500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1207500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1212500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1217500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1222500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1227500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1232500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1237500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1242500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1247500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1252500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1257500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1262500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1267500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1272500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1277500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1282500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1287500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1292500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1297500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1302500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1307500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1312500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1317500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1322500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1327500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1332500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1337500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1342500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1347500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1352500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1357500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1362500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1367500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1372500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1377500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1382500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1387500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1392500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1397500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1402500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1407500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1412500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1417500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1422500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1427500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1432500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1437500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1442500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1447500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1452500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1457500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1462500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1467500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1472500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1477500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1482500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1487500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1492500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1497500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1502500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1507500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1512500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1517500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1522500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1527500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1532500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1537500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1542500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1547500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1552500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1557500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1562500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1567500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1572500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1577500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1582500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1587500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1592500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1597500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1602500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1607500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1612500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1617500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1622500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1627500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1632500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1637500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1642500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1647500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1652500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1657500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1662500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1667500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1672500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1677500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1682500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1687500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1692500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1697500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1702500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1707500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1712500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1717500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1722500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1727500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1732500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1737500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1742500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1747500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1752500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1757500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1762500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1767500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1772500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1777500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1782500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1787500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1792500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1797500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1802500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1807500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1812500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1817500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1822500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1827500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1832500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1837500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1842500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1847500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1852500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1857500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1862500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1867500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1872500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1877500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1882500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1887500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1892500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1897500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1902500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1907500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1912500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1917500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1922500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1927500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1932500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1937500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1942500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1947500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1952500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1957500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1962500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1967500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1972500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1977500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1982500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1987500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1992500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 1997500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2002500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2007500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2012500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2017500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2022500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2027500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2032500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2037500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2042500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2047500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2052500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2057500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2062500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2067500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2072500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2077500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2082500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2087500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2092500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2097500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2102500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2107500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2112500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2117500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2122500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2127500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2132500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2137500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2142500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2147500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2152500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2157500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2162500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2167500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2172500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2177500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2182500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2187500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2192500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2197500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2202500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2207500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2212500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2217500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2222500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2227500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2232500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2237500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2242500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2247500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2252500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2257500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2262500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2267500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2272500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2277500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2282500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2287500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2292500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2297500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2302500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2307500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2312500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2317500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2322500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2327500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2332500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2337500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2342500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2347500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2352500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2357500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2362500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2367500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2372500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2377500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2382500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2387500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2392500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2397500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2402500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2407500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2412500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2417500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2422500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2427500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2432500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2437500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2442500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2447500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2452500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2457500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2462500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2467500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2472500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2477500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2482500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2487500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2492500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2497500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2502500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2507500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2512500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2517500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2522500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2527500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2532500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2537500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2542500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2547500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2552500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2557500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2562500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2567500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2572500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2577500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2582500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2587500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2592500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2597500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2602500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2607500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2612500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2617500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2622500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2627500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2632500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2637500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2642500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2647500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2652500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2657500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2662500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2667500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2672500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2677500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2682500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2687500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2692500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2697500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2702500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2707500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2712500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2717500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2722500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2727500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2732500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2737500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2742500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2747500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2752500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2757500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2762500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2767500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2772500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2777500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2782500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2787500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2792500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2797500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2802500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2807500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2812500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2817500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2822500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2827500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2832500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2837500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2842500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2847500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2852500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2857500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2862500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2867500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2872500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2877500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2882500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2887500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2892500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2897500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2902500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2907500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2912500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2917500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2922500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2927500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2932500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2937500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2942500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2947500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2952500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2957500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2962500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2967500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2972500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2977500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2982500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2987500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2992500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 2997500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3002500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3007500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3012500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3017500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3022500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3027500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3032500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3037500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3042500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3047500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3052500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3057500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3062500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3067500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3072500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3077500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3082500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3087500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3092500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3097500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3102500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3107500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3112500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3117500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3122500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3127500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3132500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3137500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3142500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3147500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3152500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3157500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3162500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3167500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3172500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3177500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3182500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3187500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3192500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3197500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3202500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3207500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3212500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3217500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3222500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3227500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3232500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3237500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3242500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3247500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3252500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3257500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3262500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3267500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3272500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3277500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3282500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3287500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3292500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3297500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3302500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3307500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3312500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3317500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3322500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3327500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3332500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3337500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3342500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3347500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3352500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3357500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3362500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3367500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3372500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3377500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3382500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3387500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3392500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3397500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3402500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3407500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3412500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3417500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3422500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3427500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3432500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3437500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3442500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3447500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3452500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3457500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3462500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3467500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3472500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3477500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3482500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3487500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3492500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3497500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Error: Assertion error.
+#    Time: 3502500 ns  Scope: CPU_tb.dut.instrmem File: instructmem.sv Line: 38
+# ** Note: $stop    : CPU.sv(171)
 #    Time: 3502500 ns  Iteration: 1  Instance: /CPU_tb
-# Break in Module CPU_tb at CPU.sv line 119
-# End time: 16:48:19 on May 08,2026, Elapsed time: 0:09:22
-# Errors: 0, Warnings: 4
+# Break in Module CPU_tb at CPU.sv line 171
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf {C:/Users/SeanK/OneDrive/Desktop/EE 469 REPO/Lab4_files/wave.do}
+# End time: 21:51:52 on May 21,2026, Elapsed time: 1:24:15
+# Errors: 689, Warnings: 8
