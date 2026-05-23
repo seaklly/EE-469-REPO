@@ -30,8 +30,8 @@ module CPU(clk, reset);
 	
 	assign imm9 = IFID_instruction[20:12]; // For D type STUR & LDUR
 	assign imm12 = IFID_instruction[21:10]; // For I type ADDI
-	assign imm19 = instruction[23:5]; // For CB type CBZ / B.LT
-	assign imm26 = instruction[25:0]; // For B type B unconditional
+	assign imm19 = IFID_instruction[23:5]; // For CB type CBZ / B.LT
+	assign imm26 = IFID_instruction[25:0]; // For B type B unconditional
 	
 	// -------------- << WIRING EVERYTHING TOGETHER >> ----------------
 	
@@ -50,14 +50,15 @@ module CPU(clk, reset);
 	// MEM [MemWrite , MemRead]
 	// EX [Stype, ALUop , ALUSrc, Itype]
 	logic [63:0] IDEX_Da, IDEX_Db, IDEX_imm9SE, IDEX_imm12SE, EXMEM_ALUresult, EXMEM_Db, MEMWB_ALUresult, MEMWB_Dout, IFID_pcplus4,
-	IDEX_pcplus4, EXMEM_pcplus4, MEMWB_pcplus4, IFID_pc, ForwardMuxAout, ForwardMuxBout;
+	IDEX_pcplus4, EXMEM_pcplus4, MEMWB_pcplus4, IFID_pc, ForwardMuxAout, ForwardMuxBout, ForBr, ForDb, SelectedDin;
 	logic [4:0] IDEX_Rd, IDEX_Rm, IDEX_Rn, EXMEM_Rd, MEMWB_Rd;
 	logic [2:0] IDEX_WB, EXMEM_WB, MEMWB_WB;
 	logic [5:0] IDEX_EX;
 	logic [1:0] IDEX_MEM, EXMEM_MEM;
+	logic SelectedNeg, SelectedOverflow;
 	
 	// FORWARDING
-	logic[1:0] ForwardA, ForwardB;
+	logic[1:0] ForwardA, ForwardB, ForwardBr, ForwardDb;
 	
 	// MAIN MODULES
 	mux2_1_5b mux1(.out(Ab), .i0(Rd), .i1(Rm), .sel(Reg2Loc)); // MUX 1
@@ -66,8 +67,11 @@ module CPU(clk, reset);
 	
 	mux2_1_5b muxlink2(.out(LinkMuxOut2), .i0(MEMWB_Rd), .i1(5'b11110), .sel(MEMWB_WB[1])); // MUX LINK 2
 	
+	logic neg_clk;
+	not #(50) (neg_clk, clk);
+	
 	regfile registerfile(.ReadData1(Da), .ReadData2(Db), .WriteData(LinkMuxOut1), 
-	.ReadRegister1(Rn), .ReadRegister2(Ab), .WriteRegister(LinkMuxOut2), .RegWrite(MEMWB_WB[0]), .clk(clk)); // REGISTER FILE
+	.ReadRegister1(Rn), .ReadRegister2(Ab), .WriteRegister(LinkMuxOut2), .RegWrite(MEMWB_WB[0]), .clk(neg_clk)); // REGISTER FILE
 	
 	mux2_1_64b mux2(.out(ALUin2), .i0(IDEX_Db), .i1(immOUT), .sel(IDEX_EX[1])); // MUX 2 ALU SRC sel
 	
@@ -82,7 +86,7 @@ module CPU(clk, reset);
 	flagStorage flagstore(.enable(IDEX_EX[5]), .reset(reset), .clock(clk), 
 	.WriteData({ALUCarryOut , ALUOverflow, ALUNegative, ALUZero}), .out(storedFlags)); // FLAG STORAGE (FOR S TYPE)
 	
-	datamem datamemory(.address(EXMEM_ALUresult), .write_enable(EXMEM_MEM[1]), .read_enable(EXMEM_MEM[0]), .write_data(EXMEM_Db), .clk(clk),
+	datamem datamemory(.address(EXMEM_ALUresult), .write_enable(EXMEM_MEM[1]), .read_enable(EXMEM_MEM[0]), .write_data(SelectedDin), .clk(clk),
 	.xfer_size(4'd8), .read_data(Dout)); // DATA MEMORY
 	
 	mux2_1_64b mux3(.out(Muxout), .i0(MEMWB_ALUresult), .i1(MEMWB_Dout), .sel(MEMWB_WB[2])); // MUX 3
@@ -102,19 +106,19 @@ module CPU(clk, reset);
 	alu adder1(.A(pc), .B(64'd4), .cntrl(3'b010), .result(pcPlus4), .negative(), .zero(), 
 	.overflow(), .carry_out()); // ADDER 1 to make PC + 4
 	
-	alu adder2(.A(pc), .B(Addr4), .cntrl(3'b010), .result(AddrTarget), .negative(), .zero(), 
+	alu adder2(.A(IFID_pc), .B(Addr4), .cntrl(3'b010), .result(AddrTarget), .negative(), .zero(), 
 	.overflow(), .carry_out()); // ADDER 2 to make PC + (branch amount)*4
 	
 	mux2_1_64b mux5(.out(nextpctemp), .i0(pcPlus4), .i1(AddrTarget), .sel(BrTaken)); // MUX 5
 	
-	mux2_1_64b mux6(.out(nextpc), .i0(nextpctemp), .i1(Db), .sel(Jump)); // MUX 6 (JUMP?? For BR instruction)
+	mux2_1_64b mux6(.out(nextpc), .i0(nextpctemp), .i1(ForBr), .sel(Jump)); // MUX 6 (JUMP?? For BR instruction)
 		
 	// ---------------------<< CONTROL UNIT >>------------------------
 	// Changes control signals based on opcode
 	
 	control controlunit(.instruction(IFID_instruction), .Reg2Loc(Reg2Loc), .MemToReg(MemToReg), .ALUSrc(ALUSrc), .RegWrite(RegWrite), .MemWrite(MemWrite), 
 	.MemRead(MemRead), .BrTaken(BrTaken), .UncondBr(UncondBr), .ALUop(ALUop), .IType(IType), .SType(SType), .Jump(Jump), .Link(Link), .storedFlags(storedFlags), .ALUout(ALUout), 
-	.aluNeg(ALUNegative), .aluOverflow(ALUOverflow), .aluZero(ALUZero), .Db(Db));
+	.Neg(SelectedNeg), .Overflow(SelectedOverflow), .aluZero(ALUZero), .Db(ForDb));
 
 	
 	
@@ -145,9 +149,18 @@ module CPU(clk, reset);
 	forwardingunit fwdunt(.IDEXRn(IDEX_Rn), .IDEXRm(IDEX_Rm), .EXMEMRd(EXMEM_Rd), .MEMWBRd(MEMWB_Rd), 
 	.MEMWBRegWrite(MEMWB_WB[0]), .EXMEMRegWrite(EXMEM_WB[0]), .ForwardA(ForwardA), .ForwardB(ForwardB), .IType(IDEX_EX[0]));
 	
+	branchforwarding brfeer(.Rd(Rd), .IDEXRd(IDEX_Rd), .EXMEMRd(EXMEM_Rd), .MEMWBRd(MEMWB_Rd), .Jump(Jump), .ForwardBr(ForwardBr));
+	zeroforwarding dbby(.Rd(Rd), .IDEXRd(IDEX_Rd), .EXMEMRd(EXMEM_Rd), .MEMWBRd(MEMWB_Rd), .ForwardDb(ForwardDb));
+	
 	// FORWARD MUXES
 	mux4_1_64b A(.out(ForwardMuxAout), .i00(IDEX_Da), .i01(Muxout), .i10(EXMEM_ALUresult), .i11(64'b0), .sel0(ForwardA[0]), .sel1(ForwardA[1]));
 	mux4_1_64b B(.out(ForwardMuxBout), .i00(ALUin2), .i01(Muxout), .i10(EXMEM_ALUresult), .i11(64'b0), .sel0(ForwardB[0]), .sel1(ForwardB[1]));
+	mux4_1_64b Br(.out(ForBr), .i00(Db), .i01(Muxout), .i10(EXMEM_ALUresult), .i11(ALUout), .sel0(ForwardBr[0]), .sel1(ForwardBr[1]));
+	mux4_1_64b debby(.out(ForDb), .i00(Db), .i01(Muxout), .i10(EXMEM_ALUresult), .i11(ALUout), .sel0(ForwardDb[0]), .sel1(ForwardDb[1]));
+	
+	mux2_1 muxNeg(.out(SelectedNeg), .i0(storedFlags[1]), .i1(ALUNegative), .sel(IDEX_EX[5]));
+	mux2_1 muxOver(.out(SelectedOverflow), .i0(storedFlags[2]), .i1(ALUOverflow), .sel(IDEX_EX[5]));
+	mux2_1_64b dinmux(.out(SelectedDin), .i0(EXMEM_Db), .i1(Muxout), .sel(EXMEM_Rd == MEMWB_Rd));
 	
 endmodule
 
@@ -156,7 +169,7 @@ module CPU_tb();
 	logic clk;
 	logic reset;
 	
-	parameter ClockDelay = 5000000;
+	parameter ClockDelay = 500000000;
 	
 	CPU dut (.clk(clk), .reset(reset));
 	
@@ -167,7 +180,7 @@ module CPU_tb();
 	
 	initial begin
 		reset = 1; @(posedge clk); 
-		reset = 0; repeat(700) @(posedge clk);
+		reset = 0; repeat(850) @(posedge clk);
 		
 		$stop;		
 	end

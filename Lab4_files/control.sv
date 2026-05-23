@@ -1,8 +1,8 @@
-module control(instruction, Reg2Loc, MemToReg, ALUSrc, RegWrite, MemWrite, MemRead, BrTaken, UncondBr, ALUop, IType, SType, Jump, Link, storedFlags, ALUout, aluNeg, aluOverflow, aluZero, Db);
+module control(instruction, Reg2Loc, MemToReg, ALUSrc, RegWrite, MemWrite, MemRead, BrTaken, UncondBr, ALUop, IType, SType, Jump, Link, storedFlags, ALUout, Neg, Overflow, aluZero, Db);
 	input logic [31:0] instruction;
 	input logic [3:0] storedFlags;
 	input logic [63:0] ALUout, Db;
-	input logic aluNeg, aluOverflow, aluZero;
+	input logic Neg, Overflow, aluZero;
 	output logic Reg2Loc, MemToReg, ALUSrc, RegWrite, MemWrite, MemRead, BrTaken, UncondBr, IType, SType, Jump, Link;
 	output logic [2:0] ALUop;
 
@@ -66,7 +66,7 @@ module control(instruction, Reg2Loc, MemToReg, ALUSrc, RegWrite, MemWrite, MemRe
 				Reg2Loc = 0; 
 				MemToReg = 0; 
 				UncondBr = 0; 
-				BrTaken = (aluNeg != aluOverflow); 
+				BrTaken = (Neg != Overflow); 
 				RegWrite = 0; 
 				MemWrite = 0; 
 				Link = 0; 

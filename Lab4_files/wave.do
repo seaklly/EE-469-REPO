@@ -7,6 +7,9 @@ add wave -noupdate /CPU_tb/dut/IFID_instruction
 add wave -noupdate -radix unsigned /CPU_tb/dut/pc
 add wave -noupdate -radix unsigned /CPU_tb/dut/pcPlus4
 add wave -noupdate -radix unsigned /CPU_tb/dut/nextpc
+add wave -noupdate /CPU_tb/dut/adder1/A
+add wave -noupdate /CPU_tb/dut/adder1/B
+add wave -noupdate /CPU_tb/dut/adder1/result
 add wave -noupdate -radix unsigned /CPU_tb/dut/MemWrite
 add wave -noupdate -radix unsigned /CPU_tb/dut/MemToReg
 add wave -noupdate -radix unsigned /CPU_tb/dut/MemRead
@@ -63,6 +66,7 @@ add wave -noupdate /CPU_tb/dut/registerfile/ReadData1
 add wave -noupdate /CPU_tb/dut/registerfile/decout
 add wave -noupdate /CPU_tb/dut/registerfile/clk
 add wave -noupdate -divider {data mem}
+add wave -noupdate /CPU_tb/dut/datamemory/mem
 add wave -noupdate /CPU_tb/dut/datamemory/address
 add wave -noupdate /CPU_tb/dut/datamemory/write_enable
 add wave -noupdate /CPU_tb/dut/datamemory/read_enable
@@ -80,6 +84,8 @@ add wave -noupdate /CPU_tb/dut/ForwardA
 add wave -noupdate /CPU_tb/dut/ForwardB
 add wave -noupdate -radix decimal /CPU_tb/dut/Muxout
 add wave -noupdate -radix decimal /CPU_tb/dut/EXMEM_ALUresult
+add wave -noupdate /CPU_tb/dut/ForwardBr
+add wave -noupdate /CPU_tb/dut/ForBr
 add wave -noupdate -divider memwb
 add wave -noupdate /CPU_tb/dut/MEMWB_WB
 add wave -noupdate /CPU_tb/dut/MEMWB_Rd
@@ -110,7 +116,7 @@ add wave -noupdate /CPU_tb/dut/IFID_pcplus4
 add wave -noupdate /CPU_tb/dut/IFID_pc
 add wave -noupdate /CPU_tb/dut/IFID_instruction
 TreeUpdate [SetDefaultTree]
-WaveRestoreCursors {{Cursor 1} {5547443 ps} 0}
+WaveRestoreCursors {{Cursor 1} {69188356766 ps} 0}
 quietly wave cursor active 1
 configure wave -namecolwidth 156
 configure wave -valuecolwidth 210
@@ -126,4 +132,4 @@ configure wave -griddelta 40
 configure wave -timeline 0
 configure wave -timelineunits ps
 update
-WaveRestoreZoom {0 ps} {91532812 ps}
+WaveRestoreZoom {0 ps} {105262500 ns}

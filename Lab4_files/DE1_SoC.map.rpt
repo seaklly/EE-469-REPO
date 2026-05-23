@@ -1,5 +1,5 @@
 Analysis & Synthesis report for DE1_SoC
-Fri May 22 14:34:09 2026
+Fri May 22 18:14:39 2026
 Quartus Prime Version 17.0.0 Build 595 04/25/2017 SJ Lite Edition
 
 
@@ -38,7 +38,7 @@ agreement for further details.
 +---------------------------------------------------------------------------+
 ; Analysis & Synthesis Summary                                              ;
 +-----------------------------+---------------------------------------------+
-; Analysis & Synthesis Status ; Failed - Fri May 22 14:34:09 2026           ;
+; Analysis & Synthesis Status ; Failed - Fri May 22 18:14:39 2026           ;
 ; Quartus Prime Version       ; 17.0.0 Build 595 04/25/2017 SJ Lite Edition ;
 ; Revision Name               ; DE1_SoC                                     ;
 ; Top-level Entity Name       ; CPU                                         ;
@@ -162,7 +162,7 @@ agreement for further details.
 Info: *******************************************************************
 Info: Running Quartus Prime Analysis & Synthesis
     Info: Version 17.0.0 Build 595 04/25/2017 SJ Lite Edition
-    Info: Processing started: Fri May 22 14:34:01 2026
+    Info: Processing started: Fri May 22 18:14:31 2026
 Info: Command: quartus_map --read_settings_files=on --write_settings_files=off DE1_SoC -c DE1_SoC
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
 Info (20030): Parallel compilation is enabled and will use 16 of the 20 processors detected
@@ -179,7 +179,7 @@ Info (12021): Found 2 design units, including 2 entities, in source file datamem
     Info (12023): Found entity 2: datamem_testbench File: U:/ee469/EE-469-REPO/Lab4_files/datamem.sv Line: 71
 Info (12021): Found 2 design units, including 2 entities, in source file cpu.sv
     Info (12023): Found entity 1: CPU File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 5
-    Info (12023): Found entity 2: CPU_tb File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 154
+    Info (12023): Found entity 2: CPU_tb File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 167
 Info (12021): Found 1 design units, including 1 entities, in source file signextend.sv
     Info (12023): Found entity 1: signExtend File: U:/ee469/EE-469-REPO/Lab4_files/signExtend.sv Line: 2
 Info (12021): Found 1 design units, including 1 entities, in source file programcounter.sv
@@ -218,12 +218,17 @@ Info (12021): Found 1 design units, including 1 entities, in source file en_d_ff
     Info (12023): Found entity 1: en_D_FF_neg_edge File: U:/ee469/EE-469-REPO/Lab4_files/en_D_FF_neg_edge.sv Line: 3
 Info (12021): Found 1 design units, including 1 entities, in source file readreg_negedge.sv
     Info (12023): Found entity 1: readreg_negedge File: U:/ee469/EE-469-REPO/Lab4_files/readreg_negedge.sv Line: 2
+Info (12021): Found 1 design units, including 1 entities, in source file branchforwarding.sv
+    Info (12023): Found entity 1: branchforwarding File: U:/ee469/EE-469-REPO/Lab4_files/branchforwarding.sv Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file zeroforwarding.sv
+    Info (12023): Found entity 1: zeroforwarding File: U:/ee469/EE-469-REPO/Lab4_files/zeroforwarding.sv Line: 1
+Warning (10236): Verilog HDL Implicit Net warning at CPU.sv(163): created implicit net for "SelectedDin" File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 163
 Info (12127): Elaborating entity "CPU" for the top level hierarchy
-Info (12128): Elaborating entity "mux2_1_5b" for hierarchy "mux2_1_5b:mux1" File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 63
+Info (12128): Elaborating entity "mux2_1_5b" for hierarchy "mux2_1_5b:mux1" File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 64
 Warning (12125): Using design file mux2_1_64b.sv, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
     Info (12023): Found entity 1: mux2_1_64b File: U:/ee469/EE-469-REPO/Lab4_files/mux2_1_64b.sv Line: 4
-Info (12128): Elaborating entity "mux2_1_64b" for hierarchy "mux2_1_64b:muxlink1" File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 65
-Info (12128): Elaborating entity "regfile" for hierarchy "regfile:registerfile" File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 70
+Info (12128): Elaborating entity "mux2_1_64b" for hierarchy "mux2_1_64b:muxlink1" File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 66
+Info (12128): Elaborating entity "regfile" for hierarchy "regfile:registerfile" File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 74
 Warning (12125): Using design file dec5_32.sv, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
     Info (12023): Found entity 1: dec5_32 File: U:/ee469/EE-469-REPO/Lab4_files/dec5_32.sv Line: 2
 Info (12128): Elaborating entity "dec5_32" for hierarchy "regfile:registerfile|dec5_32:decode" File: U:/ee469/EE-469-REPO/Lab4_files/regfile.sv Line: 14
@@ -233,13 +238,19 @@ Info (12128): Elaborating entity "dec2_4" for hierarchy "regfile:registerfile|de
 Warning (12125): Using design file dec3_8.sv, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
     Info (12023): Found entity 1: dec3_8 File: U:/ee469/EE-469-REPO/Lab4_files/dec3_8.sv Line: 3
 Info (12128): Elaborating entity "dec3_8" for hierarchy "regfile:registerfile|dec5_32:decode|dec3_8:dec1" File: U:/ee469/EE-469-REPO/Lab4_files/dec5_32.sv Line: 13
-Info (12128): Elaborating entity "readreg_negedge" for hierarchy "regfile:registerfile|readreg_negedge:I[0].read" File: U:/ee469/EE-469-REPO/Lab4_files/regfile.sv Line: 21
-Info (12128): Elaborating entity "en_D_FF_neg_edge" for hierarchy "regfile:registerfile|readreg_negedge:I[0].read|en_D_FF_neg_edge:I[0].flop" File: U:/ee469/EE-469-REPO/Lab4_files/readreg_negedge.sv Line: 11
+Warning (12125): Using design file readreg.sv, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info (12023): Found entity 1: readreg File: U:/ee469/EE-469-REPO/Lab4_files/readreg.sv Line: 2
+Info (12128): Elaborating entity "readreg" for hierarchy "regfile:registerfile|readreg:I[0].read" File: U:/ee469/EE-469-REPO/Lab4_files/regfile.sv Line: 21
+Warning (12125): Using design file en_d_ff.sv, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info (12023): Found entity 1: en_D_FF File: U:/ee469/EE-469-REPO/Lab4_files/en_d_ff.sv Line: 3
+Info (12128): Elaborating entity "en_D_FF" for hierarchy "regfile:registerfile|readreg:I[0].read|en_D_FF:I[0].flop" File: U:/ee469/EE-469-REPO/Lab4_files/readreg.sv Line: 11
 Warning (12125): Using design file mux2_1.sv, which is not specified as a design file for the current project, but contains definitions for 2 design units and 2 entities in project
     Info (12023): Found entity 1: mux2_1 File: U:/ee469/EE-469-REPO/Lab4_files/mux2_1.sv Line: 4
     Info (12023): Found entity 2: mux2_1_testbench File: U:/ee469/EE-469-REPO/Lab4_files/mux2_1.sv Line: 21
-Info (12128): Elaborating entity "mux2_1" for hierarchy "regfile:registerfile|readreg_negedge:I[0].read|en_D_FF_neg_edge:I[0].flop|mux2_1:m0" File: U:/ee469/EE-469-REPO/Lab4_files/en_D_FF_neg_edge.sv Line: 9
-Info (12128): Elaborating entity "D_FF_neg_edge" for hierarchy "regfile:registerfile|readreg_negedge:I[0].read|en_D_FF_neg_edge:I[0].flop|D_FF_neg_edge:dff0" File: U:/ee469/EE-469-REPO/Lab4_files/en_D_FF_neg_edge.sv Line: 12
+Info (12128): Elaborating entity "mux2_1" for hierarchy "regfile:registerfile|readreg:I[0].read|en_D_FF:I[0].flop|mux2_1:m0" File: U:/ee469/EE-469-REPO/Lab4_files/en_d_ff.sv Line: 9
+Warning (12125): Using design file d_ff.sv, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
+    Info (12023): Found entity 1: D_FF File: U:/ee469/EE-469-REPO/Lab4_files/d_ff.sv Line: 2
+Info (12128): Elaborating entity "D_FF" for hierarchy "regfile:registerfile|readreg:I[0].read|en_D_FF:I[0].flop|D_FF:dff0" File: U:/ee469/EE-469-REPO/Lab4_files/en_d_ff.sv Line: 12
 Warning (12125): Using design file mux32_1.sv, which is not specified as a design file for the current project, but contains definitions for 2 design units and 2 entities in project
     Info (12023): Found entity 1: mux32_1 File: U:/ee469/EE-469-REPO/Lab4_files/mux32_1.sv Line: 3
     Info (12023): Found entity 2: mux32_1_testbench File: U:/ee469/EE-469-REPO/Lab4_files/mux32_1.sv Line: 16
@@ -253,9 +264,9 @@ Info (12128): Elaborating entity "mux8_1" for hierarchy "regfile:registerfile|mu
 Warning (12125): Using design file mux4_1.sv, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
     Info (12023): Found entity 1: mux4_1 File: U:/ee469/EE-469-REPO/Lab4_files/mux4_1.sv Line: 2
 Info (12128): Elaborating entity "mux4_1" for hierarchy "regfile:registerfile|mux32_1:J[0].one|mux16_1:m0|mux8_1:m0|mux4_1:m0" File: U:/ee469/EE-469-REPO/Lab4_files/mux8_1.sv Line: 9
-Info (12128): Elaborating entity "signExtend" for hierarchy "signExtend:SE1" File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 74
-Info (12128): Elaborating entity "signExtend" for hierarchy "signExtend:SE2" File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 75
-Info (12128): Elaborating entity "alu" for hierarchy "alu:alu1" File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 80
+Info (12128): Elaborating entity "signExtend" for hierarchy "signExtend:SE1" File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 78
+Info (12128): Elaborating entity "signExtend" for hierarchy "signExtend:SE2" File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 79
+Info (12128): Elaborating entity "alu" for hierarchy "alu:alu1" File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 84
 Info (12128): Elaborating entity "fullAdder" for hierarchy "alu:alu1|fullAdder:addFirst" File: U:/ee469/EE-469-REPO/Lab4_files/alu.sv Line: 12
 Warning (12125): Using design file flipbits.sv, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
     Info (12023): Found entity 1: flipBits File: U:/ee469/EE-469-REPO/Lab4_files/flipbits.sv Line: 3
@@ -279,29 +290,20 @@ Warning (12125): Using design file zeroflag.sv, which is not specified as a desi
     Info (12023): Found entity 1: zeroflag File: U:/ee469/EE-469-REPO/Lab4_files/zeroflag.sv Line: 2
 Info (12128): Elaborating entity "zeroflag" for hierarchy "alu:alu1|zeroflag:zerof" File: U:/ee469/EE-469-REPO/Lab4_files/alu.sv Line: 56
 Warning (10739): Verilog HDL warning at zeroflag.sv(7): actual bit length 32 differs from formal bit length 1 File: U:/ee469/EE-469-REPO/Lab4_files/zeroflag.sv Line: 7
-Info (12128): Elaborating entity "flagStorage" for hierarchy "flagStorage:flagstore" File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 83
-Warning (12125): Using design file en_d_ff.sv, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
-    Info (12023): Found entity 1: en_D_FF File: U:/ee469/EE-469-REPO/Lab4_files/en_d_ff.sv Line: 3
-Info (12128): Elaborating entity "en_D_FF" for hierarchy "flagStorage:flagstore|en_D_FF:I[0].flop" File: U:/ee469/EE-469-REPO/Lab4_files/flagStorage.sv Line: 10
-Warning (12125): Using design file d_ff.sv, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
-    Info (12023): Found entity 1: D_FF File: U:/ee469/EE-469-REPO/Lab4_files/d_ff.sv Line: 2
-Info (12128): Elaborating entity "D_FF" for hierarchy "flagStorage:flagstore|en_D_FF:I[0].flop|D_FF:dff0" File: U:/ee469/EE-469-REPO/Lab4_files/en_d_ff.sv Line: 12
-Info (12128): Elaborating entity "datamem" for hierarchy "datamem:datamemory" File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 86
+Info (12128): Elaborating entity "flagStorage" for hierarchy "flagStorage:flagstore" File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 87
+Info (12128): Elaborating entity "datamem" for hierarchy "datamem:datamemory" File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 90
 Warning (10175): Verilog HDL warning at datamem.sv(23): ignoring unsupported system task File: U:/ee469/EE-469-REPO/Lab4_files/datamem.sv Line: 23
 Info (10264): Verilog HDL Case Statement information at datamem.sv(43): all case item expressions in this case statement are onehot File: U:/ee469/EE-469-REPO/Lab4_files/datamem.sv Line: 43
-Info (12128): Elaborating entity "programCounter" for hierarchy "programCounter:prgmcntr" File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 91
-Warning (12125): Using design file readreg.sv, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
-    Info (12023): Found entity 1: readreg File: U:/ee469/EE-469-REPO/Lab4_files/readreg.sv Line: 2
-Info (12128): Elaborating entity "readreg" for hierarchy "programCounter:prgmcntr|readreg:pc" File: U:/ee469/EE-469-REPO/Lab4_files/programCounter.sv Line: 10
-Info (12128): Elaborating entity "instructmem" for hierarchy "instructmem:instrmem" File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 93
+Info (12128): Elaborating entity "programCounter" for hierarchy "programCounter:prgmcntr" File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 95
+Info (12128): Elaborating entity "instructmem" for hierarchy "instructmem:instrmem" File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 97
 Warning (10175): Verilog HDL warning at instructmem.sv(29): ignoring unsupported system task File: U:/ee469/EE-469-REPO/Lab4_files/instructmem.sv Line: 29
-Error (10170): Verilog HDL syntax error at test03_CbzB.arm(31) near text: _. Check for and fix any syntax errors that appear immediately before or at the specified keyword. The Intel FPGA Knowledge Database contains many articles with specific details on how to resolve this error. Visit the Knowledge Database at https://www.altera.com/support/support-resources/knowledge-base/search.html and search for this specific error message number. File: U:/ee469/EE-469-REPO/Lab4_files/benchmarks/test03_CbzB.arm Line: 31
+Error (10170): Verilog HDL syntax error at test10_forwarding.arm(73) near text: _. Check for and fix any syntax errors that appear immediately before or at the specified keyword. The Intel FPGA Knowledge Database contains many articles with specific details on how to resolve this error. Visit the Knowledge Database at https://www.altera.com/support/support-resources/knowledge-base/search.html and search for this specific error message number. File: U:/ee469/EE-469-REPO/Lab4_files/benchmarks/test10_forwarding.arm Line: 73
 Info (10648): Verilog HDL Display System Task info at instructmem.sv(48): Running benchmark:  File: U:/ee469/EE-469-REPO/Lab4_files/instructmem.sv Line: 48
-Error (12152): Can't elaborate user hierarchy "instructmem:instrmem" File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 93
+Error (12152): Can't elaborate user hierarchy "instructmem:instrmem" File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 97
 Info (144001): Generated suppressed messages file U:/ee469/EE-469-REPO/Lab4_files/DE1_SoC.map.smsg
-Error: Quartus Prime Analysis & Synthesis was unsuccessful. 2 errors, 23 warnings
+Error: Quartus Prime Analysis & Synthesis was unsuccessful. 2 errors, 24 warnings
     Error: Peak virtual memory: 4907 megabytes
-    Error: Processing ended: Fri May 22 14:34:10 2026
+    Error: Processing ended: Fri May 22 18:14:40 2026
     Error: Elapsed time: 00:00:09
     Error: Total CPU time (on all processors): 00:00:13
 
