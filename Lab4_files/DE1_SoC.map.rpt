@@ -1,5 +1,5 @@
-Analysis & Synthesis report for DE1_SoC
-Fri May 22 18:14:39 2026
+Analysis & Elaboration report for DE1_SoC
+Mon May 25 10:54:11 2026
 Quartus Prime Version 17.0.0 Build 595 04/25/2017 SJ Lite Edition
 
 
@@ -7,11 +7,11 @@ Quartus Prime Version 17.0.0 Build 595 04/25/2017 SJ Lite Edition
 ; Table of Contents ;
 ---------------------
   1. Legal Notice
-  2. Analysis & Synthesis Summary
-  3. Analysis & Synthesis Settings
-  4. Parallel Compilation
-  5. Analysis & Synthesis Messages
-  6. Analysis & Synthesis Suppressed Messages
+  2. Analysis & Elaboration Summary
+  3. Parallel Compilation
+  4. Analysis & Elaboration Settings
+  5. Analysis & Elaboration Messages
+  6. Analysis & Elaboration Suppressed Messages
 
 
 
@@ -35,26 +35,42 @@ agreement for further details.
 
 
 
-+---------------------------------------------------------------------------+
-; Analysis & Synthesis Summary                                              ;
-+-----------------------------+---------------------------------------------+
-; Analysis & Synthesis Status ; Failed - Fri May 22 18:14:39 2026           ;
-; Quartus Prime Version       ; 17.0.0 Build 595 04/25/2017 SJ Lite Edition ;
-; Revision Name               ; DE1_SoC                                     ;
-; Top-level Entity Name       ; CPU                                         ;
-; Family                      ; Cyclone V                                   ;
-; Logic utilization (in ALMs) ; N/A until Partition Merge                   ;
-; Total registers             ; N/A until Partition Merge                   ;
-; Total pins                  ; N/A until Partition Merge                   ;
-; Total virtual pins          ; N/A until Partition Merge                   ;
-; Total block memory bits     ; N/A until Partition Merge                   ;
-; Total PLLs                  ; N/A until Partition Merge                   ;
-; Total DLLs                  ; N/A until Partition Merge                   ;
-+-----------------------------+---------------------------------------------+
++-----------------------------------------------------------------------------+
+; Analysis & Elaboration Summary                                              ;
++-------------------------------+---------------------------------------------+
+; Analysis & Elaboration Status ; Failed - Mon May 25 10:54:11 2026           ;
+; Quartus Prime Version         ; 17.0.0 Build 595 04/25/2017 SJ Lite Edition ;
+; Revision Name                 ; DE1_SoC                                     ;
+; Top-level Entity Name         ; CPU                                         ;
+; Family                        ; Cyclone V                                   ;
+; Logic utilization (in ALMs)   ; N/A until Partition Merge                   ;
+; Total registers               ; N/A until Partition Merge                   ;
+; Total pins                    ; N/A until Partition Merge                   ;
+; Total virtual pins            ; N/A until Partition Merge                   ;
+; Total block memory bits       ; N/A until Partition Merge                   ;
+; Total PLLs                    ; N/A until Partition Merge                   ;
+; Total DLLs                    ; N/A until Partition Merge                   ;
++-------------------------------+---------------------------------------------+
+
+
++------------------------------------------+
+; Parallel Compilation                     ;
++----------------------------+-------------+
+; Processors                 ; Number      ;
++----------------------------+-------------+
+; Number detected on machine ; 20          ;
+; Maximum allowed            ; 16          ;
+;                            ;             ;
+; Average used               ; 1.00        ;
+; Maximum used               ; 1           ;
+;                            ;             ;
+; Usage by Processor         ; % Time Used ;
+;     Processor 1            ; 100.0%      ;
++----------------------------+-------------+
 
 
 +---------------------------------------------------------------------------------------------------------------------------+
-; Analysis & Synthesis Settings                                                                                             ;
+; Analysis & Elaboration Settings                                                                                           ;
 +---------------------------------------------------------------------------------+--------------------+--------------------+
 ; Option                                                                          ; Setting            ; Default Value      ;
 +---------------------------------------------------------------------------------+--------------------+--------------------+
@@ -140,30 +156,14 @@ agreement for further details.
 +---------------------------------------------------------------------------------+--------------------+--------------------+
 
 
-+------------------------------------------+
-; Parallel Compilation                     ;
-+----------------------------+-------------+
-; Processors                 ; Number      ;
-+----------------------------+-------------+
-; Number detected on machine ; 20          ;
-; Maximum allowed            ; 16          ;
-;                            ;             ;
-; Average used               ; 1.00        ;
-; Maximum used               ; 1           ;
-;                            ;             ;
-; Usage by Processor         ; % Time Used ;
-;     Processor 1            ; 100.0%      ;
-+----------------------------+-------------+
-
-
-+-------------------------------+
-; Analysis & Synthesis Messages ;
-+-------------------------------+
++---------------------------------+
+; Analysis & Elaboration Messages ;
++---------------------------------+
 Info: *******************************************************************
-Info: Running Quartus Prime Analysis & Synthesis
+Info: Running Quartus Prime Analysis & Elaboration
     Info: Version 17.0.0 Build 595 04/25/2017 SJ Lite Edition
-    Info: Processing started: Fri May 22 18:14:31 2026
-Info: Command: quartus_map --read_settings_files=on --write_settings_files=off DE1_SoC -c DE1_SoC
+    Info: Processing started: Mon May 25 10:54:04 2026
+Info: Command: quartus_map --read_settings_files=on --write_settings_files=off DE1_SoC -c DE1_SoC --analysis_and_elaboration
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
 Info (20030): Parallel compilation is enabled and will use 16 of the 20 processors detected
 Info (12021): Found 2 design units, including 2 entities, in source file instructmem.sv
@@ -222,7 +222,6 @@ Info (12021): Found 1 design units, including 1 entities, in source file branchf
     Info (12023): Found entity 1: branchforwarding File: U:/ee469/EE-469-REPO/Lab4_files/branchforwarding.sv Line: 1
 Info (12021): Found 1 design units, including 1 entities, in source file zeroforwarding.sv
     Info (12023): Found entity 1: zeroforwarding File: U:/ee469/EE-469-REPO/Lab4_files/zeroforwarding.sv Line: 1
-Warning (10236): Verilog HDL Implicit Net warning at CPU.sv(163): created implicit net for "SelectedDin" File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 163
 Info (12127): Elaborating entity "CPU" for the top level hierarchy
 Info (12128): Elaborating entity "mux2_1_5b" for hierarchy "mux2_1_5b:mux1" File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 64
 Warning (12125): Using design file mux2_1_64b.sv, which is not specified as a design file for the current project, but contains definitions for 1 design units and 1 entities in project
@@ -297,20 +296,20 @@ Info (10264): Verilog HDL Case Statement information at datamem.sv(43): all case
 Info (12128): Elaborating entity "programCounter" for hierarchy "programCounter:prgmcntr" File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 95
 Info (12128): Elaborating entity "instructmem" for hierarchy "instructmem:instrmem" File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 97
 Warning (10175): Verilog HDL warning at instructmem.sv(29): ignoring unsupported system task File: U:/ee469/EE-469-REPO/Lab4_files/instructmem.sv Line: 29
-Error (10170): Verilog HDL syntax error at test10_forwarding.arm(73) near text: _. Check for and fix any syntax errors that appear immediately before or at the specified keyword. The Intel FPGA Knowledge Database contains many articles with specific details on how to resolve this error. Visit the Knowledge Database at https://www.altera.com/support/support-resources/knowledge-base/search.html and search for this specific error message number. File: U:/ee469/EE-469-REPO/Lab4_files/benchmarks/test10_forwarding.arm Line: 73
+Error (10170): Verilog HDL syntax error at test12_Fibonacci.arm(72) near text: _. Check for and fix any syntax errors that appear immediately before or at the specified keyword. The Intel FPGA Knowledge Database contains many articles with specific details on how to resolve this error. Visit the Knowledge Database at https://www.altera.com/support/support-resources/knowledge-base/search.html and search for this specific error message number. File: U:/ee469/EE-469-REPO/Lab4_files/benchmarks/test12_Fibonacci.arm Line: 72
 Info (10648): Verilog HDL Display System Task info at instructmem.sv(48): Running benchmark:  File: U:/ee469/EE-469-REPO/Lab4_files/instructmem.sv Line: 48
 Error (12152): Can't elaborate user hierarchy "instructmem:instrmem" File: U:/ee469/EE-469-REPO/Lab4_files/CPU.sv Line: 97
 Info (144001): Generated suppressed messages file U:/ee469/EE-469-REPO/Lab4_files/DE1_SoC.map.smsg
-Error: Quartus Prime Analysis & Synthesis was unsuccessful. 2 errors, 24 warnings
+Error: Quartus Prime Analysis & Elaboration was unsuccessful. 2 errors, 23 warnings
     Error: Peak virtual memory: 4907 megabytes
-    Error: Processing ended: Fri May 22 18:14:40 2026
-    Error: Elapsed time: 00:00:09
-    Error: Total CPU time (on all processors): 00:00:13
+    Error: Processing ended: Mon May 25 10:54:11 2026
+    Error: Elapsed time: 00:00:07
+    Error: Total CPU time (on all processors): 00:00:12
 
 
-+------------------------------------------+
-; Analysis & Synthesis Suppressed Messages ;
-+------------------------------------------+
++--------------------------------------------+
+; Analysis & Elaboration Suppressed Messages ;
++--------------------------------------------+
 The suppressed messages can be found in U:/ee469/EE-469-REPO/Lab4_files/DE1_SoC.map.smsg.
 
 
