@@ -1,5 +1,5 @@
 Analysis & Elaboration report for DE1_SoC
-Wed May 27 12:20:57 2026
+Wed May 27 16:03:51 2026
 Quartus Prime Version 17.0.0 Build 595 04/25/2017 SJ Lite Edition
 
 
@@ -37,7 +37,7 @@ agreement for further details.
 +-----------------------------------------------------------------------------+
 ; Analysis & Elaboration Summary                                              ;
 +-------------------------------+---------------------------------------------+
-; Analysis & Elaboration Status ; Failed - Wed May 27 12:20:57 2026           ;
+; Analysis & Elaboration Status ; Failed - Wed May 27 16:03:51 2026           ;
 ; Quartus Prime Version         ; 17.0.0 Build 595 04/25/2017 SJ Lite Edition ;
 ; Revision Name                 ; DE1_SoC                                     ;
 ; Top-level Entity Name         ; lab5                                        ;
@@ -161,7 +161,7 @@ agreement for further details.
 Info: *******************************************************************
 Info: Running Quartus Prime Analysis & Elaboration
     Info: Version 17.0.0 Build 595 04/25/2017 SJ Lite Edition
-    Info: Processing started: Wed May 27 12:20:52 2026
+    Info: Processing started: Wed May 27 16:03:46 2026
 Info: Command: quartus_map --read_settings_files=on --write_settings_files=off DE1_SoC -c DE1_SoC --analysis_and_elaboration
 Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
 Info (20030): Parallel compilation is enabled and will use 16 of the 20 processors detected
@@ -171,8 +171,8 @@ Info (12021): Found 2 design units, including 2 entities, in source file lab5.sv
 Error (10932): SystemVerilog error at lab5.sv(44): can't resolve implicit port connection(s) to instance "dmem" without a module declaration or an extern equivalent File: U:/ee469/EE-469-REPO/lab5/lab5.sv Line: 44
 Error: Quartus Prime Analysis & Elaboration was unsuccessful. 1 error, 1 warning
     Error: Peak virtual memory: 4771 megabytes
-    Error: Processing ended: Wed May 27 12:20:57 2026
+    Error: Processing ended: Wed May 27 16:03:51 2026
     Error: Elapsed time: 00:00:05
-    Error: Total CPU time (on all processors): 00:00:11
+    Error: Total CPU time (on all processors): 00:00:10
 
 
