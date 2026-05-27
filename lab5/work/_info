@@ -8,18 +8,18 @@ z2
 !i10f 100
 cModel Technology
 Z0 dU:/ee469/EE-469-REPO/lab5
-veAe1ZCxML/xNjMTIZjwekw==
+v0na5hcY/iKSg8i3El8sjIg==
 Z1 DXx6 sv_std 3 std 0 22 AD7iAPLo6nTIKk<N0eo=D3
-Z2 !s110 1779732933
+Z2 !s110 1779917469
 !i10b 0
 !s100 M?M3HENjKXP2g;;]S]bCD1
 I572SK8jdK6kb6EAF]f3XE0
 Z3 VDg1SIo80bB@j0V0VzS_@n1
-!i8a 1119525584
+!i8a 1200386464
 Z4 !s105 cache_svp_unit
 S1
 R0
-Z5 w1779732933
+Z5 w1779917469
 Z6 8./cache.svp
 Z7 F./cache.svp
 Z8 L0 39
@@ -27,20 +27,20 @@ Z9 OV;L;10.5b;63
 r1
 !s85 0
 31
-Z10 !s108 1779732933.000000
+Z10 !s108 1779917469.000000
 Z11 !s107 ./cache.svp|
 Z12 !s90 -reportprogress|300|./cache.svp|
 !i113 1
 Z13 tCvgOpt 0
 n6979e5
-v5Fl3wXQmDmSsOQy/vZLzbQ==
+vp9gfSEaFEQLUodIJ7/FRVQ==
 R1
 R2
 !i10b 0
 !s100 PmDUhgg;l7kk[mf9BC?C;0
 IU3Y]=1E>id@?lmN?0cD^a0
 R3
-!i8a 1605719824
+!i8a 1388078608
 R4
 S1
 R0
@@ -58,14 +58,14 @@ R12
 !i113 1
 R13
 n9eb4987
-vGx9tOirzB4Okvce5QvI0Bw==
+va3MyC3ZIEUN9g3saTMPxpA==
 R1
 R2
 !i10b 0
 !s100 [edbX7C6m8TV_9hgaKlPD2
 I9G59D9a=;W8lAnUcLH=8]0
 R3
-!i8a 638286464
+!i8a 491084864
 R4
 S1
 R0
@@ -83,14 +83,14 @@ R12
 !i113 1
 R13
 n343c728
-vi6TvzEhEXmv7Xb8hSDylyQ==
+vkzAMBG24dXUXSw7moWskDg==
 R1
 R2
 !i10b 0
 !s100 N2_nd4]:DOO?DSJHe6[IV0
 ICCQH1D@P@99d2InE0n5I52
 R3
-!i8a 769273216
+!i8a 1194535968
 R4
 S1
 R0
@@ -108,164 +108,164 @@ R12
 !i113 1
 R13
 n3b3472
-vB8pAGKDXdAwdzSHDjWARLA==
+v/yLyMt436tPDUTgfg1OOXQ==
 R1
-R2
+Z14 !s110 1779917470
 !i10b 0
 !s100 fNch4KlO9a<j4oW7f[Gkh3
 I1EQVa60j7K[Y4N4n50Wc42
 R3
-!i8a 441597056
-Z14 !s105 DataMemory_svp_unit
+!i8a 531592944
+Z15 !s105 DataMemory_svp_unit
 S1
 R0
-R5
-Z15 8./DataMemory.svp
-Z16 F./DataMemory.svp
-Z17 L0 30
+Z16 w1779917470
+Z17 8./DataMemory.svp
+Z18 F./DataMemory.svp
+Z19 L0 30
 R9
 r1
 !s85 0
 31
-R10
-Z18 !s107 ./DataMemory.svp|
-Z19 !s90 -reportprogress|300|./DataMemory.svp|
+Z20 !s108 1779917470.000000
+Z21 !s107 ./DataMemory.svp|
+Z22 !s90 -reportprogress|300|./DataMemory.svp|
 !i113 1
 R13
 n640ae39
-vvrJoUPrazwADzhbUiou+9+/mHNN+dnJ8r0/J1jiiW/U=
+vr1TWikbcV/VPq8/IYslYkTheWS0gXSQI9It0crEq5zA=
 R1
-R2
+R14
 !i10b 0
 !s100 kSC@gWdjl53HCkV71U1hd0
 INchR^Hn4g>FeXoNj4ABo@2
 R3
-!i8a 1938987344
-R14
+!i8a 1824135136
+R15
 S1
 R0
-R5
-R15
 R16
 R17
+R18
+R19
 R9
 r1
 !s85 0
 31
-R10
-R18
-R19
+R20
+R21
+R22
 !i113 1
 R13
 n491aef8
 vlab5
 R1
-Z20 !s110 1779732934
+R14
 !i10b 1
-!s100 Ob=3OdUF3HJfS]5f6P7SM2
-I0b=NeM6XV5bJHCCiR2Tdc3
+!s100 :8c;?mS;bH4InURT=IzhJ2
+IAQcYni^?E=hD6;HP]GSUK3
 R3
-Z21 !s105 lab5_sv_unit
+Z23 !s105 lab5_sv_unit
 S1
 R0
-Z22 w1779732014
-Z23 8./lab5.sv
-Z24 F./lab5.sv
-Z25 L0 28
+Z24 w1779917466
+Z25 8./lab5.sv
+Z26 F./lab5.sv
+Z27 L0 28
 R9
 r1
 !s85 0
 31
-Z26 !s108 1779732934.000000
-Z27 !s107 ./lab5.sv|
-Z28 !s90 -reportprogress|300|./lab5.sv|
+R20
+Z28 !s107 ./lab5.sv|
+Z29 !s90 -reportprogress|300|./lab5.sv|
 !i113 1
 R13
 vlab5_testbench
 R1
-R20
+R14
 !i10b 1
-!s100 aTYO5m3X?24m`0[GGQAn23
-Io3_H[U=h7f17XbmiSOaF;1
+!s100 I2CI`LP5YImOj8R:T4bHZ1
+ITgok4<A<8zgfAzB<aRb>23
 R3
-R21
+R23
 S1
 R0
-R22
-R23
 R24
+R25
+R26
 L0 53
 R9
 r1
 !s85 0
 31
-R26
-R27
+R20
 R28
+R29
 !i113 1
 R13
-vRwLN4mjsmAuW5IdTnpXhUw==
+vqmQcZzChbk2vADDv5eyh1w==
 R1
-Z29 !s110 1779732931
+Z30 !s110 1779917468
 !i10b 0
 !s100 RLSDzJY9ZcSkeGSWfZE><2
 I7fc9dRWihgn=AZk8=LK;<3
 R3
-!i8a 1238752832
-Z30 !s105 main_memory_svp_unit
+!i8a 587517248
+Z31 !s105 main_memory_svp_unit
 S1
 R0
-Z31 w1779732931
-Z32 8./main_memory.svp
-Z33 F./main_memory.svp
-R25
+Z32 w1779917468
+Z33 8./main_memory.svp
+Z34 F./main_memory.svp
+R27
 R9
 r1
 !s85 0
 31
-Z34 !s108 1779732931.000000
-Z35 !s107 ./main_memory.svp|
-Z36 !s90 -reportprogress|300|./main_memory.svp|
+Z35 !s108 1779917468.000000
+Z36 !s107 ./main_memory.svp|
+Z37 !s90 -reportprogress|300|./main_memory.svp|
 !i113 1
 R13
 n649c6d9
-vBrnOKB4dp9ddghqa6TShpjlFZccY1J872//tpW1xdp4=
+vosi0WAcfnK5H7x3CCN0uV70QtdHxXQIvKSKM8R1R51w=
 R1
-R29
+R30
 !i10b 0
 !s100 LI4gfD9?JS;H11aS[`HC;0
 ILJUOTADj[D0X6LYd?2=@c0
 R3
-!i8a 769751472
-R30
+!i8a 326575520
+R31
 S1
 R0
-R31
 R32
 R33
-R25
+R34
+R27
 R9
 r1
 !s85 0
 31
-R34
 R35
 R36
+R37
 !i113 1
 R13
 nc71a798
-v9WitNgbuldeZ0Fk9a9wu5g==
+vbUN4DiN/mseAoKhdvKpbWg==
 R1
-!s110 1779732932
+R2
 !i10b 0
 !s100 3LT5b9W0EfgE9PIFJ]f6M3
 I<?db7Ik<MEQZL@0RCYQ753
 R3
-!i8a 1656118112
+!i8a 1174111344
 !s105 write_buffer_svp_unit
 S1
 R0
-w1779732932
+R5
 8./write_buffer.svp
 F./write_buffer.svp
 L0 32
@@ -273,7 +273,7 @@ R9
 r1
 !s85 0
 31
-R34
+R10
 !s107 ./write_buffer.svp|
 !s90 -reportprogress|300|./write_buffer.svp|
 !i113 1
